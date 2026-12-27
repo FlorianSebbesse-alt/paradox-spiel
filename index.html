@@ -105,7 +105,7 @@ h1{font:900 clamp(76px,11.4vw,176px)/.78 var(--big);margin:0 0 18px -.03em}h2{fo
 #cards strong{display:block;font:900 clamp(30px,3.2vw,40px)/1 var(--big);margin-bottom:5px}#cards small{font:600 15px/1 "Sofia Sans",system-ui,sans-serif;color:var(--hue)}#cards em{display:block;font-style:normal;color:#ffab98;font-weight:600;margin-top:6px;font-size:16px}
 #pause{align-items:center;justify-content:center;background:radial-gradient(calc(var(--ring,50vmin)*1.08) calc(var(--ring,50vmin)*.97),#021b1aa6 74%,#021b1a26 88%);text-shadow:var(--schatten)}#pause>div{position:relative;display:flex;flex-direction:column;align-items:center;gap:18px;width:min(560px,100%);margin:auto}#plist{max-width:100%;grid-template-columns:minmax(0,auto)}#plist li{width:max-content;max-width:100%}#plist li span{max-width:330px}#pause h2{font-size:clamp(56px,8vw,104px)}#plist:not(:empty){margin-bottom:4px}#plist .zahn{width:54px}#pause>div>button{font-size:32px;padding:18px 44px 16px}
 #ep small{font:600 19px/1 "Sofia Sans",system-ui,sans-serif;color:var(--soft)}
-#touch{position:fixed;right:24px;bottom:max(24px,env(safe-area-inset-bottom));width:88px;height:88px;border-radius:50%;padding:0;font-size:22px;display:none;opacity:.85}.touch.play #touch{display:block}
+#halt,#kreuz,#kreuz2,#pfeile,#dhin{display:none}#pwo{margin:-10px 0 0;font-weight:600}
 .wahl i::before{counter-increment:wahl;content:counter(wahl)}#cards{counter-reset:wahl}
 .ohne :is(.platte,.tafel){display:none}
 @media(min-width:1500px) and (min-height:860px) and (min-aspect-ratio:1/1){.lage{grid-template-columns:auto minmax(0,560px)}#menu{grid-template-columns:minmax(0,560px) auto}.kopf,.tafel{zoom:1.25}#schicht:not(.frei) button{font-size:17px;min-height:86px}#schicht svg{width:60px;height:28px}#schicht.frei button{font-size:32px}.kompl strong{font-size:29px}.kompl em{font-size:17px}}
@@ -123,10 +123,39 @@ h1{font:900 clamp(76px,11.4vw,176px)/.78 var(--big);margin:0 0 18px -.03em}h2{fo
 }
 @media(max-width:1180px) and (min-aspect-ratio:1/1){#efrei li{display:grid;grid-template-columns:62px 1fr}#efrei button{grid-column:2;justify-self:start;margin:0}}
 @media(max-width:860px){.mitte{top:96px;width:min(440px,80vw)}}
-@media(max-height:560px) and (min-aspect-ratio:1/1){.lage,#menu{--d:min(100dvh - 20px,46vw);padding:10px 20px 10px 92px;column-gap:20px}#menu{padding-left:24px}#schicht:not(.frei){width:80px;left:max(6px,env(safe-area-inset-left));gap:0}#schicht:not(.frei) button{min-height:0;padding:6px 2px;font-size:13px}#schicht.frei button{font-size:20px;min-height:44px;padding-right:36px}#schicht.frei button::after{width:26px}.kompl strong{font-size:16px}.kompl em{font-size:12px}.kompl:enabled em{display:none}.kompl:first-child span{transform:translateX(-72%)}.kompl:last-child span{transform:translateX(-26%)}.platte{position:sticky;top:0;align-self:start}h1{font-size:72px}.lead{font-size:16px}#reise,.fuss>button:first-child{font-size:26px;padding:13px 22px 11px}.band{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:3px;margin:0 0 10px}.lohn{margin:4px 0 8px}#levels .kopf{margin-bottom:8px}#levels .lead{margin-bottom:6px}}
+@media(max-height:560px) and (min-aspect-ratio:1/1){.lage,#menu{--d:min(100dvh - 20px,46vw,100vw - 480px);padding:10px max(20px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) calc(max(6px,env(safe-area-inset-left)) + 86px);column-gap:20px}#menu{--d:min(100dvh - 20px,46vw);padding-left:max(24px,env(safe-area-inset-left))}body #toast{top:auto;bottom:12px;left:calc(max(6px,env(safe-area-inset-left)) + 88px);transform:translateY(30px);padding:8px 14px;font-size:14px}body #toast.on{transform:none}body #toast b{font-size:22px}#end h2{font-size:42px}#end .kopf{margin-bottom:6px}#ep .st i{width:50px;height:50px}#efrei .zahn{width:50px}:is(#end,#levels) .fuss{position:sticky;z-index:2;bottom:calc(-1*max(10px,env(safe-area-inset-bottom)));gap:8px;margin:0;padding:12px 0 max(10px,env(safe-area-inset-bottom));background:linear-gradient(#02201f00,#02201f 12px)}#end .fuss>button:first-child{flex:1 1 100%}#end .fuss>.quiet{flex:1 1 0;font-size:19px;padding:11px 4px 9px;min-height:44px;white-space:nowrap}#schicht:not(.frei){width:80px;left:max(6px,env(safe-area-inset-left));gap:0}#schicht:not(.frei) button{min-height:0;padding:6px 2px;font-size:13px}#schicht.frei button{font-size:20px;min-height:44px;padding-right:36px}#schicht.frei button::after{width:26px}.kompl strong{font-size:16px}.kompl em{font-size:12px}.kompl:enabled em{display:none}.kompl:first-child span{transform:translateX(-72%)}.kompl:last-child span{transform:translateX(-26%)}.platte{position:sticky;top:0;align-self:start}h1{font-size:72px}.lead{font-size:16px}#reise,.fuss>button:first-child{font-size:26px;padding:13px 22px 11px}.band{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:3px;margin:0 0 10px}.lohn{margin:4px 0 8px}#levels .kopf{margin-bottom:8px}#levels .lead{margin-bottom:6px}}
 @media(max-width:640px){#toast{bottom:auto;top:max(16px,env(safe-area-inset-top));width:max-content;transform:translate(-50%,-30px)}#cards{grid-template-columns:minmax(0,1fr);gap:14px}#cards>button{flex-direction:row;text-align:left;gap:16px}.wahl{width:118px;margin:0;flex:none}.wahl i{display:none}#cards div:last-child{flex:1}#cards strong{font-size:29px}#pick .lead{font-size:16px}#score,#clock{font-size:42px}#pips i{width:16px;height:16px}#foot{bottom:130px}#adds{bottom:auto;top:150px;flex-direction:column}#adds svg{width:40px;height:24px}#pips{gap:5px}}
 @media(pointer:coarse){.wahl i{display:none}}
-@media(prefers-reduced-motion:reduce){#say.go{animation-timing-function:steps(1)}.kopf,.tafel{transform:none;transition:opacity .25s}.kompl span,#toast{transition:none}#efrei li.an,#efrei li.an .zahn,#ep .st i.an::after,#schicht.frei{animation:none}}
+/* Spielen am Handy: eine schmale Zeile oben, alles darunter gehört den Daumen */
+.touch{--o:max(12px,env(safe-area-inset-top));--l:max(16px,env(safe-area-inset-left));--r:max(14px,env(safe-area-inset-right));--u:max(16px,env(safe-area-inset-bottom));-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+.touch .hud{padding:0;text-shadow:0 0 3px #021b1a,0 0 10px #021b1a}
+.touch :is(#score,#hsp,#combo,#bar){position:absolute;left:var(--l);margin:0}
+.touch #score{top:var(--o);font-size:26px;line-height:26px}.touch #hsp{top:calc(var(--o) + 28px);font-size:16px;line-height:20px}
+.touch #combo{top:calc(var(--o) + 54px);font-size:24px;height:22px;line-height:22px}.touch #bar{top:calc(var(--o) + 78px);width:52px;height:3px}.touch #combo:empty+#bar{display:none}
+.touch .right{position:static}
+.touch :is(.mitte,#clock,#pips,#foot,#lives){position:absolute;left:50%;right:auto;bottom:auto;top:var(--o);width:min(340px,100vw - 196px);margin:0;transform:translateX(-50%);text-align:center;justify-content:center;white-space:nowrap}
+.touch .mitte{font-size:24px;line-height:24px}.touch .mitte div{height:7px;margin-top:5px}
+.touch #clock{font-size:34px;line-height:30px}.touch #pips{height:26px}.touch #pips i{width:17px;height:17px;flex:none}.touch #boss:not([hidden])~.right #pips{display:none}
+.touch #foot{top:calc(var(--o) + 34px)}.touch #foot #xp{width:100%;height:6px;margin:0}
+.touch #weap{display:block;margin-top:26px;opacity:0;transition:opacity .25s}.touch #weap.da{opacity:1}
+.touch #lives{top:calc(var(--o) + 42px);font-size:16px;line-height:20px;opacity:0}.touch #lives.da{animation:kurz 3.6s both}@keyframes kurz{0%{opacity:0}8%,80%{opacity:1}100%{opacity:0}}
+.touch #adds{display:none}
+.touch #halt{display:grid;place-items:center;position:absolute;top:calc(var(--o) - 6px);right:var(--r);width:48px;height:48px;min-height:0;padding:0;border-radius:50%;background:#02201fb8;box-shadow:inset 0 0 0 2px #f3ead259;color:var(--ink);visibility:hidden}.touch.play #halt{visibility:visible;pointer-events:auto}#halt::after{content:"";position:absolute;inset:-6px}#halt:active{background:#0a4a47}#halt svg{width:20px;height:20px}
+.touch :is(#kreuz,#kreuz2,#pfeile){display:block;position:absolute;left:0;top:0;width:0;height:0}
+:is(#kreuz,#kreuz2){opacity:0;transition:opacity .16s;will-change:transform}:is(#kreuz,#kreuz2) svg{position:absolute;left:-75px;top:-75px;width:150px;height:150px;overflow:visible;fill:none}
+.str{stroke:var(--ink);stroke-opacity:.6;stroke-width:2}.bahn{stroke:var(--ink);stroke-opacity:.2;stroke-width:4}.lade{stroke:var(--hue);stroke-width:5;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:0}.lade.voll{stroke:#ffc740}
+:is(#kreuz,#kreuz2) i{position:absolute;left:-24px;top:-24px;width:48px;height:48px;border-radius:50%;background:#f3ead242;box-shadow:inset 0 0 0 3px var(--ink)}
+#pfeile svg{position:absolute;left:-12px;top:-12px;width:24px;height:24px;opacity:0;fill:currentColor;stroke:#021b1a;stroke-width:1.6;stroke-linejoin:round;paint-order:stroke;will-change:transform}
+.touch #dhin{display:block;position:absolute;left:50%;top:67%;width:max-content;max-width:min(330px,100vw - 48px);margin:0;transform:translate(-50%,-50%);padding:8px 18px;border-radius:6px;background:#021b1ad9;font-size:18px;line-height:1.35;text-align:center;text-shadow:none;opacity:0;transition:opacity .25s}.touch #dhin.da{opacity:1}#dhin b{color:var(--hue)}
+.touch #pause .row{justify-content:center;flex-wrap:nowrap;gap:8px}.touch #pause .row button{font-size:20px;padding:12px 13px 10px;min-height:48px;white-space:nowrap}.touch #plist{max-height:calc(100dvh - 330px);overflow-y:auto;touch-action:pan-y;overscroll-behavior:contain;padding-bottom:16px;margin-bottom:-6px;-webkit-mask:linear-gradient(#000 calc(100% - 18px),#0000);mask:linear-gradient(#000 calc(100% - 18px),#0000)}.touch #plist .zahn{width:50px}
+@media(max-aspect-ratio:1/1){.touch #pause>div{gap:16px}.touch #pause h2{font-size:56px}}
+@media(max-height:560px) and (min-aspect-ratio:1/1){.touch #pause>div{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:1fr auto auto auto auto 1fr;gap:12px 40px;width:min(660px,100%);justify-items:center}.touch #pause h2{grid-row:2;font-size:60px}.touch #pwo{grid-row:3}.touch #res{grid-row:4}.touch #pause .row{grid-row:5}.touch #plist{grid-column:2;grid-row:1/-1;align-self:center;max-height:calc(100dvh - 48px);margin:0}}
+.touch.play #toast{top:calc(var(--o) + 70px);bottom:auto;padding:7px 16px;font-size:15px}.touch.play #toast b{font-size:22px}@media(min-aspect-ratio:1/1){.touch.play #toast{left:auto;right:calc(var(--r) + 60px);top:calc(var(--o) - 6px);transform:none}}
+@media(min-aspect-ratio:1/1){.touch :is(.mitte,#clock,#pips,#foot,#lives){left:calc(var(--l) + 108px);width:200px;transform:none;text-align:left;justify-content:flex-start}.touch #weap{margin-top:22px}.touch #dhin{top:auto;bottom:calc(var(--u) + 6px);transform:translateX(-50%);max-width:min(420px,44vw)}}
+@media(max-width:385px){.touch #score{font-size:22px}.touch .mitte{font-size:20px}}@media(max-width:340px){.touch #score{font-size:19px}.touch .mitte{font-size:18px}}
+@media(min-width:700px) and (min-height:700px){.touch{--o:max(20px,env(safe-area-inset-top));--l:max(24px,env(safe-area-inset-left));--r:max(24px,env(safe-area-inset-right))}.touch #score{font-size:38px;line-height:38px}.touch #hsp{top:calc(var(--o) + 42px);font-size:19px}.touch #combo{top:calc(var(--o) + 72px);font-size:32px;height:30px;line-height:30px}.touch #bar{top:calc(var(--o) + 104px);width:80px}.touch .mitte{font-size:32px;line-height:32px}.touch .mitte div{height:9px}.touch #clock{font-size:44px;line-height:40px}.touch #pips i{width:22px;height:22px}.touch #foot{top:calc(var(--o) + 46px)}.touch #lives{top:calc(var(--o) + 54px);font-size:18px}.touch.play #toast{top:calc(var(--o) + 84px)}.touch #dhin{font-size:21px}
+@media(min-aspect-ratio:1/1){.touch :is(.mitte,#clock,#pips,#foot,#lives){left:calc(var(--l) + 160px);width:280px}.touch.play #toast{top:calc(var(--o) - 6px)}}}
+@media(prefers-reduced-motion:reduce){#say.go,.touch #lives.da{animation-timing-function:steps(1)}.kopf,.tafel{transform:none;transition:opacity .25s}.kompl span,#toast{transition:none}#efrei li.an,#efrei li.an .zahn,#ep .st i.an::after,#schicht.frei{animation:none}}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
@@ -144,14 +173,15 @@ h1{font:900 clamp(76px,11.4vw,176px)/.78 var(--big);margin:0 0 18px -.03em}h2{fo
 <script>window.PARADOX_ART = 'app';</script>
 <canvas id="c"></canvas>
 <div class="hud">
+  <div id="pfeile" aria-hidden="true"></div><div id="kreuz" aria-hidden="true"></div><div id="kreuz2" aria-hidden="true"></div>
   <div id="score">0</div><div id="combo"></div><div id="bar"></div><div id="hsp" class="sp">0</div>
   <div id="goal" class="mitte" hidden><span></span><div><i></i></div></div>
   <div id="boss" class="mitte" hidden><span></span><div><i></i></div></div>
   <div class="right"><div id="clock" hidden></div><div id="pips"></div><div id="lives"></div></div>
   <div id="say"><b></b><span></span></div>
   <div id="foot"><div id="xp" hidden><i></i></div><span id="weap"></span></div><div id="adds"></div><div id="geister" aria-hidden="true"></div>
+  <p id="dhin" role="status"></p><button id="halt" aria-label="Pause"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3v14M14 3v14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></button>
 </div>
-<button id="touch">Dash</button>
 <section class="screen lage" id="menu">
   <div class="kopf"><h1>Paradox</h1><p class="lead">Alle 20 Sekunden spult die Zeit zurück, und dein früheres Ich kämpft neben dir. Bis es sich gegen dich wendet.</p></div>
   <div class="platte"><div class="kranz" id="modes" role="group" aria-label="Weitere Modi"></div></div>
@@ -180,7 +210,7 @@ h1{font:900 clamp(76px,11.4vw,176px)/.78 var(--big);margin:0 0 18px -.03em}h2{fo
   <div class="tafel"><div id="ziel"></div><p id="where"></p><button class="klinke" data-offline></button></div>
 </section>
 <section class="screen blende" id="pick"><h2 id="pt"></h2><p id="ps" class="lead"></p><div id="cards"></div></section>
-<section class="screen blende" id="pause"><div><h2>Pause</h2><ul id="plist"></ul><button id="res">Weiter</button><div class="row"><button id="mute" class="quiet"></button><button id="quit" class="quiet">Lauf beenden</button></div></div></section>
+<section class="screen blende" id="pause"><div><h2>Pause</h2><p id="pwo" hidden></p><ul id="plist"></ul><button id="res">Weiter</button><div class="row"><button id="mute" class="quiet"></button><button id="ruettel" class="quiet" hidden></button><button id="quit" class="quiet">Lauf beenden</button></div></div></section>
 <section class="screen lage" id="end">
   <div class="kopf"><h2 id="et"></h2></div>
   <div class="platte" role="img" aria-label="Deine Flugspuren aus diesem Lauf im Zifferblatt"></div><canvas id="art" width="720" height="720"></canvas>
@@ -1169,7 +1199,18 @@ function bot(G) {
   let a = p.a; if (tgt) { const t = td / 38, vx = tgt.vx || 0, vz = tgt.vz || 0; a = Math.atan2(tgt.z + vz * t - p.z, tgt.x + vx * t - p.x); }
   return { mx, mz, a: p.a + angD(p.a, a) * .35, fire: !!tgt, dash: best > 28 };
 }
-if (typeof module !== 'undefined') module.exports = { radius, layout, bubbles, fields, norm, Sim, bot };
+// Selbstzielen am Handy: der nächste Gegner, den das Schiff treffen kann. Bleibt bei seinem Ziel, solange kein anderer deutlich besser liegt.
+// Liefert den Gegner, die Richtung mit Vorhalt und ob ein Schuss dort überhaupt ankommt.
+const WEITE = { puls: 38, faecher: 14, lanze: 44, schwarm: 31, nova: 16, diskus: 60, bumerang: 27, rakete: 37 }, TEMPO = { puls: 38, faecher: 32, lanze: 66, schwarm: 21, nova: 24, diskus: 27, bumerang: 36, rakete: 30 };
+function wahlZiel(G, alt) {
+  const p = G.p, w = G.weapon, blind = w === 'schwarm' || w === 'nova' || w === 'diskus', weit = WEITE[w] * Math.min(1.7, G.R / R0) * (1 + .1 * G.gl('fernrohr')); let e = null, eq = 1e9, frei = false;
+  for (const L of [G.en, G.foes]) for (const q of L) {
+    if (q.hp <= 0 || L === G.en && q.age < 20 || L === G.foes && G.tick < q.hitAt) continue; const d = Math.hypot(q.x - p.x, q.z - p.z), c = G.clear(p.x, p.z, q.x, q.z);
+    const k = d + (c ? 0 : blind ? 6 : 22) + (d > weit ? 12 : 0) - (q.chef ? 7 : 0) - (q.type === 'h' || q.type === 'o' ? 3 : 0) + (G.ke ? q.type === 'd' ? Math.hypot(q.x - G.ke.x, q.z - G.ke.z) * .6 - 8 : 6 : 0) - (q === alt ? 5 : 0); if (k < eq) { eq = k; e = q; frei = c; }
+  }
+  if (!e) return null; const d = Math.hypot(e.x - p.x, e.z - p.z), t = Math.min(1.2, d / TEMPO[w]); return { e, d, a: Math.atan2(e.z + (e.z - e.pz) * 60 * t - p.z, e.x + (e.x - e.px) * 60 * t - p.x), feuer: (frei || blind) && d < weit + 3 };
+}
+if (typeof module !== 'undefined') module.exports = { radius, layout, bubbles, fields, norm, Sim, bot, wahlZiel };
 </script>
 <script>
 'use strict';
@@ -1374,10 +1415,10 @@ class Gfx {
       const v = Math.hypot(P[o + 3], P[o + 4], P[o + 5]) || 1, f = P[o + 6] / P[o + 7]; this.s(3, P[o], P[o + 1], P[o + 2], P[o + 8] * (.4 + f * .6), [P[o + 9], P[o + 10], P[o + 11]], f * 1.6, P[o + 3] / v, P[o + 4] / v, P[o + 5] / v, Math.min(1.1, v * .03));
     }
   }
-  camera(tx, tz, orbit, zoom) {
-    const asp = this.w / this.h, dist = Math.min(108, Math.max(61, 68 / asp)) * (zoom || 1), sh = this.calm ? 0 : this.shake * this.shake, r = () => (Math.random() - .5) * sh * 2.2;
+  camera(tx, tz, orbit, zoom, hand) { // hand: Entfernung und Neigung am Handy
+    const asp = this.w / this.h, dist = hand ? hand.dist : Math.min(108, Math.max(61, 68 / asp)) * (zoom || 1), hoch = hand ? hand.steil : .83, weg = hand ? Math.sqrt(1 - hoch * hoch) : .56, sh = this.calm ? 0 : this.shake * this.shake, r = () => (Math.random() - .5) * sh * 2.2;
     // Zielen rechnet mit der ruhigen Kamera, gezeichnet wird mit der wackelnden.
-    const base = [tx + Math.sin(orbit) * dist * .56, dist * .83, tz + Math.cos(orbit) * dist * .56]; this.look(base, tx, tz); this.aim = { eye: this.eye, f: this.f, cr: this.cr, cu: this.cu };
+    const base = [tx + Math.sin(orbit) * dist * weg, dist * hoch, tz + Math.cos(orbit) * dist * weg]; this.look(base, tx, tz); this.aim = { eye: this.eye, f: this.f, cr: this.cr, cu: this.cu };
     this.look(base.map(v => v + r()), tx, tz);
   }
   look(e, tx, tz) {
@@ -1563,7 +1604,7 @@ class Gfx {
     if (v.p && o.aim) { // Zeiger am Schiff: wo sind Gegner, die gerade nicht im Bild sind?
       const A = v.p[0], B = v.p[1], M = this.vp, off = (x, z) => { const w = M[3] * x + M[11] * z + M[15]; return Math.abs((M[0] * x + M[8] * z + M[12]) / w) > .97 || Math.abs((M[1] * x + M[9] * z + M[13]) / w) > .97; };
       const point = (x, z, c, k) => { const d = Math.hypot(x - A, z - B) || 1, dx = (x - A) / d, dz = (z - B) / d; this.s(3, A + dx * 4.6, .3, B + dz * 4.6, .3, c, k, dx, 0, dz, .55); };
-      for (const f of v.fo) if (off(f.x, f.z)) point(f.x, f.z, HUES[f.ei % 8], 2.2); for (let i = 0; i < v.en.length; i += 8) if (v.en[i] !== 'd' && off(v.en[i + 1], v.en[i + 2]) && Math.hypot(v.en[i + 1] - A, v.en[i + 2] - B) < 40) point(v.en[i + 1], v.en[i + 2], RED, .8);
+      if (!o.hand) for (const f of v.fo) if (off(f.x, f.z)) point(f.x, f.z, HUES[f.ei % 8], 2.2); if (!o.hand) for (let i = 0; i < v.en.length; i += 8) if (v.en[i] !== 'd' && off(v.en[i + 1], v.en[i + 2]) && Math.hypot(v.en[i + 1] - A, v.en[i + 2] - B) < 40) point(v.en[i + 1], v.en[i + 2], RED, .8);
       for (let i = 0; i < v.chf.length; i += 4) if (Math.hypot(v.chf[i] - A, v.chf[i + 1] - B) > 8) point(v.chf[i], v.chf[i + 1], GOLD, off(v.chf[i], v.chf[i + 1]) ? 2.2 : 1); if (v.ke && off(v.ke[0], v.ke[1])) point(v.ke[0], v.ke[1], v.ke[5] ? RED : GOLD, 2);
       if (v.zo && Math.hypot(v.zo[0] - A, v.zo[1] - B) > v.zo[2]) point(v.zo[0], v.zo[1], GOLD, 2); for (let i = 0; i < v.it.length; i += 4) if (v.it[i + 2] === 'q' && Math.hypot(v.it[i] - A, v.it[i + 1] - B) > 7) point(v.it[i], v.it[i + 1], GOLD, off(v.it[i], v.it[i + 1]) ? 2 : .9);
     }
@@ -2178,6 +2219,74 @@ const Welt = (() => {
   };
 })();
 </script>
+<script>
+'use strict';
+// PARADOX – Handy: Ein Daumen fliegt, das Schiff zielt selbst, der zweite Daumen übernimmt das Zielen, kurz tippen ist Dash.
+// Greift nur bei Berührung. Mit Maus, Tastatur oder Gamepad läuft hiervon nichts.
+
+// Was die Finger gerade tun. Rechnet nur mit Zahlen, damit es sich ohne Bildschirm testen lässt.
+class Daumen {
+  constructor() { this.mv = null; this.am = null; this.ri = null; this.rest = null; this.fremd = new Map(); }
+  ab(id, x, y, t) { // Finger kommt auf. Der erste fliegt, der zweite zielt, jeder weitere kann nur tippen.
+    const q = { id, x, y, x0: x, y0: y, ox: x, oy: y, t, weit: 0, w: null, neu: false };
+    if (!this.mv) this.mv = q; else if (!this.am) { this.am = q; if (t - this.mv.t < 250 && this.mv.x0 > x && this.mv.weit < 10) { q.neu = this.mv.neu = true; [this.mv, this.am] = [this.am, this.mv]; } } // beide fast zugleich: links fliegt, rechts zielt
+    else this.fremd.set(id, q);
+  }
+  finde(id) { return this.mv && this.mv.id === id ? this.mv : this.am && this.am.id === id ? this.am : this.fremd.get(id); }
+  zug(id, x, y) {
+    const q = this.finde(id); if (!q) return; q.x = x; q.y = y; q.weit = Math.max(q.weit, Math.hypot(x - q.x0, y - q.y0)); const d = Math.hypot(x - q.ox, y - q.oy);
+    if (d > Daumen.R) { const k = 1 - Daumen.R / d; q.ox += (x - q.ox) * k; q.oy += (y - q.oy) * k; } // das Steuerkreuz wandert mit
+    if (d > 11) q.w = Math.atan2(y - q.oy, x - q.ox); if (q === this.mv) { const v = this.flug(); if (Math.hypot(...v) > .2) this.ri = Math.atan2(v[1], v[0]); }
+  }
+  auf(id, t, weg) { // Finger geht hoch. Liefert true, wenn es ein kurzes Tippen war.
+    const q = this.finde(id); if (!q) return false; const tipp = !weg && t - q.t < 240 && q.weit < 14; this.fremd.delete(id);
+    if (q === this.am) this.am = null; else if (q === this.mv) { this.mv = null; if (tipp && this.am && this.am.neu) { this.mv = this.am; this.am = null; } else if (!tipp) this.rest = [q.ox, q.oy]; } return tipp;
+  }
+  los() { this.mv = this.am = null; this.fremd.clear(); }
+  flug() { const q = this.mv; if (!q) return [0, 0]; const x = q.x - q.ox, y = q.y - q.oy, d = Math.hypot(x, y), l = Math.min(1, Math.max(0, (d - 5) / 29)); return d ? [x / d * l, y / d * l] : [0, 0]; } // nach einem halben Daumen volle Fahrt
+  get ziel() { return this.am ? this.am.w : null; } // erst wenn der zweite Daumen zieht, bestimmt er die Richtung
+}
+Daumen.R = 52;
+
+// Was man davon sieht: Steuerkreuze, Pfeile am Rand, kurze Hinweise
+class HandyBild {
+  constructor($) {
+    const striche = r => Array.from({ length: 24 }, (_, i) => { const a = i * Math.PI / 12, l = i % 6 ? i % 2 ? 4 : 7 : 12, c = Math.cos(a), s = Math.sin(a); return `M${((r - l) * c).toFixed(1)} ${((r - l) * s).toFixed(1)}L${(r * c).toFixed(1)} ${(r * s).toFixed(1)}`; }).join('');
+    const blatt = ring => `<svg viewBox="-75 -75 150 150" aria-hidden="true"><path class="str" d="${striche(56)}"/>${ring ? '<circle class="bahn" r="65"/><circle class="lade" r="65" pathLength="100" transform="rotate(-90)"/>' : ''}</svg><i></i>`;
+    this.k = [$('kreuz'), $('kreuz2')]; this.k.forEach((e, i) => { e.innerHTML = blatt(!i); e.knopf = e.querySelector('i'); }); this.lade = this.k[0].querySelector('.lade'); this.bahn = $('pfeile'); this.hin = $('dhin'); this.pf = []; this.alt = {};
+    this.bahn.innerHTML = '<svg viewBox="-12 -12 24 24" aria-hidden="true"><path d="M10 0-8-9-4 0-8 9Z"/></svg>'.repeat(9); this.pf = [...this.bahn.children];
+  }
+  setz(el, k, v) { if (el['_' + k] !== v) { el['_' + k] = v; el.style[k] = v; } } // nur anfassen, was sich ändert
+  kreuz(i, q, ruhe, leise, dash) {
+    const e = this.k[i], x = q ? q.ox : ruhe ? ruhe[0] : 0, y = q ? q.oy : ruhe ? ruhe[1] : 0; this.setz(e, 'opacity', q ? leise ? '.62' : '1' : ruhe ? '.42' : '0'); if (!q && !ruhe) return;
+    this.setz(e, 'transform', `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`); let a = q ? q.x - q.ox : 0, b = q ? q.y - q.oy : 0; const d = Math.hypot(a, b), m = 36; if (d > m) { a *= m / d; b *= m / d; } this.setz(e.knopf, 'transform', `translate(${a.toFixed(1)}px,${b.toFixed(1)}px)`);
+    if (dash !== undefined) { const v = String(Math.round(100 - 100 * dash)); if (this.alt.dash !== v) { this.alt.dash = v; this.lade.style.strokeDashoffset = v; this.lade.classList.toggle('voll', dash >= 1); } }
+  }
+  // Gegner außerhalb des Bildes: je näher, desto größer. Dicht beieinander liegende teilen sich einen Pfeil.
+  pfeile(l, von, rand) {
+    const da = []; for (const p of l.sort((a, b) => a.d - b.d)) {
+      if (da.length >= this.pf.length) break; const dx = p.x - von[0], dy = p.y - von[1], k = Math.min(dx > 0 ? (rand[2] - von[0]) / dx : dx < 0 ? (rand[0] - von[0]) / dx : 9, dy > 0 ? (rand[3] - von[1]) / dy : dy < 0 ? (rand[1] - von[1]) / dy : 9), X = von[0] + dx * Math.max(0, k), Y = von[1] + dy * Math.max(0, k);
+      if (da.some(q => Math.hypot(q.X - X, q.Y - Y) < 30)) continue; da.push({ X, Y, w: Math.atan2(dy, dx) * 180 / Math.PI, g: Math.max(.75, 1.75 - p.d * .028), c: p.c });
+    }
+    this.pf.forEach((e, i) => { const q = da[i]; this.setz(e, 'opacity', q ? '1' : '0'); if (!q) return; this.setz(e, 'transform', `translate(${q.X.toFixed(1)}px,${q.Y.toFixed(1)}px) rotate(${q.w.toFixed(0)}deg) scale(${q.g.toFixed(2)})`); this.setz(e, 'color', q.c); }); return da.length;
+  }
+  hinweis(t) { if (this.alt.t === t) return; this.alt.t = t; if (t) this.hin.innerHTML = t; this.hin.classList.toggle('da', !!t); }
+}
+
+// Die drei Hinweise der ersten Runde. Jeder verschwindet für immer, sobald man es einmal gemacht hat.
+const LEHRE = {
+  T: ['<b>Ziehen</b> und losfliegen', '<b>Kurz tippen</b> für Dash', '<b>Zweiter Daumen</b> zielt selbst'],
+  n: (() => { try { return Math.min(3, +localStorage.getItem('paradox-daumen') || 0); } catch { return 0; } })(), t: 0, z: 0,
+  weiter() { this.n++; this.t = this.z = 0; try { localStorage.setItem('paradox-daumen', this.n); } catch {} },
+  // dt: vergangene Spielzeit, tat: was die Daumen gerade tun. Liefert den Text, der jetzt dastehen soll.
+  schritt(dt, tat) {
+    if (this.n > 2) return ''; this.z += dt; if ([tat.fliegt, tat.dash, tat.zielt][this.n]) this.t += this.n === 1 ? 9 : dt; if (this.t > .7) { this.weiter(); return ''; }
+    if (this.n === 2 && this.z > 14) { this.weiter(); return ''; } // wer mit einem Daumen spielt, braucht den dritten nicht
+    return this.n && this.z < 1.2 ? '' : this.T[this.n];
+  },
+};
+if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
+</script>
 <script id="haupt">
 'use strict';
 // PARADOX – Ablauf, Eingabe, Anzeige und Menüs.
@@ -2186,9 +2295,10 @@ const Welt = (() => {
   const fmt = n => Math.round(n).toLocaleString('de-DE'), mmss = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
   let gfx, welt; try { gfx = new Gfx(cv, calm); welt = new Welt(gfx, calm); } catch (e) { gfx = null; console.error(e); $('menu').classList.add('ohne'); $('menu').querySelector('.kopf').innerHTML = '<h1>Paradox</h1><p class="lead">Dieses Spiel braucht WebGL 2. Bitte aktiviere die Hardwarebeschleunigung oder nutze einen aktuellen Browser.</p>'; }
   const snd = new Sound(), P = new Profile();
-  let S, demo = true, phase = 'play', hist = [], acc = 0, ts = 1, rt = 0, view, paused = false, last = 0, shown = 0, turned = 0, cam = [0, 0], freeze = 0, slowT = 0, died = false, touch = false, pickAt = 0, aimLen = 12, chrono = 0, actT = 0;
+  let S, demo = true, phase = 'play', hist = [], acc = 0, ts = 1, rt = 0, view, paused = false, last = 0, shown = 0, turned = 0, cam = [0, 0], freeze = 0, slowT = 0, died = false, touch = matchMedia('(pointer: coarse)').matches, pickAt = 0, aimLen = 12, chrono = 0, actT = 0;
   let mode = 'level', nr = 1, cur = null, banked = [0, 0], got = [], gain = 0; // gewählter Modus, Rücksprungziel, Optionen des Laufs, schon gutgeschriebene Beute
-  const dev = { auto: false }, keys = {}, mouse = { x: 0, y: -.3, down: false }, st = { mv: null, am: null }; let dashBuf = 0;
+  const dev = { auto: false }, keys = {}, mouse = { x: 0, y: -.3, down: false }, daumen = new Daumen(), hb = new HandyBild($); let dashBuf = 0, zielA = null, wartet = false, vor = [0, 0], hatDash = false; // am Handy: gewähltes Ziel, Warten auf den Daumen, Blick zu den Gegnern
+  B.classList.toggle('touch', touch);
   const { css, WICON, tri, AICON, IICON, svg, mapArt, zahn, lookBild } = UHR;
   const hueNow = () => S.final ? IVORY : HUES[S.echoes.length % 8];
   const say = (a, b) => { const e = $('say'); e.children[0].textContent = a; e.children[1].textContent = b || ''; e.classList.remove('go'); void e.offsetWidth; e.classList.add('go'); };
@@ -2196,7 +2306,7 @@ const Welt = (() => {
   const ORTE = { menu: 'titel', levels: 'level', shop: 'werk', schiff: 'schiff', goals: 'ziele', end: 'ende', pick: 'wahl', pause: 'pause' }; let ohneFlug = false, orteNeu = true;
   const fensterAn = () => ['freunde', 'offline'].some(id => $(id).classList.contains('on'));
   const screen = (id, fertig) => {
-    const alt = screen.id, seite = LAGEN.includes(id), vonSeite = LAGEN.includes(alt) || alt === 'end'; for (const s of document.querySelectorAll('.screen')) s.classList.toggle('on', s.id === id); B.classList.toggle('play', !demo && !id); screen.id = id; orteNeu = true; if (!seite) $('schicht').classList.add('weg'); if (!welt || alt === id) return; $('pick').style.animationDelay = vonSeite ? '.45s' : '0s';
+    const alt = screen.id, seite = LAGEN.includes(id), vonSeite = LAGEN.includes(alt) || alt === 'end'; for (const s of document.querySelectorAll('.screen')) s.classList.toggle('on', s.id === id); B.classList.toggle('play', !demo && !id); screen.id = id; setTimeout(wach); orteNeu = true; if (!seite) $('schicht').classList.add('weg'); if (!welt || alt === id) return; $('pick').style.animationDelay = vonSeite ? '.45s' : '0s';
     welt.setz(mass()); const ms = alt === undefined ? 1500 : ohneFlug ? 1 : id === 'pause' ? 420 : id === 'pick' ? vonSeite ? 900 : 320 : id === null ? vonSeite ? 900 : 200 : id === 'end' ? 950 : LAGEN.includes(alt) ? 700 : 850; ohneFlug = false; welt.geh(ORTE[id] || null, ms, fertig); if (alt !== undefined && ms > 600) snd.sfx(id ? 'flug' : 'tauch');
   };
   const toast = (a, b) => { toast.q = [...(toast.q || []), [a, b]]; if (toast.q.length === 1) (function next() { const e = $('toast'), [a, b] = toast.q[0]; e.textContent = ''; const t = document.createElement('b'); t.textContent = a; e.append(t, b); e.classList.add('on'); snd.sfx('goal'); setTimeout(() => { e.classList.remove('on'); setTimeout(() => { toast.q.shift(); if (toast.q.length) next(); }, 350); }, 2900); })(); };
@@ -2207,7 +2317,7 @@ const Welt = (() => {
   let geister = [], zw = [], gLoop = 0, nah = 0; // Freunde im Tageslauf, Punkte nach jeder Schleife, Schleife der Geister, Nähe der Kamera auf der Seite Schiff
   function demoRun(map) { demo = true; S = new Sim(Math.random() * 1e9 | 0, { game: 'tag', map: map || MAPIDS[Math.random() * MAPIDS.length | 0] }); view = null; hist = []; died = false; if (gfx) { gfx.R = S.R; welt.neueArena(); } phase = 'play'; paused = false; beginLoop(); }
   function start(o) { // o: { game, map, diff, from, nr }
-    snd.start(); snd.muffle(false); paused = false; demo = false; cur = o; const t = today(), d = P.d; got = []; gain = 0; zw = []; nah = 0; if (o.nr) nr = o.nr;
+    snd.start(); snd.muffle(false); paused = false; demo = false; cur = o; const t = today(), d = P.d; got = []; gain = 0; zw = []; nah = 0; if (o.nr) nr = o.nr; daumen.los(); zielA = null; wartet = false; vor = [0, 0]; start.neu = true; voll();
     { const l = o.game === 'tag' ? P.rangliste(t.k).filter(q => !q.ich) : [], s = d.tag && d.tag.d === t.k ? d.tag.s : 0, ueber = l.filter(q => q.s > s).reverse(); geister = [...new Set([l[0], ...ueber, ...l])].filter(Boolean).slice(0, 3); $('geister').innerHTML = geister.map(q => `<span>${q.n}</span>`).join(''); } // der Beste und die nächsten, die du noch schlagen kannst
     S = new Sim(o.from ? o.from.seed : o.game === 'tag' ? t.seed : o.nr ? levelSeed(o.nr) : Math.random() * 1e9 | 0, { game: o.game, map: o.game === 'tag' ? t.map : o.map, diff: o.from ? o.from.diff : o.game === 'tag' ? 1 : o.diff, gear: o.game === 'tag' ? {} : P.gear(), open: o.game === 'tag' ? undefined : P.arms(), ...(o.nr ? { nr: o.nr, weapon: P.free('waffe', d.lw) ? d.lw : 'puls', rs: Math.random() * 1e9 | 0, help: P.help(o.nr) } : {}) });
     if (o.from) S.load(o.from); view = null; shown = S.score; hist = []; died = false; gfx.R = S.R; banked = [0, S.kills]; if (o.game === 'tag') cur.day = t.k;
@@ -2256,7 +2366,7 @@ const Welt = (() => {
   let lvl = null; // Aufstieg im Ansturm
   function toLevel() { S.pend--; lvl = S.offerLevel(); phase = 'pick'; mouse.down = false; snd.sfx('goal'); snd.muffle(true); cards(`Aufstieg ${S.lvl - S.pend}`, 'Wähle eine Verstärkung.', lvl.map((o, i) => o.t === 'm' ? mCard(o.id, `l="${i}" data-x`) : o.t === 'w' ? wCard(o.id, `l="${i}" data-x`) : `<button data-l="${i}">${o.t === 'h' ? wahl('a_flick', AICON.flick) : wahl('a_fund', '<path d="M100 14 128 60l-28 46-28-46Z" stroke="#7dffde"/><path d="M42 40 54 60 42 80 30 60ZM158 40l12 20-12 20-12-20Z" stroke="#7dffde"/>')}<div><strong>${o.t === 'h' ? 'Reparatur' : 'Splitterfund'}</strong>${o.t === 'h' ? 'Du bekommst zwei Leben zurück.' : '15 Zeitsplitter für die Werkstatt.'}</div></button>`).join('')); screen('pick'); }
   function choose(b) {
-    if (!b || phase !== 'pick' || performance.now() - pickAt < 250) return; snd.sfx('pick');
+    if (!b || phase !== 'pick' || performance.now() - pickAt < (touch ? 450 : 250)) return; snd.sfx('pick');
     if (b.dataset.l) { S.take(lvl[+b.dataset.l]); hud(true); if (S.pend) return toLevel(); phase = 'play'; S.p.inv = Math.max(S.p.inv, 50); ts = .15; snd.muffle(false); screen(null); return; } // sanft zurück ins Spiel
     if (b.dataset.w) S.weapon = b.dataset.w; else S.mods.add(b.dataset.m); if (toAddon()) return; S.begin(); beginLoop();
   }
@@ -2322,7 +2432,7 @@ const Welt = (() => {
       if (e.t === 'shot') { q(e.own < 0 ? 'shot' : 'echo', e.w); if (gfx && nah < .5) gfx.s(0, e.x + Math.cos(e.a) * 1.4, .7, e.z + Math.sin(e.a) * 1.4, 1.6, c, 1.2); if (e.w === 'nova') gfx.wave(e.x, e.z, .5); if (e.own < 0 && e.w === 'lanze') gfx.shake = Math.max(gfx.shake, .3); }
       else if (e.t === 'hit') { q('hit'); gfx.burst(e.x, e.z, 4, 11, c, .16); }
       else if (e.t === 'kill') { const b = e.type === 'w', thin = Math.max(.3, 1 - S.en.length / 40); q('kill', S.mult - 1); gfx.burst(e.x, e.z, (b ? 120 : 38) * thin, b ? 30 : 20, [1, .3, .12], .3); gfx.burst(e.x, e.z, 14, 14, c, .24); gfx.wave(e.x, e.z, b ? 2.2 : .8); gfx.knall(e.x, e.z, b || e.chef, c); gfx.shake = Math.max(gfx.shake, b ? .8 : .36); if (!demo && e.own < 0) freeze = b ? .07 : .018; }
-      else if (e.t === 'hurt') { q('hurt'); gfx.wave(e.x, e.z, 1.8); gfx.burst(e.x, e.z, 60, 24, IVORY, .3); gfx.shake = 1; gfx.ab = 1; if (!demo) { gfx.red = 1; slowT = .5; } }
+      else if (e.t === 'hurt') { q('hurt'); ruettel(45); gfx.wave(e.x, e.z, 1.8); gfx.burst(e.x, e.z, 60, 24, IVORY, .3); gfx.shake = 1; gfx.ab = 1; if (!demo) { gfx.red = 1; slowT = .5; } }
       else if (e.t === 'die') { gfx.burst(e.x, e.z, 240, 34, IVORY, .36, 1.4); gfx.wave(e.x, e.z, 3); slowT = 1.4; }
       else if (e.t === 'dash') { q('dash'); gfx.wave(e.x, e.z, .5); }
       else if (e.t === 'echoend') { gfx.burst(e.x, e.z, 90, 18, HUES[e.ei % 8], .26); gfx.wave(e.x, e.z, 1); }
@@ -2351,7 +2461,7 @@ const Welt = (() => {
       else if (e.t === 'brut') { q('brut'); gfx.burst(e.x, e.z, 14, 9, ENC.o, .2); gfx.wave(e.x, e.z, .6); }
       else if (e.t === 'flick') { q('flick'); gfx.bolt(e); gfx.burst(e.x2, e.z2, 8, 7, [1, .8, .85], .15, 1.2); }
       else if (e.t === 'phase') { q('phase'); gfx.wave(e.x, e.z, 3.2); gfx.burst(e.x, e.z, 200, 34, RED, .36, 1.2); gfx.shake = 1; gfx.ab = 1; slowT = .5; }
-      else if (e.t === 'bossdown') { q('bossdown'); for (let i = 0; i < 3; i++) gfx.burst(e.x, e.z, 260, 24 + i * 14, [[1, .3, .12], IVORY, MINT][i], .42, 1.4); gfx.knall(e.x, e.z, true, IVORY); gfx.wave(e.x, e.z, 3.6); gfx.shake = 1; gfx.ab = 1; slowT = 1.2; if (S.kind === 'sturm') { snd.fin = false; if (!demo) say('Besiegt', BOSSES[e.bk].n); } }
+      else if (e.t === 'bossdown') { q('bossdown'); ruettel([50, 40, 50, 40, 140]); for (let i = 0; i < 3; i++) gfx.burst(e.x, e.z, 260, 24 + i * 14, [[1, .3, .12], IVORY, MINT][i], .42, 1.4); gfx.knall(e.x, e.z, true, IVORY); gfx.wave(e.x, e.z, 3.6); gfx.shake = 1; gfx.ab = 1; slowT = 1.2; if (S.kind === 'sturm') { snd.fin = false; if (!demo) say('Besiegt', BOSSES[e.bk].n); } }
       else if (e.t === 'wave') { snd.layers = Math.min(6, (snd.base || 1) + e.w); if (e.w && !demo) { q('wave'); bank(); hist = []; hud(true); } }
       else if (e.t === 'grow') { q('grow'); gfx.wave(0, 0, 2.6); if (!demo) say('Mehr Raum', 'Die Arena wächst.'); }
       else if (e.t === 'chrono') { q('chrono'); for (const [x, z] of [[e.x, e.z], [e.x2, e.z2]]) { gfx.wave(x, z, 2.4); gfx.burst(x, z, 110, 24, IVORY, .3); } gfx.shake = .8; slowT = .6; chrono = .8; if (!demo) say('Zeit zurück', S.mods.lv('uhr') > S.uhrUsed ? 'Noch eine Notrückspulung übrig.' : 'Deine Notrückspulung ist verbraucht.'); }
@@ -2360,22 +2470,56 @@ const Welt = (() => {
     S.ev.length = 0;
   }
   let pickup = 0;
+
+  // --- Handy ---
+  // Statt fester Entfernung gilt ein festes Maß: so viele Pixel je Meter, dass man Schüsse gut sieht. Die Arena rückt aus der Daumenzone.
+  let feld = null; const messe = () => { const h = innerHeight > innerWidth, r = $('halt').getBoundingClientRect(), l = $('score').getBoundingClientRect(); feld = { h, oben: Math.max(56, r.bottom + 6), unten: h ? innerHeight * .24 : 12, links: Math.max(16, l.left), rechts: Math.max(16, innerWidth - r.right) }; };
+  function handKamera(dt) {
+    if (!feld || !feld.oben) messe(); const W = innerWidth, h = innerHeight, k = Math.min(W, h), ppm = Math.min(16, Math.max(8.6, k / 37)), steil = feld.h ? .92 : .86, hx = W / 2 / ppm, hz = (h - feld.oben - feld.unten) / 2 / ppm / steil, R = gfx.R + 2.5, gx = Math.max(0, R - hx), gz = Math.max(0, R - hz), p = view.p || [S.p.x, S.p.z];
+    let lx = 0, lz = 0; if (phase === 'play' && !calm) { // sanfter Blick zu den nächsten Gegnern
+      const l = []; for (const L of [S.en, S.foes]) for (const e of L) if (e.hp > 0) l.push([(e.x - p[0]) ** 2 + (e.z - p[1]) ** 2, e]); l.sort((a, b) => a[0] - b[0]); const n = Math.min(4, l.length); for (let i = 0; i < n; i++) { lx += (l[i][1].x - p[0]) / n; lz += (l[i][1].z - p[1]) / n; } const d = Math.hypot(lx, lz), v = d ? Math.min(d * .35, 4.5) / d : 0; lx *= v; lz *= v;
+    }
+    vor[0] += (lx - vor[0]) * Math.min(1, dt * 1.4); vor[1] += (lz - vor[1]) * Math.min(1, dt * 1.4); const eng = (v, g) => Math.max(-g, Math.min(g, v)), bei = (c, q, m) => Math.max(q - m, Math.min(q + m, c)); // am Rand hört der Blick auf, das Schiff bleibt immer im Bild
+    return { x: bei(eng(p[0] * gx / gfx.R + vor[0], gx), p[0], Math.max(4, hx - 5)), z: bei(eng(p[1] * gz / gfx.R + vor[1], gz), p[1], Math.max(4, hz - 4)), tief: (feld.unten - feld.oben) / 2 / ppm / steil - 1.6, dist: h / 2 / (ppm * Math.tan(.36)), steil };
+  }
+  const ROT = '#ff5a3c', ruhe = () => { const h = feld && feld.h; return daumen.rest && daumen.rest[2] === h ? daumen.rest : h ? [innerWidth * .5, innerHeight * .8] : [Math.max(96, (feld ? feld.links : 16) + 84), innerHeight * .66]; };
+  function handBild(wdt) { // jedes Bild: Steuerkreuze, Pfeile, Hinweise
+    const an = phase === 'play' && !paused; if (daumen.rest && daumen.rest.length < 3) daumen.rest = [Math.max(80, Math.min(innerWidth - 80, daumen.rest[0])), Math.max(innerHeight * .4, Math.min(innerHeight - 80, daumen.rest[1])), feld && feld.h];
+    const n = 1 + S.mods.lv('dash2'), reload = Math.round(52 * (1 - .09 * S.gl('rad'))), ueber = q => { if (!q) return false; const g = gfx.ground(q.ox / innerWidth * 2 - 1, 1 - q.oy / innerHeight * 2); return norm(S.sh, g[0], g[1]) < gfx.R + 1; };
+    hb.kreuz(0, an ? daumen.mv : null, an ? ruhe() : null, ueber(daumen.mv), Math.min(1, (S.p.ch + (S.p.ch < n ? 1 - Math.max(0, S.p.dcd) / reload : 0)) / n)); hb.kreuz(1, an && daumen.am && daumen.ziel !== null ? daumen.am : null, null, ueber(daumen.am));
+    const l = []; if (an && view.p) { const W = innerWidth, h = innerHeight, von = gfx.auf(view.p[0], .6, view.p[1]), p = view.p, dazu = (x, z, c) => { const [a, b] = gfx.auf(x, .6, z); if (a < .015 || a > .985 || b < .015 || b > .985) l.push({ x: a * W, y: b * h, d: Math.hypot(x - p[0], z - p[1]), c }); };
+      for (const e of S.en) if (e.hp > 0 && e.age > 10) dazu(e.x, e.z, e.chef ? '#ffc740' : ROT); for (const f of S.foes) if (f.hp > 0) dazu(f.x, f.z, css(HUES[f.ei % 8])); hb.pfeile(l, [von[0] * W, von[1] * h], [feld.links + 4, feld.oben + 12, W - feld.rechts - 4, h - (feld.h ? 96 : 18)]); } else hb.pfeile([], [0, 0], [0, 0, 0, 0]);
+    const t = !an ? '' : wartet ? '<b>Daumen auflegen</b>, dann geht es weiter.' : LEHRE.schritt(wdt > 0 ? wdt : 0, { fliegt: Math.hypot(...daumen.flug()) > .5, dash: hatDash, zielt: daumen.ziel !== null }); hatDash = false; hb.hinweis(t);
+  }
+  // Rütteln gibt es nur auf Android; ob man es will, merkt sich dieses Gerät
+  let rueckt = true; try { rueckt = localStorage.getItem('paradox-ruetteln') !== '0'; } catch {} const kannRuetteln = !!navigator.vibrate, ruettel = m => { if (touch && rueckt && kannRuetteln && !demo) try { navigator.vibrate(m); } catch {} };
+  const setTouch = v => { if (touch === v) return; touch = v; B.classList.toggle('touch', v); daumen.los(); wartet = false; zielA = null; feld = null; };
+  // Bildschirm während der Runde wach halten
+  let wache = null; async function wach() { const soll = touch && !demo && !paused && phase !== 'end' && document.visibilityState === 'visible'; if (!navigator.wakeLock) return; if (!soll) { const w = wache; wache = null; if (w && w.release) w.release().catch(() => {}); return; } if (wache) return; wache = {}; try { const w = await navigator.wakeLock.request('screen'); if (!wache) return void w.release(); wache = w; w.addEventListener('release', () => { if (wache === w) wache = null; }); } catch { wache = null; } }
+  // Vollbild auf Android. Wer es verlässt, wird nicht wieder hineingezwungen.
+  let ohneVoll = false; const voll = () => { if (!touch || ohneVoll || OFFLINE.iphone || !document.fullscreenEnabled || document.fullscreenElement || matchMedia('(display-mode: fullscreen),(display-mode: standalone)').matches || !matchMedia('(pointer: coarse)').matches) return; try { const r = document.documentElement.requestFullscreen({ navigationUI: 'hide' }); if (r && r.catch) r.catch(() => { ohneVoll = true; }); } catch { ohneVoll = true; } };
+  function anhalten() { if (!demo && !paused && (phase === 'play' || phase === 'rewind')) pause(true); }
+
   function input() {
     if (demo || dev.auto) return bot(S);
     let mx = (keys.KeyD || keys.ArrowRight ? 1 : 0) - (keys.KeyA || keys.ArrowLeft ? 1 : 0), mz = (keys.KeyS || keys.ArrowDown ? 1 : 0) - (keys.KeyW || keys.ArrowUp ? 1 : 0), a = S.p.a, fire = mouse.down, dash = dashBuf > 0; dashBuf--;
-    if (touch) { if (st.mv) { mx = st.mv.dx; mz = st.mv.dy; } fire = !!st.am; if (st.am && Math.hypot(st.am.dx, st.am.dy) > .15) a = Math.atan2(st.am.dy, st.am.dx); }
+    if (touch) {
+      [mx, mz] = daumen.flug(); const w = daumen.ziel; if (w !== null) { zielA = null; a = w; fire = true; } else { zielA = wahlZiel(S, zielA && zielA.e); fire = !!zielA && zielA.feuer; const soll = zielA ? zielA.a : Math.hypot(mx, mz) > .2 ? Math.atan2(mz, mx) : a; a += angD(a, soll) * .35; }
+      if (dash && S.p.ch > 0 && S.p.dt <= 0) { hatDash = true; ruettel(12); if (Math.hypot(mx, mz) <= .2 && daumen.ri !== null) { mx = Math.cos(daumen.ri); mz = Math.sin(daumen.ri); } } // aus dem Stand dorthin, wohin du zuletzt geflogen bist
+    }
     else { const g = gfx.ground(mouse.x, mouse.y), dx = g[0] - S.p.x, dz = g[1] - S.p.z; aimLen = Math.hypot(dx, dz); if (aimLen > 1) a = Math.atan2(dz, dx); } // Cursor direkt auf dem Schiff: Richtung halten
     const gp = navigator.getGamepads && Array.from(navigator.getGamepads()).find(Boolean);
     if (gp) { const [x, y, u, v] = gp.axes; if (Math.hypot(x, y) > .2) { mx = x; mz = y; } if (Math.hypot(u, v) > .3) { a = Math.atan2(v, u); fire = true; } if (gp.buttons.some((b, i) => b.pressed && i < 8)) dash = true; }
     if (dash && S.p.ch > 0 && S.p.dt <= 0) dashBuf = 0; return { mx, mz, a, fire, dash, assist: true };
   }
+  const satz = (id, t) => { const e = $(id); if (e.textContent !== t) e.textContent = t; };
   function hud(force) {
-    const sturm = S.kind === 'sturm', boss = S.kind === 'boss'; shown += (S.score - shown) * .2; if (S.score - shown < 3) shown = S.score; $('score').textContent = fmt(shown); $('combo').textContent = S.mult > 1 ? `×${S.mult}` : ''; $('bar').style.transform = `scaleX(${S.comboT / S.hold})`; $('hsp').textContent = fmt(Math.floor(S.shards));
+    const sturm = S.kind === 'sturm', boss = S.kind === 'boss'; shown += (S.score - shown) * .2; if (S.score - shown < 3) shown = S.score; satz('score', fmt(shown)); satz('combo', S.mult > 1 ? `×${S.mult}` : ''); $('bar').style.transform = `scaleX(${S.comboT / S.hold})`; satz('hsp', fmt(Math.floor(S.shards)));
     $('boss').hidden = !S.boss; if (S.boss) { $('boss').firstElementChild.textContent = BOSSES[S.boss.bk].n; $('boss').querySelector('i').style.transform = `scaleX(${Math.max(0, S.boss.hp / S.boss.max)})`; }
     const L = S.L; if (L && sturm) { const g = L.g, h = g === 'zeit' || g === 'kern' ? `${g === 'kern' ? 'Zeitkern: noch' : 'Noch'} ${mmss(Math.max(0, Math.ceil(L.n - S.tick / 60)))}` : `${AUFGABE[g][1]} ${Math.min(L.n, g === 'jagd' ? S.kills : g === 'kristall' ? S.qn : g === 'chef' ? S.cn : S.zn)} von ${L.n}`, e = $('goal').firstElementChild; if (e.textContent !== h) e.textContent = h; $('goal').querySelector('i').style.transform = `scaleX(${S.prog})`; }
     if (sturm && !L) { $('clock').textContent = mmss(S.time / 60); $('xp').firstElementChild.style.transform = `scaleX(${S.xp / S.need})`; }
-    const w = pickup > 0 ? $('weap').dataset.t : WEAPONS[S.weapon].n; if ($('weap').textContent !== w) $('weap').textContent = w;
-    const l = L ? `Level ${S.nr}${sturm ? '' : `, ${S.lives} ${S.lives === 1 ? 'Versuch' : 'Versuche'}`}` : sturm ? `Welle ${Math.floor(S.tick / LOOP) + 1}` : `${boss ? `Boss ${S.act + 1} von ${S.acts}` : S.game === 'tag' ? 'Tageslauf' : `Akt ${S.act + 1}`}, ${S.lives} ${S.lives === 1 ? 'Versuch' : 'Versuche'}`; if ($('lives').textContent !== l) $('lives').textContent = l;
+    const w = pickup > 0 ? $('weap').dataset.t : WEAPONS[S.weapon].n; satz('weap', w); $('weap').classList.toggle('da', pickup > 0);
+    const l = L ? `Level ${S.nr}${sturm ? '' : `, ${S.lives} ${S.lives === 1 ? 'Versuch' : 'Versuche'}`}` : sturm ? `Welle ${Math.floor(S.tick / LOOP) + 1}` : `${boss ? `Boss ${S.act + 1} von ${S.acts}` : S.game === 'tag' ? 'Tageslauf' : `Akt ${S.act + 1}`}, ${S.lives} ${S.lives === 1 ? 'Versuch' : 'Versuche'}`; if ($('lives').textContent !== l) { $('lives').textContent = l; $('lives').classList.remove('da'); void $('lives').offsetWidth; $('lives').classList.add('da'); }
     if (!force) return; $('clock').hidden = $('xp').hidden = !sturm || !!L; $('goal').hidden = !(L && sturm); $('pips').hidden = sturm || L && boss; const n = boss ? S.acts : S.loops, at = boss ? S.act : S.loop;
     $('pips').innerHTML = Array.from({ length: boss ? n : n + 1 }, (_, i) => `<i class="${i < at ? 'on' : i === at ? 'now' : ''}${!boss && i === n ? ' fin' : ''}" style="color:${boss ? 'var(--red)' : i < n ? css(HUES[i]) : ''}"></i>`).join(''); $('adds').innerHTML = [...S.mods].map(([m, l]) => `<span class="l${l}">${svg(AICON[m])}</span>`).join('');
   }
@@ -2386,7 +2530,7 @@ const Welt = (() => {
     // Hilft weniger Auflösung nicht, bremst etwas anderes (z. B. ein gedrosselter Tab): dann zurück auf volle Schärfe.
     gfx.ft += (raw * 1000 - gfx.ft) * .04; if (!frame.off && now - (frame.q || 2000) > 2500) { if (frame.was && gfx.ft > frame.was * .85) { gfx.scale = 1; frame.off = true; } else if (gfx.ft > 24 && gfx.scale > .5) { frame.was = gfx.ft; gfx.scale -= .17; } else frame.was = 0; frame.q = now; } gfx.resize(); welt.guete = gfx.scale > .7 ? 1 : 0; if (welt.an && gfx.ft > 21 && now > 4000) welt.sparsam = true; const an = welt.an; if (an) welt.setz(mass());
     let wdt = dt, rw = 0; pickup -= dt;
-    if (paused || demo && an && !welt.arenaDa || !demo && phase === 'play' && welt.taucht) wdt = 0; // die Zeit läuft erst, wenn du in der Arena angekommen bist
+    if (paused || demo && an && !welt.arenaDa || !demo && phase === 'play' && (welt.taucht || wartet)) wdt = 0; // die Zeit läuft erst, wenn du in der Arena angekommen bist
     else if (phase === 'play') {
       slowT = Math.max(0, slowT - dt); const want = slowT > 0 ? .3 : 1; ts += (want - ts) * Math.min(1, dt * (ts < .3 && slowT <= 0 ? 3 : 12)); freeze = Math.max(0, freeze - dt); wdt = freeze > 0 ? 0 : dt * ts; acc += wdt;
       while (acc >= TICK) {
@@ -2407,12 +2551,13 @@ const Welt = (() => {
     const bt = demo ? Math.exp(-(now / 1000 % .5) * 7) : snd.pulse, hue = phase === 'rewind' ? HUES[(S.echoes.length - 1 + 8) % 8] : hueNow(), world = S.final || S.boss ? [.9, .16, .07] : hue;
     const nar = gfx.w / gfx.h < 1, zoom = (gfx.R / 21) ** .45, fk = demo ? 1 : 1 - (nar ? .25 : .72) * 21 * zoom / gfx.R;
     if (phase !== 'act') gfx.R += (S.R - gfx.R) * Math.min(1, dt * 2.6); // Die Arena dehnt sich sichtbar aus; die Kamera geht nur wenig zurück und folgt dafür dem Schiff.
-    if (view.p) { const zug = Math.min(1, dt * (5 + 9 * nah)); cam[0] += (view.p[0] * fk - cam[0]) * zug; cam[1] += (view.p[1] * fk - cam[1]) * zug; }
+    const H = touch && !demo ? handKamera(dt) : null; if (H) { const zug = start.neu ? 1 : Math.min(1, dt * 5); start.neu = false; cam[0] += (H.x - cam[0]) * zug; cam[1] += (H.z - cam[1]) * zug; }
+    else if (view.p) { const zug = Math.min(1, dt * (5 + 9 * nah)); cam[0] += (view.p[0] * fk - cam[0]) * zug; cam[1] += (view.p[1] * fk - cam[1]) * zug; }
     const beimSchiff = demo && screen.id === 'schiff'; nah += ((beimSchiff && welt.live ? 1 : 0) - nah) * Math.min(1, dt * 3.5); gfx.stil = beimSchiff && probe ? { ...P.d.look, [probe[0]]: probe[1] } : P.d.look; if (beimSchiff && phase === 'play' && S.echoes.length > 2) demoRun(S.A.map); // Vorführung mit höchstens zwei Echos
-    gfx.camera(cam[0], cam[1], 0, (nar ? .8 : 1) * zoom); const nur = an ? welt.vor(dt, { auge: gfx.eye, ziel: [cam[0], 0, cam[1] + 1.6], fokus: cam, karte: S.A.map }) : null;
+    gfx.camera(cam[0], cam[1] + (H ? H.tief : 0), 0, (nar ? .8 : 1) * zoom, H); const nur = an ? welt.vor(dt, { auge: gfx.eye, ziel: [cam[0], 0, cam[1] + (H ? H.tief : 0) + 1.6], fokus: cam, karte: S.A.map }) : null;
     if (an && !nur) { gfx.leeren(); gfx.t += dt; welt.nach(); leg(); return; }
-    const A = S.A, k = S.M.k, playing = !demo && phase === 'play'; if (!gfx.sn) gfx.sn = 0; gfx.scene(view, hue, { world, sh: S.sh, map: A.map, loch: S.M.loch || S.M.turm, beat: bt, final: S.final, turn: phase === 'play' ? turned : 0, frozen: phase !== 'play' || paused, aim: playing && view.p ? (touch ? 14 : aimLen) : 0, nah, lock: playing && S.lock && S.lock.hp > 0 ? [S.lock.x, S.lock.z] : null }); if (geister.length && !demo) zeigGeister(); gfx.fxZeichnen(wdt); gfx.particles(phase === 'rewind' ? -dt : wdt); gfx.drawBolts(dt);
-    gfx.render(dt, { prog: view.prog, beat: bt, hue: world, lv: Math.min(S.loop, S.loops - 1), rg: [A.r * k, A.grow * k], map: A.map, bahn: S.bahn, tint: S.final ? .22 : Math.min(.45, S.loop * .075), rw, wdt: Math.abs(wdt), nur }); if (an) { welt.nach(); leg(); } if (!demo && phase !== 'end') hud();
+    const A = S.A, k = S.M.k, playing = !demo && phase === 'play'; if (!gfx.sn) gfx.sn = 0; gfx.scene(view, hue, { world, sh: S.sh, map: A.map, loch: S.M.loch || S.M.turm, beat: bt, final: S.final, turn: phase === 'play' ? turned : 0, frozen: phase !== 'play' || paused, aim: playing && view.p ? (touch ? zielA ? Math.min(14, zielA.d) : 14 : aimLen) : 0, nah, hand: touch, lock: !playing ? null : touch && zielA ? zielA.e.hp > 0 ? [zielA.e.x, zielA.e.z] : null : S.lock && S.lock.hp > 0 ? [S.lock.x, S.lock.z] : null }); if (geister.length && !demo) zeigGeister(); gfx.fxZeichnen(wdt); gfx.particles(phase === 'rewind' ? -dt : wdt); gfx.drawBolts(dt);
+    gfx.render(dt, { prog: view.prog, beat: bt, hue: world, lv: Math.min(S.loop, S.loops - 1), rg: [A.r * k, A.grow * k], map: A.map, bahn: S.bahn, tint: S.final ? .22 : Math.min(.45, S.loop * .075), rw, wdt: Math.abs(wdt), nur }); if (an) { welt.nach(); leg(); } if (!demo && phase !== 'end') hud(); if (touch && !demo) handBild(wdt);
   }
 
   // --- Die zerlegte Uhr: Jede Seite ist eine Scheibe. Die Körper zeichnet welt.js, die Knöpfe darüber sind echte Knöpfe. ---
@@ -2443,7 +2588,7 @@ const Welt = (() => {
   // Titel: die ganze Uhr, auf dem Goldring die vier anderen Modi
   const hinweise = n => { const l = LEVELS[n - 1]; return [...(LEVELS.findIndex(q => q[1] === l[1]) === n - 1 && n > 1 ? [`<b>Neue Karte: ${MAPS[l[1]].n}.</b> ${MAPS[l[1]].tip}`] : []), ...neuIn(n).map(c => `<b>Neu:</b> ${NEU[c]}`)]; };
   const aufgabe = n => { const l = LEVELS[n - 1]; return `${AUFGABE[l[2]][0](l[3])}.`; };
-  const grob = matchMedia('(pointer: coarse)').matches, TASTEN = grob ? '<b>Links</b><span>wischen zum Bewegen</span><b>Rechts</b><span>ziehen zum Zielen und Schießen</span><b>Dash</b><span>kurz unverwundbar</span>' : '<b>W A S D</b><span>bewegen</span><b>Maus</b><span>zielen, gedrückt halten zum Schießen</span><b>Leertaste</b><span>Dash, dabei unverwundbar</span><b>Esc / M</b><span>Pause / Ton</span>';
+  const grob = matchMedia('(pointer: coarse)').matches, TASTEN = grob ? '<b>Ziehen</b><span>fliegen, schießt von selbst</span><b>Kurz tippen</b><span>Dash, dabei unverwundbar</span><b>Zweiter Daumen</b><span>selbst zielen</span>' : '<b>W A S D</b><span>bewegen</span><b>Maus</b><span>zielen, gedrückt halten zum Schießen</span><b>Leertaste</b><span>Dash, dabei unverwundbar</span><b>Esc / M</b><span>Pause / Ton</span>';
   function menu() {
     const d = P.d, t = today(), n = Math.min(LEVELS.length, d.lv + 1), alle = d.lv >= LEVELS.length, best = Math.max(0, ...MAPIDS.map(m => d.best[m] || 0)), heute = d.tag && d.tag.d === t.k, rl = P.rangliste(t.k); P.hoere(t.k);
     const K = [['ansturm', best ? mmss(best) : `${MAPIDS.length} Karten`], ['kampagne', d.best.kampagne ? fmt(d.best.kampagne) : 'Fünf Akte'], ['tag', heute ? rl.length > 1 ? `Platz ${rl.findIndex(q => q.ich) + 1} von ${rl.length}` : fmt(d.tag.s) : rl.length ? `${rl[0].n} führt` : 'Heute offen'], ['boss', d.best.boss ? fmt(d.best.boss) : 'Fünf Bosse']];
@@ -2624,8 +2769,8 @@ const Welt = (() => {
   const goBack = () => { if (screen.id && screen.id !== 'menu') geh('menu'); };
   P.onchange = () => { if (freundeAn()) return freundeText(); if (fensterAn()) return offlineText(); if (demo && male[screen.id]) { male[screen.id](); schicht(); } };
 
-  const ringMass = () => { const e = $('pause').firstElementChild, l = Math.max(...[...e.querySelectorAll('h2,li,button')].map(q => q.offsetWidth)); welt.ringG = Math.max(.42 * Math.min(innerWidth, innerHeight), Math.hypot(l / 2, e.offsetHeight / 2 / .9) + 14); $('pause').style.setProperty('--ring', welt.ringG + 'px'); }; // der Goldring legt sich genau um das Menü der Pause
-  const pause = v => { if (demo || phase === 'end' || phase === 'pick' || phase === 'act') return; paused = v; $('plist').innerHTML = [...S.mods].map(([m, l]) => `<li>${zahn(AICON[m])}<span><b>${ADDONS[m].n}${l > 1 ? ' Stufe 2' : ''}</b> ${modText(m, l, S.kind)}</span></li>`).join(''); $('mute').textContent = snd.on ? 'Ton aus' : 'Ton an'; if (v) requestAnimationFrame(ringMass); for (const k in keys) keys[k] = 0; mouse.down = false; snd.muffle(v); if (snd.c) v ? snd.c.suspend() : snd.c.resume(); screen(v ? 'pause' : null); };
+  const ringMass = () => { const e = $('pause').firstElementChild, l = Math.max(...[...e.querySelectorAll('h2,li,button')].map(q => q.offsetWidth)); welt.ringG = Math.max(.42 * Math.min(innerWidth, innerHeight), Math.hypot(l / 2, e.offsetHeight / 2 / .9) + 14); if (touch && innerWidth > innerHeight && innerHeight < 560) welt.ringG = e.offsetWidth / 2 + 36; $('pause').style.setProperty('--ring', welt.ringG + 'px'); }; // der Goldring legt sich genau um das Menü der Pause
+  const pause = v => { if (demo || phase === 'end' || phase === 'pick' || phase === 'act') return; paused = v; $('plist').innerHTML = [...S.mods].map(([m, l]) => `<li>${zahn(AICON[m])}<span><b>${ADDONS[m].n}${l > 1 ? ' Stufe 2' : ''}</b> ${modText(m, l, S.kind)}</span></li>`).join(''); $('mute').textContent = snd.on ? 'Ton aus' : 'Ton an'; if (touch) $('plist').insertAdjacentHTML('afterbegin', `<li>${zahn(WICON[S.weapon] + tri(8))}<span><b>${WEAPONS[S.weapon].n}</b> ${WEAPONS[S.weapon].d}</span></li>`); $('pwo').hidden = !touch; $('pwo').textContent = $('lives').textContent; $('ruettel').hidden = !touch || !kannRuetteln; ruettelText(); daumen.los(); wartet = !v && touch && phase === 'play' && !(navigator.getGamepads && Array.from(navigator.getGamepads()).some(Boolean)); if (v) requestAnimationFrame(ringMass); for (const k in keys) keys[k] = 0; mouse.down = false; snd.muffle(v); if (snd.c) v ? snd.c.suspend() : snd.c.resume(); screen(v ? 'pause' : null); };
   function raus(id) { bank(); paused = false; folgeEnde(true); if (snd.c) snd.c.resume(); snd.stop(); const L = S.L, m = S.A.map; if (L) { mode = 'level'; nr = Math.min(LEVELS.length, S.mode === 'win' ? S.nr + 1 : S.nr); } demoRun(m); show(id); }
   const home = () => raus(S.L ? 'levels' : 'menu');
   const cont = () => start({ game: 'kampagne', from: P.d.saved }), fresh = g => start({ game: g, map: P.d.map, diff: P.d.diff }), naechstes = () => P.d.lv >= LEVELS.length ? geh('levels') : start({ game: 'level', nr: P.d.lv + 1 });
@@ -2634,12 +2779,14 @@ const Welt = (() => {
   $('arms').onclick = e => { const b = e.target.closest('[data-arm]'); if (b) { P.d.lw = b.dataset.arm; P.save(); levels(); } }; $('seg').onclick = e => { const b = e.target.closest('button'); if (b) { P.d.diff = +b.dataset.d; P.save(); levels(); } };
   $('go').onclick = () => { if (!$('go').disabled) mode === 'level' ? start({ game: 'level', nr }) : mode === 'kampagne' && P.d.saved ? cont() : fresh(mode); }; $('go2').onclick = () => mode === 'tag' ? freunde() : fresh('kampagne');
   $('again').onclick = () => { const weiter = S.L && S.mode === 'win' && S.nr < LEVELS.length; ohneFlug = !weiter; return S.L ? start({ game: 'level', nr: weiter ? S.nr + 1 : S.nr }) : S.game === 'kampagne' && P.d.saved ? cont() : start({ game: S.game, map: S.mapOpt, diff: S.diff }); }; $('fresh').onclick = () => { ohneFlug = true; return S.L ? start({ game: 'level', nr: S.nr }) : start({ game: 'kampagne', diff: S.diff }); }; $('eshop').onclick = () => raus('shop'); $('home').onclick = home; $('quit').onclick = home; $('res').onclick = () => pause(false); $('mute').onclick = () => { snd.mute(snd.on); $('mute').textContent = snd.on ? 'Ton aus' : 'Ton an'; };
+  const ruettelText = () => { $('ruettel').textContent = rueckt ? 'Vibration aus' : 'Vibration an'; }; $('ruettel').onclick = () => { rueckt = !rueckt; try { localStorage.setItem('paradox-ruetteln', rueckt ? '1' : '0'); } catch {} ruettelText(); ruettel(30); }; $('halt').onclick = anhalten;
   $('efrei').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.nimm) { P.d.lw = b.dataset.nimm; P.save(); } else { P.zieh(...b.dataset.zieh.split(':')); zielGeld(); } snd.sfx('pick'); b.textContent = b.dataset.nimm ? 'Dabei' : 'Angelegt'; b.disabled = true; };
   $('end').addEventListener('pointerdown', e => { if (!e.target.closest('button') && performance.now() - endeAb > 400) folgeEnde(); });
   // Mausrad und Wischen wechseln die Schicht, solange die Seite selbst nichts zu scrollen hat
   let radT = 0, wisch = null; addEventListener('wheel', e => { const s = document.querySelector('.lage.on'), now = performance.now(); if (!demo || !s || fensterAn() || s.scrollHeight > s.clientHeight + 6 || Math.abs(e.deltaY) < 12 || now - radT < 650) return; radT = now; schritt(e.deltaY > 0 ? 1 : -1); }, { passive: true });
   addEventListener('pointerdown', e => { wisch = demo && !fensterAn() && e.pointerType === 'touch' && !e.target.closest('.band') ? [e.clientX, e.clientY] : null; }, true); addEventListener('pointermove', e => { if (wisch) welt.maus = [(e.clientX - wisch[0]) / 90, (e.clientY - wisch[1]) / 160]; }); addEventListener('pointerup', e => { if (!wisch) return; welt.maus = [0, 0]; const x = e.clientX - wisch[0], y = e.clientY - wisch[1]; wisch = null; if (Math.abs(x) > 70 && Math.abs(x) > 1.8 * Math.abs(y)) schritt(x < 0 ? 1 : -1); }, true);
   addEventListener('keydown', e => {
+    if (touch && /^(Key|Digit|Numpad|Arrow|Space|Enter|Escape|Shift|Tab)/.test(e.code) && !/^(INPUT|TEXTAREA)$/.test(e.target.tagName)) setTouch(false); // echte Tastatur: PC-Steuerung, bis wieder jemand tippt
     if (fensterAn()) { if (e.code === 'Escape') { e.preventDefault(); freundeAn() ? freunde(false) : offline(false); } return; }
     if (e.code === 'KeyM') snd.mute(snd.on); if (e.code === 'Escape' || e.code === 'KeyP') { if (demo) goBack(); else pause(!paused); return; }
     if (phase === 'pick' && /^(Digit|Numpad)[123]$/.test(e.code)) { choose($('cards').children[+e.code.slice(-1) - 1]); return; }
@@ -2650,10 +2797,15 @@ const Welt = (() => {
   });
   addEventListener('keyup', e => { keys[e.code] = 0; }); addEventListener('blur', () => { if (!demo && phase === 'play') pause(true); });
   addEventListener('contextmenu', e => { if (!e.target.closest('input,textarea')) e.preventDefault(); });
-  addEventListener('pointermove', e => { if (e.pointerType === 'touch') { for (const s of [st.mv, st.am]) if (s && s.id === e.pointerId) { const x = (e.clientX - s.x) / 46, y = (e.clientY - s.y) / 46, l = Math.max(1, Math.hypot(x, y)); s.dx = x / l; s.dy = y / l; } } else { mouse.x = e.clientX / innerWidth * 2 - 1; mouse.y = 1 - e.clientY / innerHeight * 2; if (demo && welt) welt.maus = [mouse.x, mouse.y]; } });
-  cv.addEventListener('pointerdown', e => { if (e.pointerType === 'touch') { touch = true; B.classList.add('touch'); st[e.clientX < innerWidth / 2 ? 'mv' : 'am'] = { id: e.pointerId, x: e.clientX, y: e.clientY, dx: 0, dy: 0 }; } else { touch = false; B.classList.remove('touch'); if (e.button === 2) dashBuf = 9; else mouse.down = true; try { cv.setPointerCapture(e.pointerId); } catch {} } }); // Maus bleibt auch außerhalb des Fensters am Spiel
-  for (const t of ['pointerup', 'pointercancel']) addEventListener(t, e => { if (e.pointerType === 'touch') { for (const k of ['mv', 'am']) if (st[k] && st[k].id === e.pointerId) st[k] = null; } else mouse.down = false; });
-  $('touch').addEventListener('pointerdown', e => { e.preventDefault(); dashBuf = 9; });
+  addEventListener('pointerdown', e => { if (e.pointerType === 'touch') { setTouch(true); if (snd.c && !paused && snd.c.state !== 'running' && snd.c.state !== 'closed') snd.c.resume().catch(() => {}); } else if (e.pointerType === 'mouse') setTouch(false); }, true);
+  addEventListener('pointermove', e => { if (e.pointerType === 'touch') daumen.zug(e.pointerId, e.clientX, e.clientY); else { if (touch && e.pointerType === 'mouse' && (e.movementX || e.movementY)) setTouch(false); mouse.x = e.clientX / innerWidth * 2 - 1; mouse.y = 1 - e.clientY / innerHeight * 2; if (demo && welt) welt.maus = [mouse.x, mouse.y]; } });
+  cv.addEventListener('pointerdown', e => { if (e.pointerType === 'touch') { if (!demo && !paused && phase !== 'pick' && phase !== 'end') { daumen.ab(e.pointerId, e.clientX, e.clientY, performance.now()); wartet = false; } } else { setTouch(false); if (e.button === 2) dashBuf = 9; else mouse.down = true; try { cv.setPointerCapture(e.pointerId); } catch {} } }); // Maus bleibt auch außerhalb des Fensters am Spiel
+  for (const t of ['pointerup', 'pointercancel']) addEventListener(t, e => { if (e.pointerType === 'touch') { if (daumen.auf(e.pointerId, performance.now(), t === 'pointercancel') && !demo && phase === 'play') dashBuf = 9; } else mouse.down = false; });
+  cv.addEventListener('touchstart', e => e.preventDefault(), { passive: false }); // keine Lupe, kein Zoom beim schnellen Tippen
+  // Anruf, andere App, Drehen oder verlassenes Vollbild: das Spiel hält von selbst an
+  document.addEventListener('visibilitychange', () => { const weg = document.visibilityState === 'hidden'; if (touch) { if (weg) { anhalten(); if (snd.c) snd.c.suspend(); } else if (!paused && snd.c) snd.c.resume(); } wach(); });
+  addEventListener('resize', () => { const h = feld && feld.h; feld = null; if (touch && !demo) { messe(); start.neu = true; if (h !== null && h !== feld.h) anhalten(); } if (paused && touch) ringMass(); });
+  document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && document.visibilityState === 'visible') { ohneVoll = true; if (touch) anhalten(); } });
   if (document.fonts) document.fonts.load('900 190px "Sofia Sans Extra Condensed"').then(() => gfx && gfx.floorArt('zifferblatt', true)).catch(() => {});
   demoRun('zifferblatt'); if (gfx) show('menu'); else $('menu').classList.add('on'); requestAnimationFrame(frame);
   Object.defineProperties(dev, { S: { get: () => S }, phase: { get: () => phase }, gfx: { get: () => gfx }, P: { get: () => P }, welt: { get: () => welt }, seite: { get: () => screen.id } }); window.__p = dev;

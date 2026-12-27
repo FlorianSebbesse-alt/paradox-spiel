@@ -78,8 +78,8 @@ h1{font:900 clamp(76px,11.4vw,176px)/.78 var(--big);margin:0 0 18px -.03em}h2{fo
 #schicht.frei button::after{content:"";position:absolute;right:6px;top:50%;width:44px;height:2px;margin-top:-1px;background:var(--hue);transform-origin:right;transition:transform .25s var(--aus)}#schicht.frei button:hover:enabled{color:var(--hue)}#schicht.frei button:hover:enabled::after{transform:scaleX(1.25)}#schicht.frei button:disabled{color:#b5c2b3}#schicht.frei button:disabled::after{background:#7d9186}
 #schiff .kopf{margin-bottom:20px}#xseg{margin:14px 0 0}#xseg button{position:relative;padding-inline:4px}#xseg i{position:absolute;right:4px;top:4px;width:9px;height:9px;border-radius:50%;background:var(--hue)}
 /* Gegen Freunde: links leuchten eure Wege in der Uhr, rechts steht alles zum Tauschen */
-.zuzweit :is(.lage.on,#schicht){visibility:hidden;transition:none}:is(#freunde,#offline){z-index:7;background:linear-gradient(90deg,#02201f00 26%,#02201ff2 40%);align-items:safe center;justify-content:flex-end}:is(#freunde,#offline)>div{width:min(820px,55vw);margin:auto 0;text-shadow:var(--schatten)}:is(#freunde,#offline) h2{font-size:clamp(44px,5vw,72px);margin-bottom:8px}.zwei{display:grid;grid-template-columns:1fr 1fr;gap:18px clamp(24px,3vw,52px);margin:20px 0 14px}.zwei h3{margin-bottom:10px;font-size:clamp(28px,2.4vw,36px)}
-:is(#freunde,#offline) label.feld{display:block;font-weight:600;margin-bottom:12px}:is(#freunde,#offline) :is(input:not([type]),textarea){display:block;width:100%;margin-top:6px;border:2px solid #f3ead266;border-radius:4px;background:#04302e;color:var(--ink);font:600 19px/1.35 "Sofia Sans",system-ui,sans-serif;padding:11px 14px;user-select:text;-webkit-user-select:text;touch-action:auto;resize:none}:is(#freunde,#offline) ::placeholder{color:#a5b4a6;opacity:1}:is(#freunde,#offline) :is(input,textarea):focus-visible{outline:3px solid var(--hue);outline-offset:1px}
+.zuzweit :is(.lage.on,#schicht){visibility:hidden;transition:none}:is(#freunde,#offline,#anleitung){z-index:7;background:linear-gradient(90deg,#02201f00 26%,#02201ff2 40%);align-items:safe center;justify-content:flex-end}:is(#freunde,#offline,#anleitung)>div{width:min(820px,55vw);margin:auto 0;text-shadow:var(--schatten)}:is(#freunde,#offline,#anleitung) h2{font-size:clamp(44px,5vw,72px);margin-bottom:8px}.zwei{display:grid;grid-template-columns:1fr 1fr;gap:18px clamp(24px,3vw,52px);margin:20px 0 14px}.zwei h3{margin-bottom:10px;font-size:clamp(28px,2.4vw,36px)}
+:is(#freunde,#offline,#anleitung) label.feld{display:block;font-weight:600;margin-bottom:12px}:is(#freunde,#offline,#anleitung) :is(input:not([type]),textarea){display:block;width:100%;margin-top:6px;border:2px solid #f3ead266;border-radius:4px;background:#04302e;color:var(--ink);font:600 19px/1.35 "Sofia Sans",system-ui,sans-serif;padding:11px 14px;user-select:text;-webkit-user-select:text;touch-action:auto;resize:none}:is(#freunde,#offline,#anleitung) ::placeholder{color:#a5b4a6;opacity:1}:is(#freunde,#offline,#anleitung) :is(input,textarea):focus-visible{outline:3px solid var(--hue);outline-offset:1px}
 #fkopie:disabled{background:#f3ead21f;color:var(--soft)}#fstand,#fmit,#owie,#oist,#owo{color:var(--soft);margin:10px 0 0}#oein{margin-top:14px}:is(#fein,#oein):not([hidden])+label.feld:not(.auf){display:none}#oda{margin:6px 0 18px;padding:16px 18px;border-radius:6px;background:#0a4a47}#oda p{font-weight:600}#fmeld,#omeld{min-height:1.45em;font-weight:600;margin:0 0 14px}#froh,#oroh{margin-bottom:14px}#offline label.feld{margin:16px 0 0}#omeld:not(:empty){position:sticky;bottom:-24px;background:#02201f;padding:12px 0;margin:0 0 6px}.klinke{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:6px;padding:8px 0;background:none;color:var(--ink);font:600 17px/1.2 "Sofia Sans",system-ui,sans-serif;text-shadow:var(--schatten);text-decoration:underline;text-decoration-color:#f3ead259;text-underline-offset:5px;text-decoration-thickness:2px}.klinke:hover{text-decoration-color:var(--ink)}.klinke svg{width:22px;height:22px;flex:none;fill:none;stroke:var(--hue);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.klinke.offen{color:var(--hue)}#oapp:not(.klinke){display:inline-block;margin-top:14px;font:900 28px/1 var(--big);color:#062422;background:var(--ink);border-radius:4px;padding:14px 30px 13px;text-align:center;text-decoration:none;text-shadow:none}#oapp:focus-visible{outline:3px solid var(--red);outline-offset:3px}.schalter{display:flex;gap:14px;align-items:flex-start;margin:0 0 22px;padding:14px 0 0;border-top:2px solid #f3ead226;cursor:pointer}.schalter input{width:26px;height:26px;flex:none;margin:1px 0 0;accent-color:var(--hue)}.schalter b{display:block}
 @media(max-width:1180px){.zwei{grid-template-columns:minmax(0,1fr);gap:18px;margin:14px 0 12px}.zwei h3{margin-bottom:6px}#fcode{height:62px}:is(#fmeld,#omeld):empty{display:none}}
 #geister span{position:absolute;left:0;top:0;opacity:0;font:600 15px/1 "Sofia Sans",system-ui,sans-serif;text-shadow:0 0 3px #021b1a,0 0 8px #021b1a;white-space:nowrap;will-change:transform}
@@ -101,7 +101,7 @@ h1{font:900 clamp(76px,11.4vw,176px)/.78 var(--big);margin:0 0 18px -.03em}h2{fo
 #kaufen .sp{color:#075c4c;margin-left:10px}#kaufen:disabled{background:#f3ead21f;color:var(--soft)}#kaufen:disabled .sp{color:inherit}.klein{color:var(--soft);font-size:16px;margin-top:12px}
 .unten{display:flex;flex-wrap:wrap;gap:0 26px}#heute .lv i{width:13px;height:13px;border-radius:50%}#gz{font-weight:600;color:var(--soft);align-self:flex-end;margin-bottom:5px}#ziel .fuss{margin-top:18px}.ertrag{display:flex;flex-wrap:wrap;gap:0 28px}.fort{height:12px;border-radius:3px;background:#0a4a47;overflow:hidden;margin:4px 0 6px}.fort i{display:block;height:100%;background:var(--hue);transform-origin:left}#goals .kopf{margin-bottom:22px}#where{margin-top:26px;color:var(--soft);font-size:16px}
 /* Ergebnis */
-#end .kopf{margin-bottom:10px}#art{display:none}#ep{font:900 clamp(56px,7vw,104px)/.9 var(--big);margin:0 0 12px;font-variant-numeric:tabular-nums}#ep .st{gap:12px;display:flex}#ep .st i{width:clamp(58px,6vw,84px);height:clamp(58px,6vw,84px)}
+#end .kopf{margin-bottom:10px}#art{display:none}#ep{font:900 clamp(56px,7vw,104px)/.9 var(--big);margin:0 0 12px;font-variant-numeric:tabular-nums}#ep .st{gap:12px;display:flex;width:max-content}#ep .st i{width:clamp(58px,6vw,84px);height:clamp(58px,6vw,84px)}
 #ep .st i.on{background:#f3ead230;position:relative}#ep .st i.on::after{content:"";position:absolute;inset:0;background:#ffdb6b;transform:scale(0)}#ep .st i.an::after{transform:none;animation:schlag .42s var(--aus)}@keyframes schlag{from{transform:scale(2.6);opacity:0}}
 #efrei,#plist{list-style:none;margin:0;padding:0;display:grid;gap:10px}#efrei{margin:0 0 16px}#efrei:empty{display:none}:is(#efrei,#plist) li{display:flex;gap:14px;align-items:center;line-height:1.32}:is(#efrei,#plist) .zahn{width:62px;flex:none}:is(#efrei,#plist) b{display:block;font:900 25px/1 var(--big);color:var(--hue)}#efrei .zahn .rad path{fill:#167a72}#efrei button{font-size:20px;padding:9px 14px 8px;min-height:44px;margin-left:auto;flex:none}
 #efrei li{opacity:0}#efrei li.an{opacity:1;animation:rein .55s var(--aus)}#efrei li.an .zahn{animation:einrasten .7s var(--aus)}@keyframes rein{from{opacity:0;transform:translateX(26px)}}@keyframes einrasten{from{transform:rotate(-200deg) scale(1.7)}}
@@ -124,7 +124,7 @@ h1{font:900 clamp(76px,11.4vw,176px)/.78 var(--big);margin:0 0 18px -.03em}h2{fo
 #menu{grid-template:"platte" auto "kopf" auto "tafel" auto/minmax(0,540px)}#levels{--d:clamp(min(300px,100vw - 24px),min(100vw - 20px,100dvh - 516px),700px)}#end{--d:clamp(200px,min(100vw - 50px,100dvh - 490px),620px);padding-bottom:20px}#end.mehr{--d:clamp(190px,min(100vw - 50px,100dvh - 580px),620px)}#lst span,#end #ed{display:none}
 .platte{justify-self:center;height:calc(var(--d)*.9);margin-bottom:6px}#menu .platte{height:var(--d)}.kopf{align-self:start;margin-bottom:0!important}h1{font-size:clamp(68px,22vw,150px);margin-bottom:12px}h2,#levels h2{font-size:32px}#levels .stern{font-size:19px}#end h2{font-size:42px}.lead{font-size:17px}
 #schicht{left:0;right:0;top:auto;bottom:0;width:auto;flex-direction:row;justify-content:center;gap:0;padding:4px 8px max(4px,env(safe-area-inset-bottom));background:#021b1af2;border-top:2px solid #f3ead226}#schicht button{flex:0 1 130px;min-height:66px;padding:8px 2px 6px}
-:is(#freunde,#offline){background:linear-gradient(#02201f00 10%,#02201ff2 32%);justify-content:center;align-items:flex-start;padding-top:32vh}:is(#freunde,#offline)>div{width:min(620px,100%);margin:0}#fkopie,#fzu,#fein,#odatei,#okopie,#oein,#ozu,#oda button,#oapp:not(.klinke){width:100%}
+:is(#freunde,#offline,#anleitung){background:linear-gradient(#02201f00 10%,#02201ff2 32%);justify-content:center;align-items:flex-start;padding-top:32vh}:is(#freunde,#offline,#anleitung)>div{width:min(620px,100%);margin:0}#fkopie,#fzu,#fein,#odatei,#okopie,#oein,#ozu,#oda button,#oapp:not(.klinke){width:100%}
 .reihe{gap:8px}button.pfeil{width:44px;height:44px}#reise,.fuss>button:first-child{flex:1 1 auto}
 .band{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px 14px;padding:3px 16px;scrollbar-width:none}.lohn{margin:8px 0 12px}
 .fuss{position:sticky;z-index:2;bottom:-20px;margin:0 -16px;padding:12px 16px 20px;background:linear-gradient(#02201f00,#02201f 12px)}#los{position:static;margin:4px 0 8px;padding:0;background:none}#end.mehr #enx{display:none}#end .fuss{gap:8px}#end .fuss>button:first-child{flex:1 1 100%}#end .fuss>.quiet{flex:1 1 0;font-size:20px;padding:12px 6px 11px;white-space:nowrap}#where{margin-top:16px}#wseg{margin-top:10px}#ep .st i{width:52px;height:52px}#ep{font-size:56px}
@@ -133,8 +133,8 @@ h1{font:900 clamp(76px,11.4vw,176px)/.78 var(--big);margin:0 0 18px -.03em}h2{fo
 @media(max-aspect-ratio:1/1){#menu.kennt .lead,.kennt #weg,.lang{display:none}#menu,#shop{align-content:stretch}#menu{grid-template-rows:minmax(104px,1fr) auto auto}#shop{grid-template-rows:auto minmax(170px,1fr) auto}#teil{min-height:232px}#teil .fuss{flex-wrap:nowrap}#teil .fuss>button{flex:1 1 auto;padding-inline:10px;white-space:nowrap}#teil .fuss>button:first-child{font-size:28px}:is(#menu,#shop) .platte{width:100%;height:auto;align-self:stretch;margin:0}#los{margin:2px 0 8px;gap:8px}.modi{gap:8px;margin-bottom:8px}.modi button{min-height:66px;padding:9px 64px 8px 13px}.modi strong{font-size:clamp(23px,7vw,28px)}.modi{--w:84px;--o:22px}.unten{justify-content:space-between;gap:0 16px;margin-top:6px}#levels.reise{--d:clamp(min(218px,100vw - 24px),min(100vw - 20px,100dvh - 540px),700px)}#goals{--d:clamp(min(272px,100vw - 24px),min(100vw - 20px,100dvh - 518px),700px)}#ziel .fuss{position:static;margin:12px 0 0;padding:0;background:none}#where{margin:12px 0 0}#menu.zweiknopf #hin p:nth-child(n+2){display:none}}
 @media(max-aspect-ratio:1/1) and (max-height:700px){.lage,#menu{row-gap:2px;padding-top:max(8px,env(safe-area-inset-top))}#mkeys{display:none!important}h1{font-size:62px;margin-bottom:8px}#hin p:nth-child(n+2),#news p:nth-child(n+2){display:none}#levels:not(.reise){--d:clamp(236px,min(100vw - 20px,100dvh - 516px),700px)}#goals{--d:clamp(236px,min(100vw - 20px,100dvh - 476px),700px)}#where,.lohn>.sp,.lohn>.sp+span{display:none}.lohn{margin:4px 0 8px}h3{font-size:28px;margin-bottom:3px}.lead,.lage p{font-size:16px;margin-bottom:7px}.lage .band button{padding:2px 0 5px;min-height:54px}.band svg{height:30px}.band{margin-bottom:6px}#sg,#levels:not(.reise) #sd{display:none}#reise,.fuss>button:first-child{font-size:27px;padding:13px 20px 11px;min-height:50px}#goals .kopf .sp{font-size:24px}}
 @media(max-height:560px) and (min-aspect-ratio:1/1){#menu.kennt .lead,.kennt #weg,.lang,.touch #mkeys{display:none!important}#menu h1{font-size:clamp(56px,20vh,84px);margin-bottom:12px}.unten{gap:0 18px;margin-top:4px}#levels .kopf,#goals .kopf{margin-bottom:6px}#levels .lohn{margin:6px 0 8px}#lohn:not([hidden])~#arms{margin-bottom:0}.lage .band button{display:flex;align-items:center;gap:6px;width:auto;min-width:56px;min-height:44px;padding:0 6px}.band svg{width:44px;height:26px;margin:0}.band button span{display:none}.band button[aria-pressed=true] span{display:block;padding-right:6px}#where{display:none}#menu.zweiknopf #hin p:nth-child(n+2){display:none}#ziel .fuss{margin-top:10px}#ziel .lead{margin-bottom:8px}}
-@media(max-aspect-ratio:1/1){:is(#freunde,#offline){padding-top:max(17vh,env(safe-area-inset-top));background:linear-gradient(#02201f00 2%,#02201ff2 17%)}}@media(max-aspect-ratio:1/1) and (max-height:700px){:is(#freunde,#offline){padding-top:24px;background:#02201ff2}:is(#freunde,#offline) h2{font-size:38px}.zwei{margin:8px 0}}
-@media(max-height:560px) and (min-aspect-ratio:1/1){:is(#freunde,#offline){padding:14px max(20px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left));background:#02201ff2;justify-content:center}:is(#freunde,#offline)>div{width:min(860px,100%)}:is(#freunde,#offline) h2{font-size:36px;margin-bottom:4px}:is(#freunde,#offline) .lead{font-size:16px;margin-bottom:6px}.zwei{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 28px;margin:8px 0 10px}.zwei h3{font-size:26px}:is(#freunde,#offline) p{font-size:15px}:is(#freunde,#offline) button:not(.klinke){font-size:22px;padding:11px 18px 9px;min-height:46px}}
+@media(max-aspect-ratio:1/1){:is(#freunde,#offline,#anleitung){padding-top:max(17vh,env(safe-area-inset-top));background:linear-gradient(#02201f00 2%,#02201ff2 17%)}}@media(max-aspect-ratio:1/1) and (max-height:700px){:is(#freunde,#offline,#anleitung){padding-top:24px;background:#02201ff2}:is(#freunde,#offline,#anleitung) h2{font-size:38px}.zwei{margin:8px 0}}
+@media(max-height:560px) and (min-aspect-ratio:1/1){:is(#freunde,#offline,#anleitung){padding:14px max(20px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left));background:#02201ff2;justify-content:center}:is(#freunde,#offline,#anleitung)>div{width:min(860px,100%)}:is(#freunde,#offline,#anleitung) h2{font-size:36px;margin-bottom:4px}:is(#freunde,#offline,#anleitung) .lead{font-size:16px;margin-bottom:6px}.zwei{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 28px;margin:8px 0 10px}.zwei h3{font-size:26px}:is(#freunde,#offline,#anleitung) p{font-size:15px}:is(#freunde,#offline,#anleitung) button:not(.klinke){font-size:22px;padding:11px 18px 9px;min-height:46px}}
 .vorn>:last-child{order:-1}
 @media(max-aspect-ratio:1/1) and (max-height:700px),(max-height:560px) and (min-aspect-ratio:1/1){.weit{display:none}}
 @media(max-height:400px) and (min-aspect-ratio:1/1){#news p:nth-child(n+2),#levels #sg{display:none}}
@@ -197,6 +197,48 @@ h1{font:900 clamp(76px,11.4vw,176px)/.78 var(--big);margin:0 0 18px -.03em}h2{fo
 @media(max-width:385px){.touch #score{font-size:22px}.touch .mitte{font-size:20px}}@media(max-width:340px){.touch #score{font-size:19px}.touch .mitte{font-size:18px}}
 @media(min-width:700px) and (min-height:700px){.touch{--o:max(20px,env(safe-area-inset-top));--l:max(24px,env(safe-area-inset-left));--r:max(24px,env(safe-area-inset-right))}.touch #score{font-size:38px;line-height:38px}.touch #hsp{top:calc(var(--o) + 42px);font-size:19px}.touch #combo{top:calc(var(--o) + 72px);font-size:32px;height:30px;line-height:30px}.touch #bar{top:calc(var(--o) + 104px);width:80px}.touch .mitte{font-size:32px;line-height:32px}.touch .mitte div{height:9px}.touch #clock{font-size:44px;line-height:40px}.touch #pips i{width:22px;height:22px}.touch #foot{top:calc(var(--o) + 46px)}.touch #lives{top:calc(var(--o) + 54px);font-size:18px}.touch.play #toast{top:calc(var(--o) + 84px)}.touch #dhin{font-size:21px}
 @media(min-aspect-ratio:1/1){.touch :is(.mitte,#clock,#pips,#foot,#lives){left:calc(var(--l) + 160px);width:280px}.touch.play #toast{top:calc(var(--o) - 6px)}}}
+/* ===== Führung ===== */
+[data-hilfe]{display:none}.uebt :is(#score,#combo,#bar,#hsp,.mitte,.right,#foot,#adds,#dhin,#geister),.karte :is(#score,#combo,#bar,#hsp,.mitte,.right,#foot,#adds,#dhin,#geister,#say){visibility:hidden}.touch.play.uebt #halt{visibility:hidden;pointer-events:none}
+:is(#lehrer,#halten,#daumenbild,#neuheit){display:none;position:absolute;text-shadow:none}.play :is(#lehrer,#halten) button{pointer-events:auto}
+/* Übungsflug: oben steht, was zu tun ist, unten macht ein Daumen es vor */
+.uebt:not(.haelt) #lehrer{display:grid;grid-template:"p p" auto "t w" auto "x x" auto "k k" auto/1fr auto;gap:0 16px;align-items:center;left:50%;top:max(14px,env(safe-area-inset-top));width:min(470px,100vw - 28px);transform:translateX(-50%);padding:16px 18px 14px;border-radius:12px;background:#02201fe6}
+#lpunkte{grid-area:p;display:flex;gap:6px;margin-bottom:12px}#lpunkte i{flex:1;height:6px;border-radius:3px;background:#f3ead22e;overflow:hidden}#lpunkte i.jetzt{background:#f3ead252}#lpunkte b{display:block;height:100%;background:#ffc740;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+#lt{grid-area:t;font:900 40px/1 var(--big)}#lx{grid-area:x;margin:4px 0 0;font-size:18px;line-height:1.35;font-weight:600;min-height:2.7em}#lweg{grid-area:w;font-size:20px;padding:10px 14px 8px;min-height:44px}#lehrer.gut :is(#lt,#lx),#lehrer.jetzt #lx{color:#ffc740}#lehrer.jetzt #lx{font:900 30px/1.1 var(--big);min-height:49px}
+#ltasten{grid-area:k;display:flex;gap:8px;margin-top:8px}#ltasten:empty{display:none}kbd{display:inline-grid;place-items:center;min-width:42px;height:42px;padding:3px 12px 0;border-radius:6px;background:var(--mid);box-shadow:inset 0 0 0 2px #f3ead259;color:var(--ink);font:900 22px/1 var(--big)}#ltasten kbd{transition:background .12s,color .12s}#ltasten kbd.an,#lehrer.jetzt kbd{background:#ffc740;color:#062422;box-shadow:none}
+#lehrer.neu :is(#lt,#lx,#ltasten){animation:rein .45s var(--aus)}
+#daumenbild.da{display:block;left:0;top:0;width:0;height:0}#daumenbild svg{position:absolute;left:-46px;top:-26px;width:92px;height:172px;fill:#02201fb3;stroke:var(--ink);stroke-width:4;stroke-linejoin:round}#daumenbild i{position:absolute;left:-34px;top:-34px;width:68px;height:68px;border-radius:50%;box-shadow:inset 0 0 0 4px #ffc740;opacity:0}
+#daumenbild.zieh svg{animation:zieh 2.8s cubic-bezier(.45,0,.35,1) infinite}#daumenbild.tipp svg{animation:tipp 1.3s var(--aus) infinite}#daumenbild.tipp i{animation:welle 1.3s ease-out infinite}
+@keyframes zieh{0%,10%{transform:none}30%{transform:translate(46px,-18px)}55%{transform:translate(6px,-46px)}78%{transform:translate(-46px,-6px)}100%{transform:none}}@keyframes tipp{0%,55%,100%{transform:translateY(16px)}18%{transform:none}30%{transform:translateY(16px)}}@keyframes welle{0%,16%{opacity:0;transform:scale(.6)}20%{opacity:1}60%,100%{opacity:0;transform:scale(1.7)}}
+/* Hochkant oder quer: Das Bild, das gerade stimmt, leuchtet */
+.haelt #halten{inset:0;display:grid;align-content:safe center;justify-content:center;gap:22px;padding:max(24px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left));background:#02201fd9;text-align:center}#halten>div:last-child{width:min(400px,100%);margin:auto}#halten h2{margin-bottom:8px}#halten .klein{margin:0 0 20px}#halten .row{justify-content:center;flex-wrap:nowrap}#hauf{font-size:30px;padding:16px 32px 14px}
+.haltung{display:flex;gap:26px;align-items:flex-end;justify-content:center}.haltung span{display:grid;justify-items:center;gap:8px;color:var(--soft);font-size:17px}.haltung svg{fill:none;stroke:currentColor;stroke-width:5;stroke-linejoin:round}.haltung [data-h=hoch] svg{width:72px}.haltung [data-h=quer] svg{width:126px}.haltung .voll{fill:currentColor;stroke:none}.haltung .fing{fill:currentColor;fill-opacity:.35;stroke-width:3}
+@media(max-aspect-ratio:1/1){.touch .haltung [data-h=hoch]{color:#ffc740}}@media(min-aspect-ratio:1/1){.touch .haltung [data-h=quer]{color:#ffc740}}
+/* Neu in diesem Level: Die Zeit steht, die Kamera ist nah dran */
+#neuheit.da{display:block;inset:0;background:linear-gradient(#02201f00 46%,#02201fe6 60%);animation:da .35s both}@keyframes da{from{opacity:0}}#nring{position:absolute;left:0;top:0}#nring svg{position:absolute;left:calc(var(--r)*-1.04);top:calc(var(--r)*-1.04);width:calc(var(--r)*2.08);height:calc(var(--r)*2.08);stroke:#ffc740;stroke-width:2.4;stroke-linecap:round;fill:none;animation:einrasten .8s var(--aus) both}#neuheit.ohne #nring{display:none}#neuheit.ohne{background:#02201fd9}
+#ntext{position:absolute;left:24px;right:24px;top:57%;max-width:460px;margin:auto;text-align:center;text-shadow:var(--schatten);animation:rein .5s .12s var(--aus) both}#nt{color:#ffc740;font-size:clamp(46px,13vw,64px);margin-bottom:8px}#nauch{line-height:1.38}#nauch b{color:#ffc740}#nlos{margin:18px 0 0;font-weight:600;color:var(--soft)}#neuheit.ohne #ntext{top:32%}
+/* Hinweis am echten Knopf */
+#zeiger,#zring{position:fixed;left:0;top:0;z-index:6;opacity:0;visibility:hidden;pointer-events:none}#zeiger{width:min(310px,100vw - 24px);padding:14px 16px 12px;border-radius:10px;background:#0d5a55;color:var(--ink)}#zeiger.da{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .2s}#zeiger b{display:block;font:900 27px/1 var(--big);color:#ffd35c}#zeiger p{margin:5px 0 10px;font-size:17px;line-height:1.35}#zok{text-shadow:none;font-size:21px;min-height:44px;padding:10px 16px 8px}
+#zeiger::before{content:"";position:absolute;width:18px;height:18px;background:#0d5a55;transform:rotate(45deg)}#zeiger[data-s=oben]::before{left:calc(var(--px) - 9px);bottom:-8px}#zeiger[data-s=unten]::before{left:calc(var(--px) - 9px);top:-8px}#zeiger[data-s=rechts]::before{top:calc(var(--py) - 9px);left:-8px}#zeiger[data-s=links]::before{top:calc(var(--py) - 9px);right:-8px}
+#zring.da{visibility:visible;opacity:1}#zring::before{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 0 3px #ffc740,0 0 0 6px #02201f99;animation:fass .6s var(--aus)}@keyframes fass{from{transform:scale(1.5);opacity:0}}.zuzweit :is(#zeiger,#zring){visibility:hidden}
+/* Anleitung: zwölf Themen auf einem Zifferblatt */
+#ablatt{--D:300px;--g:54px;position:relative;width:var(--D);height:var(--D);margin:14px auto 12px;border-radius:50%;background:#04302ecc}#ablatt .striche{position:absolute;inset:-7px;stroke:#ffc740;stroke-width:1.6;stroke-linecap:round;fill:none;opacity:.75}#ablatt button{position:absolute;left:50%;top:50%;width:var(--g);height:var(--g);min-height:0;margin:calc(var(--g)/-2);padding:0;background:none;border-radius:50%;transform:rotate(calc(var(--i)*30deg)) translateY(calc((var(--D) - var(--g))/-2 + 3px)) rotate(calc(var(--i)*-30deg))}#ablatt .zahn .bild{width:62%;height:62%;stroke-width:12}
+#anleitung #ablatt button{padding:0;min-height:0}#ablatt button:hover .rad path{fill:#17857c}#ablatt button.zu .rad path{fill:#0a3a38;stroke:#7d9186}#ablatt button.zu .bild{stroke:#9fb0a3}#ablatt button[aria-pressed=true] .rad path{fill:#ffc740;stroke:#ffc740}#ablatt button[aria-pressed=true] .bild{stroke:#062422}#ablatt .zeiger{position:absolute;left:50%;top:50%;width:4px;height:calc(var(--D)/2 - var(--g) - 2px);margin-left:-2px;border-radius:2px;background:linear-gradient(#ffc740 26px,#0000 26px);transform-origin:50% 0;transform:rotate(calc(var(--w,0deg) + 180deg)) scaleY(1);transition:transform .5s var(--aus)}#ablatt .zeiger{background:linear-gradient(#0000 calc(100% - 22px),#ffc740 calc(100% - 22px))}
+.mitte2{position:absolute;inset:calc(var(--g) + 18px);display:grid;align-content:center;text-align:center;pointer-events:none}.mitte2 h3{font-size:28px;margin:0}.mitte2 p{margin:4px 0 0;font-weight:600;color:#ffc740}.mitte2 p:empty{display:none}
+#atext{min-height:118px;font-size:18px}#atext .haltung{margin-bottom:12px}#aseite .row{margin-top:14px}#ageh{flex:1 1 auto}.griffe{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}.griffe figure{margin:0}.griffe svg{width:100%;max-width:120px;fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.griffe .weg{stroke:#ffc740;stroke-width:5}.griffe figcaption{font-size:15px;line-height:1.3}.griffe b{display:block;font:900 22px/1.1 var(--big);margin:2px 0 3px}
+.tasten{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;align-items:center;margin:0;font-weight:600}.tasten dt{display:flex;gap:6px}.tasten dd{margin:0}
+@media(max-aspect-ratio:1/1){#menu .kopf [data-hilfe]{display:inline-flex;position:absolute;right:0;top:calc(clamp(68px,22vw,150px)*.39 - 24px);margin:0}#anleitung{padding-top:max(24px,7vh,env(safe-area-inset-top))!important;background:#02201ff2!important}#atext{min-height:150px}#anleitung .haltung [data-h=hoch] svg{width:58px}#anleitung .haltung [data-h=quer] svg{width:101px}}@media(max-height:560px) and (min-aspect-ratio:1/1){#anleitung .haltung [data-h=hoch] svg{width:46px}#anleitung .haltung [data-h=quer] svg{width:80px}#ltasten{margin-top:6px}}@media(max-height:350px) and (min-aspect-ratio:1/1){#anleitung{padding-block:8px!important}#anleitung h2{font-size:29px!important;margin:0!important}.griffe svg{max-width:50px!important}#anleitung .haltung [data-h=hoch] svg{width:32px}#anleitung .haltung [data-h=quer] svg{width:56px}#anleitung .haltung{margin-bottom:6px}#aseite .row{margin-top:6px!important}}
+@media(max-aspect-ratio:1/1) and (max-height:700px){#menu .kopf [data-hilfe]{top:2px}#ablatt{--D:262px;--g:48px;margin:10px auto 8px}.mitte2 h3{font-size:25px}#atext{min-height:100px;font-size:16px}#anleitung h2{font-size:30px;margin:0}#ltasten{display:none}.griffe figcaption{font-size:14px}.griffe b{font-size:20px}}@media(max-aspect-ratio:1/1) and (max-height:660px){#anleitung{padding-top:max(12px,env(safe-area-inset-top))!important;padding-bottom:max(12px,env(safe-area-inset-bottom))}#ablatt{--D:226px;--g:44px;margin:9px auto 4px}#atext{min-height:0;line-height:1.35}#atext .haltung{margin-bottom:6px}#anleitung .haltung [data-h=hoch] svg{width:38px}#anleitung .haltung [data-h=quer] svg{width:67px}.griffe{gap:6px}.griffe svg{max-width:78px}.griffe figcaption{line-height:1.22}#aseite .row{margin-top:8px;flex-wrap:nowrap}#ageh{font-size:24px;padding:11px 12px 9px}}
+@media(max-height:560px) and (min-aspect-ratio:1/1){#menu .kopf [data-hilfe]{display:inline-flex;position:absolute;right:0;top:4px;margin:0}
+.uebt:not(.haelt) #lehrer{grid-template:"p p p" auto "t x w" auto/auto minmax(0,1fr) auto;gap:0 18px;width:min(740px,100vw - 2*max(20px,env(safe-area-inset-left)));padding:10px 16px 9px;top:max(8px,env(safe-area-inset-top))}#lpunkte{margin-bottom:7px}#lpunkte i{height:5px}#lt{font-size:30px}#lx{margin:0;font-size:16px;line-height:1.3;min-height:2.6em;display:grid;align-content:center}#lehrer.jetzt #lx{font-size:26px;min-height:42px}#lweg{font-size:18px}
+.haelt #halten{grid-template-columns:auto minmax(0,360px);gap:36px;align-items:center;text-align:left}#halten .haltung [data-h=hoch] svg{width:62px}#halten .haltung [data-h=quer] svg{width:112px}#halten h2{font-size:38px}#halten .row{justify-content:flex-start}#halten .klein{margin-bottom:14px}
+#anleitung>div{display:grid;grid-template:"b t" auto "b s" 1fr/auto minmax(0,1fr);gap:0 34px;align-items:start}#anleitung h2{grid-area:t}#ablatt{grid-area:b;--D:min(318px,100vh - 44px);margin:8px 6px}#aseite{grid-area:s}#atext{min-height:0}.griffe svg{max-width:84px}#aseite .row{margin-top:10px}}
+@media(max-height:560px) and (min-aspect-ratio:1/1) and (max-width:740px){.griffe{gap:6px}.griffe figcaption{font-size:13.5px}.griffe b{font-size:19px}#anleitung>div{gap:0 22px}}
+@media(max-height:560px) and (min-aspect-ratio:1/1){#zeiger{width:min(280px,46vw);padding:11px 14px 10px}#zeiger b{font-size:24px}#zeiger p{font-size:16px;line-height:1.3;margin:3px 0 8px}}@media(max-height:350px) and (min-aspect-ratio:1/1){#ablatt{--g:46px}.mitte2 h3{font-size:22px}}
+@media(min-aspect-ratio:1/1){#neuheit.da{background:linear-gradient(90deg,#02201f00 34%,#02201fd9 58%)}#ntext{left:54%;right:max(4vw,env(safe-area-inset-right));top:50%!important;translate:0 -50%;margin:0;text-align:left}#nt{font-size:clamp(40px,5vw,84px)}#neuheit.ohne #ntext{left:0;right:0;margin:auto;text-align:center}}
+@media(min-aspect-ratio:1/1) and (min-height:561px){#menu .unten [data-hilfe]{display:inline-flex}#menu .unten{gap:0 20px}#menu .unten .lang{display:none}#anleitung>div{display:grid;grid-template:"t t" auto "b s" auto/auto minmax(0,1fr);gap:0 clamp(26px,3vw,48px);align-items:center}#anleitung h2{grid-area:t}#ablatt{grid-area:b;--D:clamp(290px,27vw,380px);--g:clamp(52px,4.6vw,66px);margin:12px 0}#aseite{grid-area:s}.mitte2 h3{font-size:clamp(28px,2.4vw,36px)}#ntext .lead{font-size:clamp(19px,1.7vw,26px)}#nauch,#nlos{font-size:clamp(17px,1.3vw,21px)}}
+@media(max-width:1180px) and (min-aspect-ratio:1/1) and (min-height:561px){#anleitung>div{grid-template:"t" auto "b" auto "s" auto/minmax(0,1fr)}#ablatt{margin:12px auto}}
+@media(max-width:385px){#lt{font-size:34px}#lweg{font-size:18px;padding-inline:11px}#lx{font-size:16.5px}}@media(max-width:340px){.haltung{gap:18px}#halten h2{font-size:34px}#halten .row{gap:8px}#hauf{font-size:27px;padding-inline:16px}#hweg{font-size:19px;padding-inline:12px}#lehrer{padding-inline:14px!important}#lx{font-size:16px}#menu .kopf [data-hilfe]{font-size:15px;gap:6px}}
+@media(prefers-reduced-motion:reduce){#lehrer.neu *,#daumenbild *,#nring svg,#ntext,#zring::before{animation:none!important}#daumenbild.tipp i{opacity:1}#ablatt .zeiger,#lpunkte b{transition:none}}
 @media(prefers-reduced-motion:reduce){#say.go,.touch #lives.da{animation-timing-function:steps(1)}.kopf,.tafel{transform:none;transition:opacity .25s}.modi *,#toast{transition:none}#efrei li.an,#efrei li.an .zahn,#ep .st i.an::after{animation:none}}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
@@ -212,7 +254,7 @@ h1{font:900 clamp(76px,11.4vw,176px)/.78 var(--big);margin:0 0 18px -.03em}h2{fo
 <body>
 <noscript><div style="position:fixed;inset:0;z-index:99;background:#02201f;color:#f3ead2;padding:32px 24px;font:20px/1.5 system-ui,sans-serif"><b style="font-size:34px">Fast geschafft</b><p>Paradox braucht JavaScript. Bitte schalte es im Browser ein.</p></div></noscript>
 <script type="application/json" id="stand"></script>
-<script>window.PARADOX_ART = 'app'; window.PARADOX_FASSUNG = 'a404cf6d63';</script>
+<script>window.PARADOX_ART = 'app'; window.PARADOX_FASSUNG = '3b0dae495b';</script>
 <canvas id="c"></canvas>
 <div class="hud">
   <div id="pfeile" aria-hidden="true"></div><div id="kreuz" aria-hidden="true"></div><div id="kreuz2" aria-hidden="true"></div>
@@ -223,11 +265,14 @@ h1{font:900 clamp(76px,11.4vw,176px)/.78 var(--big);margin:0 0 18px -.03em}h2{fo
   <div id="say"><b></b><span></span></div>
   <div id="foot"><div id="xp" hidden><i></i></div><span id="weap"></span></div><div id="adds"></div><div id="geister" aria-hidden="true"></div>
   <p id="dhin" role="status"></p><button id="halt" aria-label="Pause"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3v14M14 3v14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></button>
+  <div id="lehrer"><div id="lpunkte" aria-hidden="true"></div><b id="lt"></b><p id="lx" role="status"></p><div id="ltasten" aria-hidden="true"></div><button id="lweg" class="quiet"></button></div><div id="daumenbild" aria-hidden="true"></div>
+  <div id="halten"><div id="hbild"></div><div><h2>Hochkant oder quer</h2><p class="lead">Beides geht. Dreh dein Handy, wie es dir gefällt, auch mitten im Spiel.</p><p class="klein">Dreht sich das Bild nicht mit, ist die Drehsperre deines Handys an.</p><div class="row"><button id="hauf">Losfliegen</button><button id="hweg" class="quiet"></button></div></div></div>
+  <div id="neuheit"><div id="nring"></div><div id="ntext" role="status"><h2 id="nt"></h2><p id="nx" class="lead"></p><p id="nauch"></p><p id="nlos"></p></div></div>
 </div>
 <section class="screen lage" id="menu">
-  <div class="kopf"><h1>Paradox</h1><p class="lead">Alle 20 Sekunden spult die Zeit zurück, und dein früheres Ich kämpft neben dir. Bis es sich gegen dich wendet.</p></div>
+  <div class="kopf"><h1>Paradox</h1><button class="klinke" data-hilfe><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8.6A4 4 0 1 1 13.4 12.4C12.3 13 12 13.7 12 15M12 19v.4"/></svg>Anleitung</button><p class="lead">Alle 20 Sekunden spult die Zeit zurück, und dein früheres Ich kämpft neben dir. Bis es sich gegen dich wendet.</p></div>
   <div class="platte"></div>
-  <div class="tafel"><div class="fuss" id="los"><button id="reise"></button><button id="cont" class="quiet" hidden></button></div><div class="modi" id="modes" role="group" aria-label="Andere Spielmodi"></div><div id="hin"></div><div class="keys" id="mkeys"></div><div id="weg"></div><div class="unten"><button class="klinke" id="heute" hidden></button><button class="klinke" data-offline></button></div></div>
+  <div class="tafel"><div class="fuss" id="los"><button id="reise"></button><button id="cont" class="quiet" hidden></button></div><div class="modi" id="modes" role="group" aria-label="Andere Spielmodi"></div><div id="hin"></div><div class="keys" id="mkeys"></div><div id="weg"></div><div class="unten"><button class="klinke" id="heute" hidden></button><button class="klinke" data-hilfe><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8.6A4 4 0 1 1 13.4 12.4C12.3 13 12 13.7 12 15M12 19v.4"/></svg>Anleitung</button><button class="klinke" data-offline></button></div></div>
 </section>
 <section class="screen lage" id="levels">
   <div class="kopf reihe"><button class="quiet pfeil" id="kv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></button><h2 id="kn"></h2><button class="quiet pfeil" id="kw" aria-label="Nächstes Kapitel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button><span class="stern" id="lst"></span></div>
@@ -276,6 +321,8 @@ h1{font:900 clamp(76px,11.4vw,176px)/.78 var(--big);margin:0 0 18px -.03em}h2{fo
   <p id="omeld" role="status"></p><textarea id="oroh" rows="3" readonly hidden aria-label="Dein Spielstand als Text"></textarea>
   <button id="ozu" class="quiet">Fertig</button>
 </div></section>
+<section class="blende" id="anleitung" role="dialog" aria-modal="true" aria-labelledby="at"><div id="atasche"><h2 id="at">Anleitung</h2><div id="ablatt" role="group" aria-label="Themen"></div><div id="aseite"><div id="atext"></div><div class="row"><button id="ageh"></button><button id="azu" class="quiet">Fertig</button></div></div></div></section>
+<div id="zring" aria-hidden="true"></div><div id="zeiger" role="status"><b id="zt"></b><p id="zx"></p><button id="zok" class="quiet"></button></div>
 <div id="toast" role="status"></div>
 <script>
 'use strict';
@@ -593,6 +640,8 @@ const FREI = [
 ];
 MAPIDS.forEach(m => FREI.push([1 + LEVELS.findIndex(l => l[1] === m), 'karte', m]));
 const abLevel = (art, id) => (FREI.find(f => f[1] === art && f[2] === id) || [0])[0];
+// Führung: jede Erklärung, die es genau einmal gibt, mit der Zahl geschaffter Level, ab der sie dran ist. Texte in fuehrung.js.
+const GEZEIGT = { flug: 0, schiff: 0, ziele: 0, sterne: 1, aussehen: 1, karte: 1, waffe: 2, waffew: 2, laden: 3, ladenm: 3, shop: 3, shop2: 3, shop3: 3, shop4: 3, aufgaben: 3, ansturm: 5, m_ansturm: 5, echo: 7, kampagne: 10, m_kampagne: 10, tag: 15, m_tag: 15, boss: 20, m_boss: 20 };
 const lohn = nr => 10 + nr, STERN = 5; // Splitter fürs erste Schaffen und für jeden neuen Stern
 const sterne = hits => 1 + (hits <= 2) + (hits === 0);
 
@@ -665,7 +714,7 @@ const RUMPF = {
   zahnrad: [[1.65, 0], [.95, .2], [.78, .52], [1, .72], [.7, 1], [.5, .8], [.2, .92], [.16, 1.2], [-.2, 1.2], [-.24, .92], [-.55, .78], [-.76, .96], [-1, .7], [-.8, .5], [-.92, .18], [-1.2, .16], [-1.2, 0]],
   libelle: [[1.35, 0], [.5, .18], [.8, 1.5], [.35, 1.5], [0, .3], [-.4, 1.3], [-.8, 1.15], [-.4, .15], [-1.7, .08], [-1.75, 0]], phoenix: [[1.6, 0], [.6, .25], [.35, 1], [-.3, 1.7], [-.35, 1.05], [-.85, 1.35], [-.65, .6], [-1.2, .6], [-.9, .18], [-1.5, 0]],
 };
-if (typeof module !== 'undefined') module.exports = { TAU, TICK, LOOP, R0, MAXLV, MAPS, MAPIDS, CAMPAIGN, DAILY, DAILYMILD, STURM, BOSSRUN, DIFF, WEAPONS, ADDONS, modText, Mods, SLOTS, ITEMMAX, ITEMCOST, WEAPCOST, LINSE, HERZ, ITEMS, LOOT, TYPES, WAVES, TIPS, STURMTYPES, BOSSES, MODES, GOALS, LEVELS, KAPITEL, levelSeed, level, KOSTEN, TAGKARTEN, BOSSJAGD, LOOKS, RUMPF, sterneSumme, AUFGABE, HILFE, NEU, neuIn, FREI, abLevel, lohn, STERN, sterne, TAGWERK, TOEPFE, TAGAB, folgeLohn, tagNr, tagZiel, tagAufgaben };
+if (typeof module !== 'undefined') module.exports = { TAU, TICK, LOOP, R0, MAXLV, MAPS, MAPIDS, CAMPAIGN, DAILY, DAILYMILD, STURM, BOSSRUN, DIFF, WEAPONS, ADDONS, modText, Mods, SLOTS, ITEMMAX, ITEMCOST, WEAPCOST, LINSE, HERZ, ITEMS, LOOT, TYPES, WAVES, TIPS, STURMTYPES, BOSSES, MODES, GOALS, LEVELS, KAPITEL, levelSeed, level, KOSTEN, TAGKARTEN, BOSSJAGD, LOOKS, RUMPF, sterneSumme, AUFGABE, HILFE, NEU, neuIn, FREI, GEZEIGT, abLevel, lohn, STERN, sterne, TAGWERK, TOEPFE, TAGAB, folgeLohn, tagNr, tagZiel, tagAufgaben };
 </script>
 <script>
 'use strict';
@@ -1901,13 +1950,15 @@ class Profile {
     for (const k of ['kampagne', 'boss', ...MAPIDS]) if (o.best && +o.best[k] > 0) r.best[k] = n(o.best[k], 1e10);
     if (o.tag && /^\d{4}-\d\d-\d\d$/.test(o.tag.d)) r.tag = { d: o.tag.d, s: n(o.tag.s, 1e10), z: [], g: '', ...(({ z, g }) => ({ z, g }))(GEIST.lauf(o.tag) || { z: [], g: '' }) };
     { const T = o.heute, q = o.folge, tag = v => typeof v === 'string' && /^\d{4}-\d\d-\d\d$/.test(v); r.heute = T && tag(T.d) && Array.isArray(T.a) && T.a.length === 3 && T.a.every((a, i) => Array.isArray(a) && TOEPFE[i].includes(a[0]) && (a[0] === 'waffe' ? !!WEAPONS[a[1]] : +a[1] > 0)) ? { d: T.d, a: T.a.map(a => [a[0], a[0] === 'waffe' ? a[1] : Math.max(1, n(a[1], 999)), n(a[2], 999)]) } : null; r.folge = q && tag(q.d) ? { n: n(q.n, 9999), d: q.d } : { n: 0, d: '' }; }
+    // Schon Erklärtes: gz die einzelnen Hinweise, nb das höchste Level, dessen Neuheit gezeigt wurde. Wer vor der Führung schon gespielt hat, kennt alles bis zu seinem Level.
+    r.nb = o.nb === undefined ? r.lv : n(o.nb, LEVELS.length); r.gz = Object.fromEntries(Object.keys(GEZEIGT).filter(k => o.gz && typeof o.gz === 'object' ? o.gz[k] : r.lv && GEZEIGT[k] <= r.lv).map(k => [k, 1]));
     for (const k in LOOKS) if (LOOKS[k].find(q => q[1] === r.look[k])[0] > sterneSumme(r)) r.look[k] = LOOKS[k][0][1]; // angelegt bleibt nur, was die Sterne hergeben
     if (s && s.v === 2 && CAMPAIGN[s.act] && WEAPONS[s.weapon] && Array.isArray(s.mods)) r.saved = { v: 2, seed: n(s.seed, 2e9), act: n(s.act, 9), diff: n(s.diff, 2), weapon: s.weapon, mods: s.mods.filter(m => Array.isArray(m) && ADDONS[m[0]]).map(m => [m[0], Math.max(1, n(m[1], MAXLV))]), score: n(s.score, 1e10), kills: n(s.kills, 1e7), hits: n(s.hits, 1e7), maxCombo: n(s.maxCombo, 8) };
     return r;
   }
   // Zwei Geräte: Es zählt der Stand mit mehr verdienten und ausgegebenen Splittern, Rekorde und Ziele werden vereinigt.
   merge(a, b) {
-    const w = q => 2 * q.earned - q.sp, m = w(a) > w(b) || w(a) === w(b) && a.t >= b.t ? a : b, o = m === a ? b : a, r = this.clean({ ...m, lv: Math.max(a.lv, b.lv), st: Object.fromEntries(Object.keys({ ...a.st, ...b.st }).map(k => [k, Math.max(a.st[k] || 0, b.st[k] || 0)])) }); r.kills = Math.max(a.kills, b.kills);
+    const w = q => 2 * q.earned - q.sp, m = w(a) > w(b) || w(a) === w(b) && a.t >= b.t ? a : b, o = m === a ? b : a, r = this.clean({ ...m, lv: Math.max(a.lv, b.lv), st: Object.fromEntries(Object.keys({ ...a.st, ...b.st }).map(k => [k, Math.max(a.st[k] || 0, b.st[k] || 0)])) }); r.kills = Math.max(a.kills, b.kills); r.nb = Math.max(a.nb, b.nb); r.gz = { ...a.gz, ...b.gz };
     for (const k in o.goals) r.goals[k] = 1; for (const k in o.best) r.best[k] = Math.max(r.best[k] || 0, o.best[k]); if (o.tag && (!r.tag || o.tag.d > r.tag.d || o.tag.d === r.tag.d && o.tag.s > r.tag.s)) r.tag = o.tag; if (!r.name) r.name = o.name; if (o.heute && (!r.heute || o.heute.d > r.heute.d)) r.heute = o.heute; else if (o.heute && o.heute.d === r.heute.d) r.heute.a = r.heute.a.map((a, i) => o.heute.a[i][0] === a[0] ? [a[0], a[1], Math.max(a[2], Math.min(tagZiel(a), o.heute.a[i][2]))] : a); if (o.folge.d > r.folge.d || o.folge.d === r.folge.d && o.folge.n > r.folge.n) r.folge = o.folge; r.gs = Math.max(a.gs, b.gs); for (const q of o.fr) if (!r.fr.some(f => f.g === q.g)) r.fr.push(q); r.fr = r.fr.sort((x, y) => x.d < y.d ? 1 : x.d > y.d ? -1 : y.s - x.s).slice(0, 9); return r;
   }
   // Eingefügter Spielstand von einem anderen Gerät. Liefert, ob er hier etwas weiterbringt.
@@ -1953,6 +2004,7 @@ class Profile {
   hatLook(art, id) { const q = LOOKS[art].find(l => l[1] === id); return !!q && q[0] <= this.stars(); }
   zieh(art, id) { if (!this.hatLook(art, id)) return false; this.d.look[art] = id; this.save(); return true; }
   neueLooks(von = this.d.gs, bis = this.stars()) { return Object.entries(LOOKS).flatMap(([art, l]) => l.filter(q => q[0] > von && q[0] <= bis).map(q => [art, q])).sort((a, b) => a[1][0] - b[1][0]); }
+  gezeigt(...ids) { const neu = ids.filter(k => k in GEZEIGT && !this.d.gz[k]); for (const k of neu) this.d.gz[k] = 1; if (neu.length) this.save(); }
   // --- Zeitreise ---
   slots(d) { return SLOTS + (((d || this.d).lv >= abLevel('platz', 4)) ? 1 : 0) + (((d || this.d).lv >= abLevel('platz', 5)) ? 1 : 0); }
   free(art, id) { return this.d.lv >= abLevel(art, id); }
@@ -2432,6 +2484,7 @@ const LEHRE = {
   T: ['<b>Ziehen</b> und losfliegen', '<b>Kurz tippen</b> für Dash', '<b>Zweiter Daumen</b> zielt selbst'],
   n: (() => { try { return Math.min(3, +localStorage.getItem('paradox-daumen') || 0); } catch { return 0; } })(), t: 0, z: 0,
   weiter() { this.n++; this.t = this.z = 0; try { localStorage.setItem('paradox-daumen', this.n); } catch {} },
+  fertig() { this.n = 3; try { localStorage.setItem('paradox-daumen', 3); } catch {} }, // im Übungsflug schon gelernt
   // dt: vergangene Spielzeit, tat: was die Daumen gerade tun. Liefert den Text, der jetzt dastehen soll.
   schritt(dt, tat) {
     if (this.n > 2) return ''; this.z += dt; if ([tat.fliegt, tat.dash, tat.zielt][this.n]) this.t += this.n === 1 ? 9 : dt; if (this.t > .7) { this.weiter(); return ''; }
@@ -2440,6 +2493,186 @@ const LEHRE = {
   },
 };
 if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
+</script>
+<script>
+'use strict';
+// PARADOX – Führung: erklärt jede Sache genau dann, wenn sie dran ist.
+//   Erstflug    Übungen in der echten Arena, direkt vor Level 1
+//   neuheit()   was in einem Level oder Modus zum ersten Mal vorkommt; die Zeit steht still, bis du losfliegst
+//   ZEIGER      ein Hinweis am echten Knopf, sobald etwas freigeschaltet ist
+//   THEMEN      dasselbe zum Nachlesen, zwölf Themen auf einem Zifferblatt
+// Was schon gezeigt wurde, steht im Profil (gz und nb). Die Liste aller Kennungen mit ihrem Level ist GEZEIGT in data.js.
+if (typeof module !== 'undefined') Object.assign(globalThis, require('./sim.js'));
+
+const FLUG = {
+  hand: [
+    { id: 'fliegen', t: 'Fliegen', x: 'Leg einen Daumen auf und zieh ihn. Flieg in den goldenen Kreis.' },
+    { id: 'schiessen', t: 'Schießen', x: 'Das macht dein Schiff von selbst. Weich den drei Drohnen aus.' },
+    { id: 'dash', t: 'Dash', x: 'Tippe kurz, sobald die Schüsse nah sind. Beim Dash trifft dich nichts.' },
+    { id: 'zielen', t: 'Selbst zielen', x: 'Zieh den zweiten Daumen dorthin, wohin du schießen willst.' },
+  ],
+  maus: [
+    { id: 'fliegen', t: 'Fliegen', x: 'Flieg in den goldenen Kreis.', k: [['KeyW', 'W'], ['KeyA', 'A'], ['KeyS', 'S'], ['KeyD', 'D']] },
+    { id: 'schiessen', t: 'Schießen', x: 'Ziel mit der Maus auf die Drohnen und halte die linke Taste gedrückt.', k: [['maus', 'Linke Maustaste']] },
+    { id: 'dash', t: 'Dash', x: 'Drück die Leertaste, sobald die Schüsse nah sind. Beim Dash trifft dich nichts.', k: [['Space', 'Leertaste']] },
+  ],
+};
+// Rechnet nur mit der Simulation, damit es sich ohne Bildschirm testen lässt. Nach jedem Schritt der Simulation einmal schritt() aufrufen.
+class Erstflug {
+  constructor(G, hand) { this.G = G; G.wave = G.task = () => {}; this.hand = hand; this.i = 0; this.ruhe = 0; this.fertig = this.steht = false; this.an(); } // keine Wellen, keine Aufgabe, kein Ende
+  get liste() { return FLUG[this.hand ? 'hand' : 'maus']; }
+  get s() { return this.liste[this.i]; }
+  get text() { return this.ruhe ? 'Geschafft.' : this.steht ? this.hand ? 'Jetzt kurz tippen!' : 'Jetzt die Leertaste!' : this.meld || this.s.x; }
+  get teil() { const id = this.s.id; return this.ruhe ? 1 : id === 'fliegen' ? this.n / 2 : id === 'schiessen' ? Math.min(3, this.G.kills - this.k0) / 3 : id === 'zielen' ? Math.min(1, this.n / 45) : 0; }
+  wechsel(hand) { if (hand === this.hand || this.fertig) return; const id = this.s.id; this.hand = hand; const i = this.liste.findIndex(q => q.id === id); if (i < 0) { this.fertig = true; return; } this.i = i; this.raeume(); this.an(); }
+  an() { const G = this.G; this.n = this.t = this.dashs = this.waende = 0; this.meld = ''; this.k0 = G.kills; this.gut = 0; this.leer = 30; this.wer = 0; G.zo = null; if (this.s.id === 'fliegen') this.kreis(); }
+  raeume() { const G = this.G; G.zo = null; G.eb = []; for (const e of G.en) if (e.hp > 0) { e.hp = 0; G.ev.push({ t: 'kill', x: e.x, z: e.z, type: e.type, own: -1 }); } }
+  kreis() { // ein freier Platz in bequemer Entfernung
+    const G = this.G, p = G.p; let b = null, bd = 1e9; for (let i = 0; i < 24; i++) { const q = G.spot(40 + i + this.n * 24, 3.2, [p]), d = Math.abs(Math.hypot(q.x - p.x, q.z - p.z) - 11) + (G.ob.some(o => Math.hypot(q.x - o.x, q.z - o.z) < o.r + 3.6) ? 50 : 0); if (d < bd) { bd = d; b = q; } } G.zo = { x: b.x, z: b.z, r: 3.4, p: 0 };
+  }
+  drohne() { const G = this.G; if (G.en.filter(e => e.hp > 0).length >= 2 || --this.leer > 0) return; this.leer = 50; const a = Math.atan2(-G.p.z, -G.p.x) + [0, .9, -.9, .4][this.wer++ % 4]; G.spawn({ type: 'd', a, ph: this.wer, set: 99, f: 1 }); }
+  wand() { // eine Reihe Schüsse quer durch die Arena, ohne Lücke
+    const G = this.G, p = G.p, d = Math.hypot(p.x, p.z), a = d > 4 ? Math.atan2(-p.z, -p.x) : -Math.PI / 2, c = Math.cos(a), s = Math.sin(a), bx = p.x + c * 12, bz = p.z + s * 12; this.waende++; this.leer = 0;
+    for (let q = -36; q <= 36; q += 1.05) { const x = bx - s * q, z = bz + c * q; if (Math.hypot(x, z) < G.R - 1) G.shootAt(x, z, a + Math.PI, 9); }
+  }
+  schritt(tat = {}) {
+    const G = this.G, p = G.p, id = this.s.id; this.steht = false; p.hp = p.max; if (G.rec.length > 4800) G.rec = []; if (this.fertig) return; // hier verliert man nichts
+    if (this.ruhe) { if (--this.ruhe) return; if (this.i === this.liste.length - 1) { this.fertig = true; return; } this.i++; this.an(); return; }
+    this.t++; let da = false; const treffer = G.ev.some(e => e.t === 'hurt'), dash = G.ev.some(e => e.t === 'dash');
+    if (id === 'fliegen') { const z = G.zo; if ((p.x - z.x) ** 2 + (p.z - z.z) ** 2 < z.r * z.r) z.p += 15; else z.p = Math.max(0, z.p - 6); if (z.p >= 270) { this.n++; G.ev.push({ t: 'zone', x: z.x, z: z.z, n: this.n }); if (this.n < 2) this.kreis(); else da = true; } }
+    else if (id === 'schiessen') { this.drohne(); da = G.kills - this.k0 >= 3; }
+    else if (id === 'zielen') { this.drohne(); if (tat.zielt) this.n++; if (this.t > 540 && !this.n) this.meld = 'Ein Daumen reicht auch. Probier es später, wenn du magst.'; da = this.n >= 45 || this.t > 780 && !this.n; }
+    else { // Dash: durch die Schüsse hindurch
+      const nah = G.eb.some(b => (b.x - p.x) ** 2 + (b.z - p.z) ** 2 < 22); if (dash) { this.dashs++; if (nah) { this.gut = 46; this.meld = ''; p.inv = Math.max(p.inv, 46); } else this.meld = 'Das war der Dash. Jetzt warte, bis die Schüsse nah sind.'; }
+      if (treffer) { this.gut = 0; this.meld = this.hand ? 'Getroffen. Tippe beim nächsten Mal etwas früher.' : 'Getroffen. Drück beim nächsten Mal etwas früher.'; }
+      if (this.gut) da = --this.gut === 0; if (!da && !this.gut && this.dashs >= 4) da = true; // wer es kann, muss nicht warten, bis es genau so klappt
+      if (!G.eb.length && ++this.leer > 70) this.wand();
+      this.steht = !da && !this.gut && p.ch > 0 && p.dt <= 0 && p.inv <= 0 && G.eb.some(b => (b.x - p.x) ** 2 + (b.z - p.z) ** 2 < 8); // die Zeit wartet auf den Dash: Den richtigen Moment kann hier niemand verpassen
+    }
+    if (da) { this.ruhe = 54; this.meld = ''; this.raeume(); this.geschafft = (this.geschafft || 0) + 1; }
+  }
+}
+
+// --- Neu in diesem Level ---
+const GEGNER = {
+  d: ['Drohnen', 'Sie fliegen direkt auf dich zu.'], s: ['Schützen', 'Sie halten Abstand und feuern. Weich den roten Schüssen aus.'], c: ['Rammer', 'Kurz bevor sie losrasen, zeigen sie dir ihre Bahn. Flieg zur Seite.'], t: ['Teiler', 'Triffst du sie, zerfallen sie in drei Drohnen.'], x: ['Sprenger', 'Sie zünden, wenn sie nah sind. Halte Abstand.'],
+  z: ['Schildträger', 'Vorn hält ihr Schild. Triff sie von hinten.'], m: ['Minenleger', 'Sie lassen Minen liegen. Pass auf, wohin du fliegst.'], w: ['Kreisel', 'Sie schießen in Spiralen. Such dir die Lücken.'], p: ['Springer', 'Sie teleportieren sich. Ihr Ziel leuchtet vorher auf.'], k: ['Werfer', 'Sie werfen Bomben. Raus aus den roten Kreisen.'],
+  j: ['Jäger', 'Ihre Splitter folgen dir. Pfeiler halten sie auf.'], o: ['Brüter', 'Sie setzen Drohnen aus. Schalte sie zuerst aus.'], l: ['Leuchttürme', 'Sie schwenken einen Strahl. Er reicht nicht weit.'], h: ['Flicker', 'Sie reparieren andere Gegner. Schalte sie zuerst aus.'], g: ['Zeitdiebe', 'In ihrem Kreis wirst du langsam. Dein Dash bleibt schnell.'],
+};
+const AUFTRAG = {
+  zeit: n => ['Durchhalten', `Überlebe ${n} Sekunden. Besiegen musst du dafür niemanden.`], kristall: () => ['Zeitkristalle', 'Flieg hin und sammle sie ein. Die Pfeile an deinem Schiff zeigen dir den Weg.'], zone: () => ['Zeitkreise', 'Bleib im Kreis, bis er voll ist. Dann erscheint der nächste.'],
+  echo: () => ['Dein Echo', 'Nach 20 Sekunden spult die Zeit zurück. Dann fliegt dein Echo mit und wiederholt alles, was du jetzt tust.'], boss: n => ['Dein erster Boss', `${BOSSES[n].n}: ${BOSSES[n].d} Nach jedem Drittel Leben wird er stärker.`], kern: () => ['Der Zeitkern', 'Drohnen fliegen zum Kern in der Mitte. Lass sie nicht durch.'], chef: () => ['Anführer', 'Sie tragen einen goldenen Ring. Die Pfeile zeigen dir den Weg.'],
+};
+const MODUSNEU = {
+  ansturm: ['Ansturm', 'Hier spult nichts zurück. Mit genug Splittern steigst du auf und wählst eine Verstärkung.'], kampagne: ['Kampagne', 'Alle 20 Sekunden spult die Zeit zurück, und dein Echo kämpft mit. Im Finale jedes Akts kämpfst du gegen deine Echos.'],
+  tag: ['Tageslauf', 'Alle fliegen heute dieselbe Karte. Was du in der Werkstatt gekauft hast, zählt hier nicht.'], boss: ['Bossjagd', 'Fünf Bosse nacheinander. Scheiterst du, kämpft dein Echo beim nächsten Versuch mit.'],
+};
+// Liefert { t, x, m: was in der Arena vor dir schwebt, auch: zweite Sache } oder null
+function neuheit(nr) {
+  const [, map, g, m, t] = LEVELS[nr - 1], erst = i => LEVELS.findIndex(q => q[i] === LEVELS[nr - 1][i]) === nr - 1, l = [];
+  if (nr === 2) l.push({ t: 'Zeitsplitter', x: `Besiegte Gegner verlieren sie. Flieg nah heran, dann kommen sie zu dir. Nach Level ${abLevel('laden', '')} kaufst du dafür Verbesserungen.`, m: ['it', 'x'] });
+  if (nr > 1 && erst(2)) { const [a, b] = AUFTRAG[g](m); l.push({ t: a, x: b, m: { kristall: ['it', 'q'], zone: ['zo'], echo: ['ec'], boss: ['boss', m], kern: ['ke'], chef: ['chef', [...t].find(c => c !== 'd')] }[g] }); }
+  if (nr > 1) for (const c of neuIn(nr)) l.push({ t: GEGNER[c][0], x: GEGNER[c][1], m: ['en', c] });
+  if (nr > 1 && erst(1)) l.push({ t: MAPS[map].n, x: MAPS[map].tip });
+  return l.length ? { ...l[0], auch: l.slice(1, 3) } : null;
+}
+const ECHODA = { t: 'Das bist du', x: 'So bist du eben geflogen. Dein Echo macht genau dasselbe noch einmal und schießt mit.', m: ['echo'], auch: [] };
+
+// --- Hinweise am echten Knopf. Je Besuch einer Seite höchstens einer, nur solange die Sache noch frisch ist. ---
+const ZEIGER = [
+  { id: 'waffe', seite: 'end', el: '#efrei [data-nimm]', t: 'Neue Waffe', x: 'Nimm sie mit und probier sie gleich aus. Vor jedem Level kannst du wechseln.' },
+  { id: 'laden', seite: 'end', el: '#efrei li:first-child', t: 'Die Werkstatt ist offen', x: 'Kauf dir dort mit deinen Splittern dein erstes Fundstück.', knopf: 'Zur Werkstatt', lieber: 'unten' },
+  { id: 'sterne', seite: 'end', el: '#ep .st', t: 'Deine Sterne', x: 'Ohne Treffer bekommst du drei. Sie schalten neues Aussehen für dein Schiff frei.' },
+  { id: 'aussehen', seite: 'end', el: '#efrei [data-zieh]', t: 'Neues Aussehen', x: 'Das hast du mit Sternen verdient. Mehr davon gibt es unter Schiff.' },
+  { id: 'ladenm', seite: 'menu', el: '#schicht [data-lage=shop]', t: 'Die Werkstatt ist offen', x: 'Dort wird dein Schiff mit jedem Lauf stärker.', ohne: 'shop' },
+  { id: 'aufgaben', seite: 'menu', el: '#heute', t: 'Jeden Tag drei Aufgaben', x: 'Sie bringen Splitter. Für alle drei gibt es einen Bonus dazu.' },
+  ...['ansturm', 'kampagne', 'tag', 'boss'].map(m => ({ id: m, seite: 'menu', el: `#modes [data-g=${m}]`, t: `Neu: ${MODES[m].n}`, x: MODES[m].k, lieber: 'unten' })),
+  { id: 'karte', seite: 'levels', el: '#lmap [aria-pressed=true]', lieber: 'unten', t: 'Jeder Stein ist ein Level', x: 'Tippe einen an, um es noch einmal zu spielen und fehlende Sterne zu holen.' },
+  { id: 'waffew', seite: 'levels', el: '#arms', t: 'Deine Waffe', x: 'Hier wählst du, womit du ins Level fliegst.' },
+  { id: 'shop', seite: 'shop', el: '#ssp', t: 'Deine Splitter', x: 'Du sammelst sie in jedem Lauf, auch wenn du verlierst.', dann: 'shop2' },
+  { id: 'shop2', seite: 'shop', el: '#werk .teil[aria-pressed=true]', t: 'Fundstücke', x: 'Sie machen dein Schiff dauerhaft stärker. Wische auf der Uhr, um andere anzusehen.', dann: 'shop3' },
+  { id: 'shop3', seite: 'shop', el: '#kaufen', t: 'Kauf dein erstes', x: 'Es steckt danach gleich in deinem Uhrwerk.', knapp: 'Dafür fehlen dir noch ein paar Splitter. Spiel ein Level und komm dann wieder.' },
+  { id: 'shop4', seite: 'shop', el: '#werk .fassung[aria-pressed=true]', t: 'Eingesetzt', x: 'Es wirkt ab jetzt in jedem Level. Weitere Stufen machen es noch stärker.', knopf: 'Level', nur: true },
+  { id: 'schiff', seite: 'schiff', el: '#xmap [aria-pressed=true]', t: 'Dein Schiff', x: 'Tippe ein anderes an, um es fliegen zu sehen. Frei wird es mit deinen Sternen.' },
+  { id: 'ziele', seite: 'goals', el: '#glist [aria-pressed=true]', t: 'Deine Ziele', x: 'Jede Gravur bringt dir einmal Splitter. Tippe eine an, um mehr zu sehen.' },
+];
+
+// --- Zum Nachlesen: zwölf Themen wie zwölf Stunden, im Uhrzeigersinn in der Reihenfolge, in der sie frei werden ---
+const HOCHBILD = '<svg viewBox="0 0 96 168" aria-hidden="true"><rect x="4" y="4" width="88" height="160" rx="15"/><circle cx="48" cy="64" r="30"/><path class="voll" d="m48 54 8 19-8-5-8 5Z"/><circle class="fing" cx="48" cy="130" r="12"/></svg>', QUERBILD = '<svg viewBox="0 0 168 96" aria-hidden="true"><rect x="4" y="4" width="160" height="88" rx="15"/><circle cx="84" cy="48" r="31"/><path class="voll" d="m84 38 8 19-8-5-8 5Z"/><circle class="fing" cx="28" cy="64" r="11"/><circle class="fing" cx="140" cy="64" r="11"/></svg>';
+const HALTUNG = `<div class="haltung"><span data-h="hoch">${HOCHBILD}<b>Hochkant</b></span><span data-h="quer">${QUERBILD}<b>Quer</b></span></div>`;
+const THEMEN = [
+  { id: 'steuerung', ab: 0, n: 'Steuerung' },
+  { id: 'haltung', ab: 0, n: 'Hoch und quer', x: 'Beides geht, auch mitten im Spiel. Beim Drehen oder bei einem Anruf hält das Spiel an und wartet auf deinen Daumen.' },
+  { id: 'sterne', ab: 1, n: 'Sterne', x: `Jedes Level bringt bis zu drei: zwei bei höchstens zwei Treffern, alle drei ohne Treffer. Jeder neue Stern gibt ${STERN} Splitter und bringt dich neuem Aussehen für dein Schiff näher.` },
+  { id: 'waffen', ab: abLevel('waffe', 'faecher'), n: 'Waffen', x: 'Vor jedem Level wählst du eine. Neue bekommst du auf der Zeitreise, stärker werden sie in der Werkstatt.' },
+  { id: 'werkstatt', ab: abLevel('laden', ''), n: 'Werkstatt', x: `Hier gibst du Splitter für Fundstücke und Waffen aus. ${SLOTS} Fundstücke wirken gleichzeitig, ab Level ${abLevel('platz', 4)} vier und ab Level ${abLevel('platz', 5)} fünf.`, geh: ['shop', 'Zur Werkstatt'] },
+  { id: 'aufgaben', ab: TAGAB, n: 'Tagesaufgaben', x: 'Jeden Tag gibt es drei neue. Für alle drei bekommst du einen Bonus, der mit jedem Tag in Folge wächst.', geh: ['heute', 'Aufgaben ansehen'] },
+  { id: 'ansturm', ab: abLevel('modus', 'ansturm'), n: MODES.ansturm.n, x: MODES.ansturm.d, geh: ['ansturm', 'Zum Ansturm'] },
+  { id: 'echo', ab: LEVELS.findIndex(l => l[2] === 'echo'), n: 'Echos', x: 'Alle 20 Sekunden spult die Zeit zurück. Dein Echo wiederholt dann alles, was du getan hast, und kämpft neben dir. Im Finale wendet es sich gegen dich.' },
+  { id: 'addons', ab: 7, n: 'Add-ons', x: 'Vor vielen Leveln baust du sie an dein Schiff. In der Zeitreise halten sie ein Level lang, in den anderen Modi bis zum Ende des Laufs.' },
+  { id: 'kampagne', ab: abLevel('modus', 'kampagne'), n: MODES.kampagne.n, x: MODES.kampagne.d, geh: ['kampagne', 'Zur Kampagne'] },
+  { id: 'tag', ab: abLevel('modus', 'tag'), n: MODES.tag.n, x: `${MODES.tag.d} Schick deinen Lauf an Freunde, dann fliegt ihr gegeneinander.`, geh: ['tag', 'Zum Tageslauf'] },
+  { id: 'boss', ab: abLevel('modus', 'boss'), n: MODES.boss.n, x: MODES.boss.d, geh: ['boss', 'Zur Bossjagd'] },
+];
+
+const DAUMENBILD = '<path d="M13 146V46C13 19 25 6 40 6s27 13 27 40v100"/><path d="M27 42c0-15 5-24 13-24s13 9 13 24c0 7-26 7-26 0Z"/>';
+const griff = (b, x, d) => `<figure><svg viewBox="0 0 160 130" aria-hidden="true">${d}</svg><figcaption><b>${b}</b>${x}</figcaption></figure>`, hier = (x, y, k = .62) => `<g transform="translate(${x} ${y}) scale(${k})">${DAUMENBILD}</g>`;
+const HANDGRIFFE = `<div class="griffe">${griff('Ziehen', 'Fliegen. Dein Schiff schießt von selbst.', `<path class="weg" d="M80 8v26M80 8l-9 10M80 8l9 10M22 58h26M22 58l10-9M22 58l10 9M138 58h-26M138 58l-10-9M138 58l-10 9"/>${hier(55, 44)}`)}${griff('Kurz tippen', 'Dash. Dabei trifft dich nichts.', `<path class="weg" d="M52 44a32 32 0 0 1 56 0M38 34a49 49 0 0 1 84 0"/>${hier(55, 44)}`)}${griff('Zweiter Daumen', 'Selbst zielen, wenn du magst.', `<path class="weg" d="M112 30l28-20M140 10l-14 1M140 10l-4 13"/>${hier(16, 48)}${hier(88, 34)}`)}</div>`;
+const TASTENBILD = '<dl class="tasten"><dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>Fliegen</dd><dt><kbd>Maus</kbd></dt><dd>Zielen, gedrückt halten zum Schießen</dd><dt><kbd>Leertaste</kbd></dt><dd>Dash, dabei trifft dich nichts</dd><dt><kbd>Esc</kbd><kbd>M</kbd></dt><dd>Pause und Ton</dd></dl>';
+const ABILD = typeof UHR === 'undefined' ? {} : {
+  steuerung: '<path d="M76 108V54c0-20 9-32 24-32s24 12 24 32v54"/><path d="M58 40a46 46 0 0 1 84 0"/>', haltung: '<rect x="50" y="16" width="44" height="80" rx="8"/><path d="M106 96h42a8 8 0 0 0 8-8V60a8 8 0 0 0-8-8h-42M118 18a34 34 0 0 1 28 18M146 36l2-15M146 36l-15-3"/>',
+  sterne: '<path d="m100 10 14 34 37 3-28 24 9 36-32-19-32 19 9-36-28-24 37-3Z"/>', waffen: UHR.WICON.faecher, werkstatt: UHR.IICON.rad, aufgaben: '<path d="M58 28h84v74H58ZM58 52h84M78 16v22M122 16v22M84 76l12 12 22-24"/>', echo: '<path d="m70 24 26 72-26-16-26 16Z"/><path d="m130 24 26 72-26-16-26 16Z" stroke-dasharray="9 9"/>', addons: '<path d="M100 22v76M62 60h76" stroke-width="16"/>',
+  ansturm: Welt.MODBILD.ansturm, kampagne: Welt.MODBILD.kampagne, tag: Welt.MODBILD.tag, boss: Welt.MODBILD.boss,
+};
+
+// --- Was man davon sieht ---
+class FuehrungBild {
+  constructor($) {
+    this.$ = $; this.alt = {}; const st = r => Array.from({ length: 60 }, (_, i) => { const a = i * Math.PI / 30, l = i % 5 ? 4 : 9, c = Math.cos(a), s = Math.sin(a); return `M${((r - l) * c).toFixed(1)} ${((r - l) * s).toFixed(1)}L${(r * c).toFixed(1)} ${(r * s).toFixed(1)}`; }).join(''); this.striche = st;
+    $('nring').innerHTML = `<svg viewBox="-104 -104 208 208" aria-hidden="true"><path d="${st(100)}"/></svg>`; $('hbild').innerHTML = HALTUNG;
+    $('daumenbild').innerHTML = `<i></i><svg viewBox="0 0 80 150" aria-hidden="true">${DAUMENBILD}</svg>`;
+  }
+  setz(k, v, f) { if (this.alt[k] !== v) { this.alt[k] = v; f(v); } }
+  // Übungen: Fortschritt, Text, Tasten oder der Daumen, der es vormacht
+  flug(f, tasten, ort, macht) {
+    const $ = this.$, s = f.s, E = $('lehrer'); this.setz('i', `${f.hand}${f.i}`, () => { $('lpunkte').innerHTML = f.liste.map(() => '<i><b></b></i>').join(''); $('lt').textContent = s.t; $('ltasten').innerHTML = (s.k || []).map(([c, n]) => `<kbd data-k="${c}">${n}</kbd>`).join(''); E.classList.remove('neu'); void E.offsetWidth; E.classList.add('neu'); this.alt.p = null; });
+    this.setz('x', f.text, v => { $('lx').textContent = v; }); this.setz('j', f.steht && !f.ruhe, v => E.classList.toggle('jetzt', v)); this.setz('g', !!f.ruhe, v => E.classList.toggle('gut', v)); this.setz('p', `${f.i} ${f.teil.toFixed(2)}`, () => { [...$('lpunkte').children].forEach((e, j) => { e.firstChild.style.transform = `scaleX(${j < f.i ? 1 : j === f.i ? f.teil : 0})`; e.className = j === f.i ? 'jetzt' : ''; }); });
+    if (s.k) for (const e of $('ltasten').children) { const an = !!tasten[e.dataset.k]; if (e.an !== an) { e.an = an; e.classList.toggle('an', an); } }
+    const art = !f.hand || f.ruhe || macht ? '' : { fliegen: 'zieh', schiessen: '', dash: 'tipp', zielen: 'zieh zwei' }[s.id]; this.setz('d', art, v => { $('daumenbild').className = v ? `da ${v}` : ''; }); if (art) this.setz('o', ort.join(), () => { $('daumenbild').style.transform = `translate(${ort[0]}px,${ort[1]}px)`; });
+  }
+  flugWeg() { this.alt = {}; this.$('daumenbild').className = ''; }
+  // Neu in diesem Level
+  karte(k, hand) {
+    const $ = this.$, E = $('neuheit'); E.classList.toggle('da', !!k); if (!k) return; $('nt').textContent = k.t; $('nx').textContent = k.x; $('nauch').innerHTML = (k.auch || []).map(q => `<b>${q.t}.</b> ${q.x}`).join('<br>'); $('nauch').hidden = !(k.auch || []).length; $('nlos').textContent = hand ? 'Daumen auflegen, dann geht es los' : 'Klick oder flieg los'; E.classList.toggle('ohne', !k.m);
+  }
+  ring(x, y, r) { const s = this.$('nring').style; s.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; s.setProperty('--r', r.toFixed(1) + 'px'); }
+}
+
+// Die Anleitung: ein Zifferblatt mit zwölf Themen, der Zeiger steht auf dem gewählten
+class Anleitung {
+  constructor($, bild) { this.$ = $; this.sel = 0; this.w = 0; this.bild = bild; $('ablatt').innerHTML = `<svg class="striche" viewBox="-104 -104 208 208" aria-hidden="true"><path d="${bild.striche(100)}"/></svg><i class="zeiger"></i>${THEMEN.map((t, i) => `<button data-t="${i}" style="--i:${i}">${UHR.zahn(ABILD[t.id])}</button>`).join('')}<div class="mitte2" role="status"><h3 id="an"></h3><p id="aab"></p></div>`; }
+  mal(lv, hand) { // lv: geschaffte Level, hand: Handy oder PC
+    const $ = this.$, t = THEMEN[this.sel], zu = lv < t.ab; const soll = this.sel * 30; this.w += ((soll - this.w) % 360 + 540) % 360 - 180; $('ablatt').style.setProperty('--w', this.w + 'deg');
+    for (const b of $('ablatt').querySelectorAll('button')) { const q = THEMEN[b.dataset.t], z = lv < q.ab; b.classList.toggle('zu', z); b.setAttribute('aria-pressed', +b.dataset.t === this.sel); b.setAttribute('aria-label', q.n + (z ? `, ab Level ${q.ab}` : '')); }
+    $('an').textContent = t.n; $('aab').textContent = zu ? `Ab Level ${t.ab}` : ''; $('atext').innerHTML = t.id === 'steuerung' ? hand ? HANDGRIFFE : TASTENBILD : `${t.id === 'haltung' ? HALTUNG : ''}<p>${t.x}</p>`;
+    const g = $('ageh'), k = t.id === 'steuerung' ? 'Steuerung üben' : !zu && t.geh ? t.geh[1] : ''; g.hidden = !k; g.textContent = k;
+  }
+}
+
+// Sprechblase neben einem echten Knopf. Sie sperrt nichts: Der Knopf selbst geht weiter, ein Seitenwechsel räumt sie weg.
+class Zeigefinger {
+  constructor($) { this.$ = $; this.q = null; $('zok').onclick = () => { const f = this.los; this.weg(); if (f) f(); }; }
+  an(q, el, los, name = 'Verstanden') { const $ = this.$; this.q = q; this.el = el; this.los = los; this.seit = performance.now(); $('zt').textContent = q.t; $('zx').textContent = q.x; $('zok').textContent = name; this.o = ''; $('zeiger').classList.add('da'); $('zring').classList.add('da'); this.ort(); }
+  weg() { const q = this.q; if (!q) return null; this.q = null; this.$('zeiger').classList.remove('da'); this.$('zring').classList.remove('da'); return q; }
+  ort() { // sucht jedes Bild den besten Platz neben dem Ziel; bei 3D-Teilen wandert es noch
+    if (!this.q) return; const e = this.el.isConnected ? this.el : this.el = document.querySelector(this.q.el); if (!e || !e.offsetParent) return this.weg(); const r = e.getBoundingClientRect(), W = innerWidth, H = innerHeight, B = this.$('zeiger'), w = B.offsetWidth, h = B.offsetHeight, o = `${r.left | 0},${r.top | 0},${r.width | 0},${r.height | 0},${w},${h},${W},${H}`; if (o === this.o) return; this.o = o;
+    const m = 18, R = 12, cx = r.left + r.width / 2, cy = r.top + r.height / 2, k = (v, a, b) => Math.max(a, Math.min(b, v)), l = [ // oben, unten, rechts, links: wo ist genug Platz?
+      { s: 'oben', x: k(cx - w / 2, R, W - w - R), y: r.top - h - m, p: r.top - h - m - R }, { s: 'unten', x: k(cx - w / 2, R, W - w - R), y: r.bottom + m, p: H - R - (r.bottom + m + h) }, { s: 'rechts', x: r.right + m, y: k(cy - h / 2, R, H - h - R), p: W - R - (r.right + m + w) }, { s: 'links', x: r.left - m - w, y: k(cy - h / 2, R, H - h - R), p: r.left - m - w - R }];
+    const b = l.find(q => q.p >= 0 && q.s === this.q.lieber) || l.find(q => q.p >= 0) || l.reduce((a, q) => q.p > a.p ? q : a), x = k(b.x, R, W - w - R), y = k(b.y, R, H - h - R); B.style.transform = `translate(${x}px,${y}px)`; B.dataset.s = b.s; B.style.setProperty('--px', k(cx - x, 22, w - 22) + 'px'); B.style.setProperty('--py', k(cy - y, 22, h - 22) + 'px');
+    const Z = this.$('zring').style, rund = getComputedStyle(e).borderRadius; Z.transform = `translate(${r.left - 7}px,${r.top - 7}px)`; Z.width = r.width + 14 + 'px'; Z.height = r.height + 14 + 'px'; Z.borderRadius = rund.includes('%') ? '50%' : (parseFloat(rund) || 0) + 9 + 'px';
+  }
+}
+if (typeof module !== 'undefined') module.exports = { FLUG, Erstflug, GEGNER, AUFTRAG, MODUSNEU, neuheit, ZEIGER, THEMEN };
 </script>
 <script id="haupt">
 'use strict';
@@ -2458,9 +2691,9 @@ if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
   const say = (a, b) => { const e = $('say'); e.children[0].textContent = a; e.children[1].textContent = b || ''; e.classList.remove('go'); void e.offsetWidth; e.classList.add('go'); };
   // Jede Seite ist ein Ort in der zerlegten Uhr; ein Seitenwechsel ist ein Flug dorthin
   const ORTE = { menu: 'titel', levels: 'level', shop: 'werk', schiff: 'schiff', goals: 'ziele', end: 'ende', pick: 'wahl', pause: 'pause' }; let ohneFlug = false, orteNeu = true;
-  const fensterAn = () => ['freunde', 'offline'].some(id => $(id).classList.contains('on'));
+  const fensterAn = () => ['freunde', 'offline', 'anleitung'].some(id => $(id).classList.contains('on'));
   const screen = (id, fertig) => {
-    const alt = screen.id, seite = LAGEN.includes(id), vonSeite = LAGEN.includes(alt) || alt === 'end'; for (const s of document.querySelectorAll('.screen')) s.classList.toggle('on', s.id === id); B.classList.toggle('play', !demo && !id); screen.id = id; setTimeout(wach); orteNeu = true; if (!seite) $('schicht').classList.add('weg'); if (!welt || alt === id) return; $('pick').style.animationDelay = vonSeite ? '.45s' : '0s';
+    const alt = screen.id, seite = LAGEN.includes(id), vonSeite = LAGEN.includes(alt) || alt === 'end'; for (const s of document.querySelectorAll('.screen')) s.classList.toggle('on', s.id === id); B.classList.toggle('play', !demo && !id); screen.id = id; setTimeout(wach); orteNeu = true; if (alt !== id) besuch(); if (!seite) $('schicht').classList.add('weg'); if (!welt || alt === id) return; $('pick').style.animationDelay = vonSeite ? '.45s' : '0s';
     welt.setz(mass()); const ms = alt === undefined ? 1500 : ohneFlug ? 1 : id === 'pause' ? 420 : id === 'pick' ? vonSeite ? 900 : 320 : id === null ? vonSeite ? 900 : 200 : id === 'end' ? 950 : LAGEN.includes(alt) ? 700 : 850; ohneFlug = false; welt.geh(ORTE[id] || null, ms, fertig); if (alt !== undefined && ms > 600) snd.sfx(id ? 'flug' : 'tauch');
   };
   const toast = (a, b) => { toast.q = [...(toast.q || []), [a, b]]; if (toast.q.length === 1) (function next() { const e = $('toast'), [a, b] = toast.q[0]; e.textContent = ''; const t = document.createElement('b'); t.textContent = a; e.append(t, b); e.classList.add('on'); snd.sfx('goal'); setTimeout(() => { e.classList.remove('on'); setTimeout(() => { toast.q.shift(); if (toast.q.length) next(); }, 350); }, 2900); })(); };
@@ -2470,15 +2703,15 @@ if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
   const today = () => { const d = new Date(), k = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; let h = 7; for (const c of k) h = Math.imul(h, 31) + c.charCodeAt(0) | 0; h = Math.abs(h) % 1e8; return { k, seed: h, map: MAPIDS[Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5) % TAGKARTEN] }; };
   let geister = [], zw = [], gLoop = 0, nah = 0; // Freunde im Tageslauf, Punkte nach jeder Schleife, Schleife der Geister, Nähe der Kamera auf der Seite Schiff
   function demoRun(map) { demo = true; S = new Sim(Math.random() * 1e9 | 0, { game: 'tag', map: map || MAPIDS[Math.random() * MAPIDS.length | 0] }); view = null; hist = []; died = false; if (gfx) { gfx.R = S.R; welt.neueArena(); } phase = 'play'; paused = false; beginLoop(); }
-  function start(o, z) { // o: { game, map, diff, from, nr }, z: ein eingefrorener Lauf
-    if (!z) LAUF.weg(); post = null; snd.start(); snd.muffle(false); paused = false; demo = false; cur = o; const t = today(), d = P.d; extra = 0; gain = 0; zw = []; nah = 0; if (o.nr) nr = o.nr; daumen.los(); zielA = null; wartet = false; vor = [0, 0]; start.neu = true; voll();
+  function start(o, z) { // o: { game, map, diff, from, nr }, z: ein eingefrorener Lauf. Vor dem allerersten Level kommt der Übungsflug.
+    if (!z && o.nr === 1 && !o.flug && !P.d.lv && !P.d.gz.flug) o = { ...o, flug: true }; flugAus(); neuAus(); if (!z && !o.flug) LAUF.weg(); post = null; snd.start(); snd.muffle(false); paused = false; demo = false; cur = o; const t = today(), d = P.d; extra = 0; gain = 0; zw = []; nah = 0; if (o.nr) nr = o.nr; daumen.los(); zielA = null; wartet = false; vor = [0, 0]; start.neu = true; voll();
     { const l = o.game === 'tag' ? P.rangliste(t.k).filter(q => !q.ich) : [], s = d.tag && d.tag.d === t.k ? d.tag.s : 0, ueber = l.filter(q => q.s > s).reverse(); geister = [...new Set([l[0], ...ueber, ...l])].filter(Boolean).slice(0, 3); $('geister').innerHTML = geister.map(q => `<span>${q.n}</span>`).join(''); } // der Beste und die nächsten, die du noch schlagen kannst
-    S = z ? z.S : new Sim(o.from ? o.from.seed : o.game === 'tag' ? t.seed : o.nr ? levelSeed(o.nr) : Math.random() * 1e9 | 0, { game: o.game, map: o.game === 'tag' ? t.map : o.map, diff: o.from ? o.from.diff : o.game === 'tag' ? 1 : o.diff, gear: o.game === 'tag' ? {} : P.gear(), open: o.game === 'tag' ? undefined : P.arms(), ...(o.nr ? { nr: o.nr, weapon: P.free('waffe', d.lw) ? d.lw : 'puls', rs: Math.random() * 1e9 | 0, help: P.help(o.nr) } : {}) });
-    if (o.from) S.load(o.from); view = null; shown = S.score; hist = []; died = false; gfx.R = S.R; banked = [0, S.kills]; if (z) return auftauen(z); cur.waffe = S.weapon; if (o.game === 'tag') cur.day = t.k;
+    S = z ? z.S : new Sim(o.from ? o.from.seed : o.game === 'tag' ? t.seed : o.nr ? levelSeed(o.nr) : Math.random() * 1e9 | 0, { game: o.game, map: o.game === 'tag' ? t.map : o.map, diff: o.from ? o.from.diff : o.game === 'tag' ? 1 : o.diff, gear: o.game === 'tag' || o.flug ? {} : P.gear(), open: o.game === 'tag' ? undefined : P.arms(), ...(o.nr ? { nr: o.nr, weapon: P.free('waffe', d.lw) && !o.flug ? d.lw : 'puls', rs: Math.random() * 1e9 | 0, help: P.help(o.nr) } : {}) });
+    if (o.from) S.load(o.from); view = null; shown = S.score; hist = []; died = false; gfx.R = S.R; banked = [0, S.kills]; if (z) return auftauen(z); cur.waffe = S.weapon; if (o.game === 'tag') cur.day = t.k; if (o.ort) { const p = S.p; [p.x, p.z, p.a] = o.ort; p.px = p.x; p.pz = p.z; start.neu = false; } if (o.flug) flugAn(o.nur);
     if (S.L) { if (S.picks > 0) { phase = 'pick'; hud(true); view = S.view(1); toAddon(); screen('pick'); } else beginLoop(); } else if (o.from || S.kind === 'boss') { hud(true); toPick(); } else beginLoop();
   }
   // Ein Lauf überlebt, wenn das Handy die Seite schließt: Beim Weggehen und an jedem Schleifenanfang liegt er ganz im Browser.
-  const sichere = ph => { if (demo || phase === 'end' || !ph && phase === 'pick') return; if (!ph) bank(); const ev = S.ev; S.ev = []; LAUF.sichere(S, { ph: ph || (phase === 'rewind' ? 'pick' : 'play'), cur: { game: S.game, map: cur.map, diff: cur.diff, nr: cur.nr, day: cur.day, waffe: cur.waffe }, banked, gain, extra, zw }); S.ev = ev; };
+  const sichere = ph => { if (demo || flug || phase === 'end' || !ph && phase === 'pick') return; if (!ph) bank(); const ev = S.ev; S.ev = []; LAUF.sichere(S, { ph: ph || (phase === 'rewind' ? 'pick' : 'play'), cur: { game: S.game, map: cur.map, diff: cur.diff, nr: cur.nr, day: cur.day, waffe: cur.waffe }, banked, gain, extra, zw }); S.ev = ev; };
   function weiter() { const z = LAUF.hole(); if (!z) { toast('Lauf nicht mehr da', 'Der unterbrochene Lauf ließ sich nicht laden.'); return show(screen.id); } start(z.cur, z); }
   function auftauen(z) {
     ({ banked, gain, extra, zw } = z); died = !!S.lastDied; gLoop = S.loop; acc = 0; ts = 1; dashBuf = 0; turned = S.final ? Math.max(0, (S.tick - 40) / 80) : 0; document.documentElement.style.setProperty('--hue', css(hueNow())); hud(true); musik();
@@ -2488,7 +2721,7 @@ if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
   const offenOrt = k => k.game === 'ansturm' ? `nach ${mmss(k.sek)}` : k.game === 'boss' ? `bei Boss ${k.act + 1} von ${BOSSJAGD}` : k.game === 'level' && !['echo'].includes(LEVELS[k.nr - 1][2]) ? `nach ${mmss(k.sek)}` : `${k.game === 'kampagne' ? `in Akt ${k.act + 1}, ` : 'in '}${k.final ? 'im Finale' : `Schleife ${k.loop + 1}`}`.replace('in im', 'im');
   // Beute gutschreiben: laufend, damit nichts verloren geht, und Ziele prüfen
   function bank(win, neues) {
-    if (demo) return; const sp = Math.floor(S.shards) - banked[0], k = S.kills - banked[1]; banked = [banked[0] + sp, S.kills]; gain += sp; P.earn(sp, k);
+    if (demo || flug) return; const sp = Math.floor(S.shards) - banked[0], k = S.kills - banked[1]; banked = [banked[0] + sp, S.kills]; gain += sp; P.earn(sp, k);
     for (const g of P.goals({ game: S.game, act: S.act + (win || S.mode === 'act' ? 1 : 0), time: S.time / 60, combo: S.maxCombo, win, diff: S.diff, cleanFinal: S.cleanFinal, geist: S.game === 'tag' && phase === 'end' && geister.some(q => S.score > q.s) })) { extra += g.sp; gain += g.sp; toast(g.n, `Ziel erreicht, ${g.sp} Splitter`); }
     const akt = win || S.mode === 'act', T = P.zaehle(today().k, { gegner: k, splitter: sp, kette: S.maxCombo, ansturm: S.game === 'ansturm' ? S.time / 60 : 0, akt: S.game === 'kampagne' && akt, boss: S.game === 'boss' && akt, tag: S.game === 'tag' && phase === 'end', ...(win && S.L ? { level: 1, sauber: S.hits <= 2, waffe: cur.waffe, neu: neues } : {}) });
     for (const a of T.neu) { const v = TAGWERK[a[0]].sp; extra += v; gain += v; toast('Tagesaufgabe geschafft', `${TAGWERK[a[0]].n(a[1])}, ${v} Splitter`); } if (T.bonus) { extra += T.bonus; gain += T.bonus; toast(P.d.folge.n > 1 ? `${P.d.folge.n} Tage in Folge` : 'Alle drei geschafft', `${T.bonus} Splitter extra`); }
@@ -2497,13 +2730,15 @@ if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
   function beginLoop() {
     phase = 'play'; acc = 0; gLoop = S.loop; hist = []; dashBuf = 0; turned = 0; ts = 1; died = false; document.documentElement.style.setProperty('--hue', css(hueNow())); if (!gfx) return;
     const grew = S.R > gfx.R + .5; if (grew) { gfx.wave(0, 0, 2.6); gfx.shake = Math.max(gfx.shake, .5); }
-    if (demo) return; screen(null, () => { if (!demo) gfx.wave(cam[0], cam[1], 1.4); }); hud(true); if (grew) snd.sfx('grow'); const M = S.M, boss = S.kind === 'boss'; musik(); sichere('play');
+    if (demo) return; screen(null, () => { if (!demo) gfx.wave(cam[0], cam[1], 1.4); }); hud(true); if (grew) snd.sfx('grow'); const M = S.M, boss = S.kind === 'boss'; musik(); sichere('play'); if (flug) return;
+    const ansage = () => {
     if (S.L && !boss && !S.loop && !S.echoes.length) say(`Level ${S.nr}`, AUFGABE[S.L.g][0](S.L.n) + '.');
     else if (boss) say(BOSSES[S.act].n, BOSSES[S.act].d);
     else if (S.kind === 'sturm') say('Ansturm', M.tip);
     else if (S.final) { say(S.act === S.acts - 1 ? 'Paradox' : `Finale ${S.act + 1}`, 'Sie erinnern sich an jeden deiner Schritte.'); snd.sfx('turn'); }
     else if (S.loop === 0 && !S.echoes.length) say(S.game === 'kampagne' && !S.act ? 'Überlebe' : M.n, S.game === 'kampagne' && !S.act ? '20 Sekunden. Alles, was du tust, wird aufgezeichnet.' : geister.length ? `${geister.map(q => q.n).join(', ').replace(/, ([^,]*)$/, ' und $1')} ${geister.length > 1 ? 'fliegen als Geister' : 'fliegt als Geist'} mit.` : M.tip);
     else say(`Schleife ${S.loop + 1}`, S.lastDied ? 'Neuer Versuch, gleiche Zeit.' : S.game === 'kampagne' && TIPS[`${S.act}.${S.loop}`] || vergleich() || (S.echoes.length === 1 ? 'Du bist nicht mehr allein. Und die Arena wächst.' : `${S.echoes.length} Echos kämpfen mit dir. Die Arena wächst.`));
+    }, k = neuKarte(); if (k) neuAn(k, ansage); else ansage();
   }
   const musik = () => { const boss = S.kind === 'boss', b = snd.base = S.L ? Math.min(5, 1 + Math.floor(S.nr / 10)) : 1; snd.play(S.final || boss ? 7 : S.L ? Math.min(6, b + S.loop) : S.kind === 'sturm' ? 1 : Math.min(6, S.loop + S.act), S.final || boss, MAPIDS.indexOf(S.A.map)); };
   const vergleich = () => { const k = zw.length - 1, l = geister.filter(q => q.z[k] > 0).map(q => [S.score - q.z[k], q.n]).sort((a, b) => Math.abs(a[0]) - Math.abs(b[0]))[0]; return l ? !l[0] ? `Gleichstand mit ${l[1]}.` : l[0] > 0 ? `Du liegst ${fmt(l[0])} Punkte vor ${l[1]}.` : `${l[1]} liegt ${fmt(-l[0])} Punkte vor dir.` : ''; };
@@ -2640,7 +2875,7 @@ if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
 
   // --- Handy ---
   // Statt fester Entfernung gilt ein festes Maß: so viele Pixel je Meter, dass man Schüsse gut sieht. Die Arena rückt aus der Daumenzone.
-  let feld = null; const messe = () => { const h = innerHeight > innerWidth, r = $('halt').getBoundingClientRect(), l = $('score').getBoundingClientRect(); feld = { h, oben: Math.max(56, r.bottom + 6), unten: h ? innerHeight * .24 : 12, links: Math.max(16, l.left), rechts: Math.max(16, innerWidth - r.right) }; };
+  let feld = null; const messe = () => { const h = innerHeight > innerWidth, r = $('halt').getBoundingClientRect(), l = $('score').getBoundingClientRect(); feld = { h, oben: Math.max(56, r.bottom + 6, flug && !halten ? $('lehrer').getBoundingClientRect().bottom + 6 : 0), unten: h ? innerHeight * .24 : 12, links: Math.max(16, l.left), rechts: Math.max(16, innerWidth - r.right) }; };
   function handKamera(dt) {
     if (!feld || !feld.oben) messe(); const W = innerWidth, h = innerHeight, k = Math.min(W, h), ppm = Math.min(16, Math.max(8.6, k / 37)), steil = feld.h ? .92 : .86, hx = W / 2 / ppm, hz = (h - feld.oben - feld.unten) / 2 / ppm / steil, R = gfx.R + 2.5, gx = Math.max(0, R - hx), gz = Math.max(0, R - hz), p = view.p || [S.p.x, S.p.z];
     let lx = 0, lz = 0; if (phase === 'play' && !calm) { // sanfter Blick zu den nächsten Gegnern
@@ -2653,19 +2888,70 @@ if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
   function handBild(wdt) { // jedes Bild: Steuerkreuze, Pfeile, Hinweise
     const an = phase === 'play' && !paused; if (daumen.rest && daumen.rest.length < 3) daumen.rest = [Math.max(80, Math.min(innerWidth - 80, daumen.rest[0])), Math.max(innerHeight * .4, Math.min(innerHeight - 80, daumen.rest[1])), feld && feld.h];
     const n = 1 + S.mods.lv('dash2'), reload = Math.round(52 * (1 - .09 * S.gl('rad'))), ueber = q => { if (!q) return false; const g = gfx.ground(q.ox / innerWidth * 2 - 1, 1 - q.oy / innerHeight * 2); return norm(S.sh, g[0], g[1]) < gfx.R + 1; };
-    hb.kreuz(0, an ? daumen.mv : null, an ? ruhe() : null, ueber(daumen.mv), Math.min(1, (S.p.ch + (S.p.ch < n ? 1 - Math.max(0, S.p.dcd) / reload : 0)) / n)); hb.kreuz(1, an && daumen.am && daumen.ziel !== null ? daumen.am : null, null, ueber(daumen.am));
+    hb.kreuz(0, an && !halten ? daumen.mv : null, an && !halten ? ruhe() : null, ueber(daumen.mv), Math.min(1, (S.p.ch + (S.p.ch < n ? 1 - Math.max(0, S.p.dcd) / reload : 0)) / n)); hb.kreuz(1, an && daumen.am && daumen.ziel !== null ? daumen.am : null, null, ueber(daumen.am));
     const l = []; if (an && view.p) { const W = innerWidth, h = innerHeight, von = gfx.auf(view.p[0], .6, view.p[1]), p = view.p, dazu = (x, z, c) => { const [a, b] = gfx.auf(x, .6, z); if (a < .015 || a > .985 || b < .015 || b > .985) l.push({ x: a * W, y: b * h, d: Math.hypot(x - p[0], z - p[1]), c }); };
       for (const e of S.en) if (e.hp > 0 && e.age > 10) dazu(e.x, e.z, e.chef ? '#ffc740' : ROT); for (const f of S.foes) if (f.hp > 0) dazu(f.x, f.z, css(HUES[f.ei % 8])); hb.pfeile(l, [von[0] * W, von[1] * h], [feld.links + 4, feld.oben + 12, W - feld.rechts - 4, h - (feld.h ? 96 : 18)]); } else hb.pfeile([], [0, 0], [0, 0, 0, 0]);
-    const t = !an ? '' : wartet ? '<b>Daumen auflegen</b>, dann geht es weiter.' : LEHRE.schritt(wdt > 0 ? wdt : 0, { fliegt: Math.hypot(...daumen.flug()) > .5, dash: hatDash, zielt: daumen.ziel !== null }); hatDash = false; hb.hinweis(t);
+    const t = !an ? '' : flug || neues ? '' : wartet ? '<b>Daumen auflegen</b>, dann geht es weiter.' : LEHRE.schritt(wdt > 0 ? wdt : 0, { fliegt: Math.hypot(...daumen.flug()) > .5, dash: hatDash, zielt: daumen.ziel !== null }); hatDash = false; hb.hinweis(t);
   }
   // Rütteln gibt es nur auf Android; ob man es will, merkt sich dieses Gerät
   let rueckt = true; try { rueckt = localStorage.getItem('paradox-ruetteln') !== '0'; } catch {} const kannRuetteln = !!navigator.vibrate, ruettel = m => { if (touch && rueckt && kannRuetteln && !demo) try { navigator.vibrate(m); } catch {} };
-  const setTouch = v => { if (touch === v) return; touch = v; B.classList.toggle('touch', v); daumen.los(); wartet = false; zielA = null; feld = null; };
+  const setTouch = v => { if (touch === v) return; touch = v; B.classList.toggle('touch', v); daumen.los(); wartet = false; zielA = null; feld = null; if (flug) { halten = false; B.classList.remove('haelt'); flug.wechsel(v); } if (neues && neues.seit) fb.karte(neues, v); if (fensterAn()) anl.mal(P.d.lv, v); };
   // Bildschirm während der Runde wach halten
   let wache = null; async function wach() { const soll = touch && !demo && !paused && phase !== 'end' && document.visibilityState === 'visible'; if (!navigator.wakeLock) return; if (!soll) { const w = wache; wache = null; if (w && w.release) w.release().catch(() => {}); return; } if (wache) return; wache = {}; try { const w = await navigator.wakeLock.request('screen'); if (!wache) return void w.release(); wache = w; w.addEventListener('release', () => { if (wache === w) wache = null; }); } catch { wache = null; } }
   // Vollbild auf Android. Wer es verlässt, wird nicht wieder hineingezwungen.
   let ohneVoll = false; const voll = () => { if (!touch || ohneVoll || OFFLINE.iphone || !document.fullscreenEnabled || document.fullscreenElement || matchMedia('(display-mode: fullscreen),(display-mode: standalone)').matches || !matchMedia('(pointer: coarse)').matches) return; try { const r = document.documentElement.requestFullscreen({ navigationUI: 'hide' }); if (r && r.catch) r.catch(() => { ohneVoll = true; }); } catch { ohneVoll = true; } };
   function anhalten() { if (!demo && !paused && (phase === 'play' || phase === 'rewind')) pause(true); }
+
+  // --- Führung: Übungsflug, Neues im Level, Hinweise an den Knöpfen. Texte und Übungen stehen in fuehrung.js. ---
+  let flug = null, halten = false, neues = null, fokus = null, nk = 0, neuWeg = 0; const fb = new FuehrungBild($), finger = new Zeigefinger($), anl = new Anleitung($, fb);
+  const gpTaste = () => { const g = navigator.getGamepads && Array.from(navigator.getGamepads()).find(Boolean); return !!g && g.buttons.some((b, i) => b.pressed && i < 8); };
+  const steht = () => !!neues || !!flug && (halten || flug.steht && dashBuf <= 0 && !gpTaste()); // hier wartet die Zeit auf dich
+  function flugAn(nur) { flug = new Erstflug(S, touch); flug.nur = nur; flug.tut = 0; halten = touch; B.classList.add('uebt'); B.classList.toggle('haelt', halten); feld = null; $('lweg').textContent = $('hweg').textContent = nur ? 'Beenden' : 'Überspringen'; fb.flugWeg(); }
+  function flugAus() { if (!flug) return; flug = null; halten = false; feld = null; B.classList.remove('uebt', 'haelt'); fb.flugWeg(); }
+  function flugEnde(weg) { const f = flug, p = S.p; if (!f) return; P.gezeigt('flug'); if (!weg && f.hand) LEHRE.fertig(); if (f.nur) { if (!weg) toast('Übung geschafft', 'Du findest sie jederzeit in der Anleitung.'); return raus('menu'); } const ort = [p.x, p.z, p.a]; flugAus(); start({ game: 'level', nr: 1, ort }); } // weiter, wo du gerade fliegst
+  function flugBild() { // nach jedem Bild: Text, Fortschritt und der Daumen, der es vormacht
+    if (flug.tut !== (flug.geschafft || 0)) { flug.tut = flug.geschafft; snd.sfx('goal'); ruettel(20); gfx.wave(S.p.x, S.p.z, 2.4); } if (halten) return fb.flugWeg();
+    const k = keys, id = flug.s.id, W = innerWidth, h = innerHeight; fb.flug(flug, { KeyW: k.KeyW || k.ArrowUp, KeyA: k.KeyA || k.ArrowLeft, KeyS: k.KeyS || k.ArrowDown, KeyD: k.KeyD || k.ArrowRight, Space: k.Space || k.ShiftLeft || k.ShiftRight, maus: mouse.down }, id === 'fliegen' ? ruhe() : feld && feld.h ? [W * .77, h * .8] : [W - Math.max(96, (feld ? feld.rechts : 16) + 84), h * .66], id === 'fliegen' ? Math.hypot(...daumen.flug()) > .2 : id === 'zielen' && daumen.ziel !== null);
+  }
+  // Was in diesem Level oder Modus zum ersten Mal vorkommt. Gemerkt wird es erst, wenn du losfliegst.
+  function neuKarte() {
+    const g = P.d.gz; if (dev.auto) return null; if (!S.L) { const m = MODUSNEU[S.game]; return m && !S.act && !S.loop && !S.echoes.length && !g['m_' + S.game] ? { t: m[0], x: m[1], merk: () => P.gezeigt('m_' + S.game) } : null; }
+    if (S.echoes.length) return S.final || g.echo ? null : { ...ECHODA, merk: () => P.gezeigt('echo') }; const n = S.nr, k = !S.loop && n > P.d.lv && n > P.d.nb && neuheit(n); return k ? { ...k, merk: () => { P.d.nb = Math.max(P.d.nb, n); P.save(); } } : null;
+  }
+  function neuAn(k, danach) {
+    const p = S.p, a = k.m && k.m[0]; let b = { x: p.x, z: p.z }; if (a === 'ke' && S.ke) b = { x: S.ke.x, z: S.ke.z }; else if (a === 'boss' && S.boss) b = S.boss; else if (a) { let bd = 1e9; for (let i = 0; i < 30; i++) { const q = S.spot(900 + i, a === 'boss' ? 5 : 3, [p]), d = Math.abs(Math.hypot(q.x - p.x, q.z - p.z) - 11) + (S.ob.some(o => Math.hypot(q.x - o.x, q.z - o.z) < o.r + 3) ? 50 : 0); if (d < bd) { bd = d; b = q; } } }
+    neues = { ...k, danach, seit: 0, wx: b.x, wz: b.z, r: a === 'boss' ? 5.6 : a === 'zo' || a === 'ke' ? 4.4 : a === 'chef' ? 3.6 : 2.5 }; fokus = neues; nk = 0; B.classList.add('karte');
+  }
+  function neuAus() { neues = fokus = null; nk = 0; B.classList.remove('karte'); fb.karte(null); }
+  function neuLos() { const k = neues; if (!k || !k.seit || performance.now() - k.seit < 600) return; neues = null; B.classList.remove('karte'); fb.karte(null); k.merk(); if (k.m) { gfx.burst(k.wx, k.wz, 60, 16, GOLD, .26); gfx.wave(k.wx, k.wz, 1.8); } snd.sfx('pick'); ts = .15; S.p.inv = Math.max(S.p.inv, 50); neuWeg = performance.now(); k.danach(); }
+  function neuBild(v, now, dt) { // stellt das Neue in die Arena und liefert, wie nah die Kamera ist
+    const k = neues; if (k && !k.seit && !welt.taucht) { k.seit = now; fb.karte(k, touch); snd.sfx('bounce'); } if (k && k.seit && now - k.seit > 700 && (gpTaste() || touch && daumen.mv && now - k.seit > 2200)) neuLos();
+    nk = calm ? +!!(neues && neues.seit) : Math.max(0, Math.min(1, nk + (neues ? neues.seit ? dt / .7 : 0 : -dt / .55))); if (neues && neues.m) {
+      const [a, c] = k.m, t = calm ? 1 : (now - (k.seit || now)) / 1000, w = calm ? 1 : k.seit ? Math.min(1, t / .5) : .02, d = Math.PI / 2 + Math.sin(t * .9) * .7, { wx: x, wz: z } = k;
+      if (a === 'en' || a === 'chef') v.en.push(c, x, z, d, 0, w, 0, t * 3); if (a === 'chef') v.chf.push(x, z, w, 1); if (a === 'boss') { const i = v.en.indexOf('b'); if (i < 0) v.en.push('b', x, z, d, 0, w, 0, c); else { v.en[i + 3] = d; v.en[i + 5] = w; } } if (a === 'zo') v.zo = [x, z, 4, t * .22 % 1]; if (a === 'ec') v.ec.push(x, z, d + Math.PI, 0, 0);
+      if (a === 'it') for (const [i, j] of c === 'x' ? [[0, -.9], [-1, .6], [1, .6]] : [[0, 0]]) v.it.push(x + i, z + j, c, 1e6);
+      if (a === 'echo') { const e = S.echoAt(S.echoes[S.echoes.length - 1]); if (e) v.ec.push(x, z, d + Math.PI, S.echoes.length - 1, 0); }
+    } if (!neues && nk <= 0) fokus = null; return nk * nk * (3 - 2 * nk);
+  }
+  // Kamera nah am Neuen: im Hochformat oben im Bild, quer links, der Text steht daneben
+  function neuKamera(e, x, z, H, dist) {
+    const f = fokus, hochk = innerHeight > innerWidth, d = f.r * (hochk ? 9.6 : 8.6), st = .72, hoehe = d * .753, zx = f.wx + (hochk ? 0 : hoehe * innerWidth / innerHeight * .2), zz = f.wz - 1.6 + (hochk ? hoehe * .2 / st : 0), l = (a, b) => a + (b - a) * e, h = H || { dist, steil: .83 };
+    gfx.camera(l(x, zx), l(z, zz), 0, 1, { dist: l(h.dist, d), steil: l(h.steil, st) }); const a = gfx.auf(f.wx, .9, f.wz), b = gfx.auf(f.wx + f.r * 1.12, .9, f.wz); if (neues) fb.ring(a[0] * innerWidth, a[1] * innerHeight, (b[0] - a[0]) * innerWidth);
+  }
+  // Hinweise an den Knöpfen: höchstens einer je Besuch einer Seite, und nie über etwas anderem
+  let zs = { seit: 0, n: 0, ab: 0 }; function fingerWeg() { const s = finger.seit, q = finger.weg(); if (q && performance.now() - s > 1200) P.gezeigt(q.id); } function besuch() { fingerWeg(); zs = { seit: performance.now(), n: 0, ab: 0 }; }
+  function zeig(q) {
+    const e = document.querySelector(q.el); if (!e || !e.offsetParent || e.disabled && !q.knapp) return false; const r = e.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight - 10) return false; const n = Math.min(LEVELS.length, P.d.lv + 1);
+    finger.an(e.disabled && q.knapp ? { ...q, x: q.knapp } : q, e, () => { P.gezeigt(q.id); snd.sfx('pick'); const f = q.dann && ZEIGER.find(z => z.id === q.dann); if (f && !P.d.gz[f.id]) zeig(f); else if (q.id === 'laden') raus('shop'); else if (q.knopf) haupt(); }, q.knopf ? q.id === 'laden' ? q.knopf : `Level ${n} spielen` : q.dann ? 'Weiter' : 'Verstanden'); return true;
+  }
+  function zeigen(now) {
+    if (finger.q) return finger.ort(); if (zs.n || now < zs.ab) return; zs.ab = now + 150; if (!demo && phase !== 'end' || now - zs.seit < 900 || fensterAn() || folgeL.length || welt.fliegt || leg.k || $('toast').classList.contains('on')) return;
+    const d = P.d, g = d.gz; if (Object.keys(d.items).length && !g.shop3) P.gezeigt('shop', 'shop2', 'shop3', 'shop4');
+    for (const q of ZEIGER) if (q.seite === screen.id && !q.nur && !g[q.id] && d.lv >= GEZEIGT[q.id] && !(q.ohne && g[q.ohne]) && !(q.id === 'laden' && S.nr !== abLevel('laden', '')) && !(q.id === 'karte' && mode !== 'level') && zeig(q)) { zs.n = 1; return; }
+  }
+  document.addEventListener('click', e => { const q = finger.q; if (!q || $('zeiger').contains(e.target)) return; finger.weg(); P.gezeigt(q.id); }, true); // ein Tipp daneben oder auf den Knopf selbst genügt
+  // Anleitung zum Nachlesen, vom Titel aus
+  function anleitung(auf = true) { if (auf) { fingerWeg(); anl.mal(P.d.lv, touch); $('atasche').scrollTop = 0; } fenster('anleitung', auf); if (auf && !grob) $('ablatt').querySelector('[aria-pressed=true]').focus(); }
 
   function input() {
     if (demo || dev.auto) return bot(S);
@@ -2694,7 +2980,7 @@ if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
   // Am Handy kostet jedes Bild Akku. Darum höchstens 60 je Sekunde, 30 in ruhenden Menüs und 20 in der Pause. Jede Berührung holt sofort wieder 60.
   // Die Simulation rechnet unabhängig davon immer in denselben Schritten, das Tempo bleibt gleich. Am PC gilt der Takt des Bildschirms.
   const regung = () => { frame.r = performance.now(); }; for (const t of ['pointerdown', 'pointermove', 'pointerup', 'keydown', 'scroll']) addEventListener(t, regung, { passive: true, capture: true });
-  const bildTakt = now => (demo ? false : phase === 'rewind' || phase === 'act' || phase === 'play' && !paused && !wartet) || now - (frame.r || 0) < (demo && screen.id === 'schiff' ? 10000 : 1500) || folgeL.length || welt && (welt.fliegt || welt.funken.length || welt.sterne.length || Object.keys(welt.dreh).length) ? 1000 / 60 : paused ? 50 : 1000 / 30;
+  const bildTakt = now => (demo ? false : phase === 'rewind' || phase === 'act' || phase === 'play' && !paused && !wartet && !(neues && neues.seit && now - neues.seit > 9000)) || now - (frame.r || 0) < (demo && screen.id === 'schiff' ? 10000 : 1500) || folgeL.length || welt && (welt.fliegt || welt.funken.length || welt.sterne.length || Object.keys(welt.dreh).length) ? 1000 / 60 : paused ? 50 : 1000 / 30;
   function frame(now) {
     requestAnimationFrame(frame); let eben = true; // zählt dieses Bild für die Messung der Grafikkarte?
     if (touch) { const t = bildTakt(now), n = t < frame.t ? Math.min(frame.n, last + t) : frame.n || 0; if (now < n - 2.5) { frame.n = n; return; } const spaet = now - n; frame.n = spaet < 4 || spaet > t ? now + t : n + t; eben = t < 17 && frame.t < 17; frame.t = t; }
@@ -2703,11 +2989,11 @@ if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
     // Hilft weniger Auflösung nicht, bremst etwas anderes (z. B. ein gedrosselter Tab): dann zurück auf volle Schärfe.
     if (eben) gfx.ft += (raw * 1000 - gfx.ft) * .04; else frame.q = now; if (!frame.off && now - (frame.q || 2000) > 2500) { if (frame.was && gfx.ft > frame.was * .85) { gfx.scale = 1; frame.off = true; } else if (gfx.ft > 24 && gfx.scale > .5) { frame.was = gfx.ft; gfx.scale -= .17; } else frame.was = 0; frame.q = now; } gfx.resize(); welt.guete = gfx.scale > .7 ? 1 : 0; if (eben && welt.an && gfx.ft > 21 && now > 4000) welt.sparsam = true; const an = welt.an; if (an) welt.setz(mass());
     let wdt = dt, rw = 0; pickup -= dt;
-    if (paused || demo && an && !welt.arenaDa || !demo && phase === 'play' && (welt.taucht || wartet)) wdt = 0; // die Zeit läuft erst, wenn du in der Arena angekommen bist
+    if (paused || demo && an && !welt.arenaDa || !demo && phase === 'play' && (welt.taucht || wartet || steht())) wdt = 0; // die Zeit läuft erst, wenn du in der Arena angekommen bist
     else if (phase === 'play') {
       slowT = Math.max(0, slowT - dt); const want = slowT > 0 ? .3 : 1; ts += (want - ts) * Math.min(1, dt * (ts < .3 && slowT <= 0 ? 3 : 12)); freeze = Math.max(0, freeze - dt); wdt = freeze > 0 ? 0 : dt * ts; acc += wdt;
       while (acc >= TICK) {
-        S.step(input()); events(); acc -= TICK; if (S.tick % 2 === 0) { hist.push(S.view(1)); if (hist.length > 700) hist.shift(); }
+        S.step(input()); if (flug) flug.schritt({ zielt: touch && daumen.ziel !== null }); events(); acc -= TICK; if (steht()) acc = 0; if (S.tick % 2 === 0) { hist.push(S.view(1)); if (hist.length > 700) hist.shift(); }
         if (S.final) turned = Math.max(0, (S.tick - 40) / 80);
         if (S.mode === 'rewind') { died = S.lastDied; if (!died) zw.push(Math.round(S.score)); toRewind(); break; }
         if (S.mode === 'act') { demo ? demoRun() : actDone(); break; }
@@ -2719,7 +3005,7 @@ if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
       rt += dt; const k = Math.min(1, rt / 1.75), e = k * k * (3 - 2 * k); view = hist[Math.max(0, Math.round((1 - e) * (hist.length - 1)))]; rw = Math.sin(Math.min(1, k * 1.02) * Math.PI) ** .5; wdt = -dt * 1.6; if (k >= 1) toPick();
     } else if (phase === 'act') { view = S.view(1); if ((actT -= dt) <= 0) nextAct(); }
     else wdt = 0;
-    if (!view) view = S.view(1);
+    if (flug && flug.fertig && !paused) flugEnde(); if (neues && !paused) view = S.view(1); if (!view) view = S.view(1); const ek = fokus && !demo ? neuBild(view, now, dt) : 0;
     if (phase === 'play' && chrono > 0) { chrono -= dt; rw = Math.max(0, chrono); }
     const bt = demo ? Math.exp(-(now / 1000 % .5) * 7) : snd.pulse, hue = phase === 'rewind' ? HUES[(S.echoes.length - 1 + 8) % 8] : hueNow(), world = S.final || S.boss ? [.9, .16, .07] : hue;
     const nar = gfx.w / gfx.h < 1, zoom = (gfx.R / 21) ** .45, fk = demo ? 1 : 1 - (nar ? .25 : .72) * 21 * zoom / gfx.R;
@@ -2727,10 +3013,10 @@ if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
     const H = touch && !demo ? handKamera(dt) : null; if (H) { const zug = start.neu ? 1 : Math.min(1, dt * 5); start.neu = false; cam[0] += (H.x - cam[0]) * zug; cam[1] += (H.z - cam[1]) * zug; }
     else if (view.p) { const zug = Math.min(1, dt * (5 + 9 * nah)); cam[0] += (view.p[0] * fk - cam[0]) * zug; cam[1] += (view.p[1] * fk - cam[1]) * zug; }
     const beimSchiff = demo && screen.id === 'schiff'; nah += ((beimSchiff && welt.live ? 1 : 0) - nah) * Math.min(1, dt * 3.5); gfx.stil = beimSchiff && probe ? { ...P.d.look, [probe[0]]: probe[1] } : P.d.look; if (beimSchiff && phase === 'play' && S.echoes.length > 2) demoRun(S.A.map); // Vorführung mit höchstens zwei Echos
-    gfx.camera(cam[0], cam[1] + (H ? H.tief : 0), 0, (nar ? .8 : 1) * zoom, H); const nur = an ? welt.vor(dt, { auge: gfx.eye, ziel: [cam[0], 0, cam[1] + (H ? H.tief : 0) + 1.6], fokus: cam, karte: S.A.map }) : null;
-    if (an && !nur) { gfx.leeren(); gfx.t += dt; welt.nach(); leg(); return; }
-    const A = S.A, k = S.M.k, playing = !demo && phase === 'play'; if (!gfx.sn) gfx.sn = 0; gfx.scene(view, hue, { world, sh: S.sh, map: A.map, loch: S.M.loch || S.M.turm, beat: bt, final: S.final, turn: phase === 'play' ? turned : 0, frozen: phase !== 'play' || paused, aim: playing && view.p ? (touch ? zielA ? Math.min(14, zielA.d) : 14 : aimLen) : 0, nah, hand: touch, lock: !playing ? null : touch && zielA ? zielA.e.hp > 0 ? [zielA.e.x, zielA.e.z] : null : S.lock && S.lock.hp > 0 ? [S.lock.x, S.lock.z] : null }); if (geister.length && !demo) zeigGeister(); gfx.fxZeichnen(wdt); gfx.particles(phase === 'rewind' ? -dt : wdt); gfx.drawBolts(dt);
-    gfx.render(dt, { prog: view.prog, beat: bt, hue: world, lv: Math.min(S.loop, S.loops - 1), rg: [A.r * k, A.grow * k], map: A.map, bahn: S.bahn, tint: S.final ? .22 : Math.min(.45, S.loop * .075), rw, wdt: Math.abs(wdt), nur }); if (an) { welt.nach(); leg(); } if (!demo && phase !== 'end') hud(); if (touch && !demo) handBild(wdt);
+    if (ek > 0 && fokus) neuKamera(ek, cam[0], cam[1] + (H ? H.tief : 0), H, Math.min(108, Math.max(61, 68 / (gfx.w / gfx.h))) * (nar ? .8 : 1) * zoom); else gfx.camera(cam[0], cam[1] + (H ? H.tief : 0), 0, (nar ? .8 : 1) * zoom, H); const nur = an ? welt.vor(dt, { auge: gfx.eye, ziel: [cam[0], 0, cam[1] + (H ? H.tief : 0) + 1.6], fokus: cam, karte: S.A.map }) : null;
+    zeigen(now); if (an && !nur) { gfx.leeren(); gfx.t += dt; welt.nach(); leg(); return; }
+    const A = S.A, k = S.M.k, playing = !demo && phase === 'play' && !neues; if (!gfx.sn) gfx.sn = 0; gfx.scene(view, hue, { world, sh: S.sh, map: A.map, loch: S.M.loch || S.M.turm, beat: bt, final: S.final, turn: phase === 'play' ? turned : 0, frozen: phase !== 'play' || paused, aim: playing && view.p ? (touch ? zielA ? Math.min(14, zielA.d) : 14 : aimLen) : 0, nah, hand: touch, lock: !playing ? null : touch && zielA ? zielA.e.hp > 0 ? [zielA.e.x, zielA.e.z] : null : S.lock && S.lock.hp > 0 ? [S.lock.x, S.lock.z] : null }); if (geister.length && !demo) zeigGeister(); if (flug && S.zo && !halten) { const z = S.zo, q = calm ? .3 : gfx.t * .8 % 1; gfx.s(2, z.x, .08, z.z, z.r / .86, GOLD, 2); gfx.s(2, z.x, .07, z.z, z.r * (1.7 - q * .7) / .86, GOLD, 1.4 * q); gfx.s(1, z.x, .05, z.z, z.r * 2.1, GOLD, .75); } gfx.fxZeichnen(wdt); gfx.particles(phase === 'rewind' ? -dt : wdt); gfx.drawBolts(dt);
+    gfx.render(dt, { prog: view.prog, beat: bt, hue: world, lv: Math.min(S.loop, S.loops - 1), rg: [A.r * k, A.grow * k], map: A.map, bahn: S.bahn, tint: S.final ? .22 : Math.min(.45, S.loop * .075), rw, wdt: Math.abs(wdt), nur }); if (an) { welt.nach(); leg(); } if (!demo && phase !== 'end') hud(); if (touch && !demo) handBild(wdt); if (flug) flugBild();
   }
 
   // --- Die zerlegte Uhr: Jede Seite ist eine Scheibe. Die Körper zeichnet welt.js, die Knöpfe darüber sind echte Knöpfe. ---
@@ -2770,9 +3056,9 @@ if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
     const K = [['ansturm', best ? mmss(best) : `${MAPIDS.length} Karten`], ['kampagne', d.saved ? `Weiter: Akt ${d.saved.act + 1}` : d.best.kampagne ? fmt(d.best.kampagne) : 'Fünf Akte'], ['tag', heute ? rl.length > 1 ? `Platz ${rl.findIndex(q => q.ich) + 1} von ${rl.length}` : fmt(d.tag.s) : rl.length ? `${rl[0].n} führt` : 'Heute offen'], ['boss', d.best.boss ? fmt(d.best.boss) : 'Fünf Bosse']];
     const z = offen(); neu($('modes'), K.map(([m, s], i) => { const zu = !P.free('modus', m); return `<button data-g="${m}" data-heb="m${i}" ${zu ? 'disabled' : ''}>${zahn(Welt.MODBILD[m])}<strong>${MODES[m].n}</strong><em>${zu ? `Ab Level ${abLevel('modus', m)}` : z && z.game === m ? 'Pausiert' : s}</em></button>`; }).join(''), 'data-g');
     welt.d.modi = K.map(([m]) => ({ id: m, da: P.free('modus', m) })); setzBlatt(blattL(Math.floor((n - 1) / 10), d.lv, q => d.st[q] || 0, n)); werkDaten(); schiffDaten(); zielDaten();
-    const vor = alle ? 'Sterne sammeln' : d.lv ? `Weiter mit Level ${n}` : 'Level 1 spielen'; $('reise').innerHTML = `${z ? `${offenName(z)} fortsetzen` : vor}<small>${z ? `Unterbrochen ${offenOrt(z)}` : alle ? 'Alle Level geschafft' : aufgabe(n).slice(0, -1)}</small>`; $('cont').hidden = !z; if (z) $('cont').textContent = z.nr === n ? `Level ${n} von vorn` : vor;
+    const vor = alle ? 'Sterne sammeln' : d.lv ? `Weiter mit Level ${n}` : 'Level 1 spielen'; $('reise').innerHTML = `${z ? `${offenName(z)} fortsetzen` : vor}<small>${z ? `Unterbrochen ${offenOrt(z)}` : alle ? 'Alle Level geschafft' : !d.lv && !d.gz.flug ? 'Mit kurzer Einführung' : aufgabe(n).slice(0, -1)}</small>`; $('cont').hidden = !z; if (z) $('cont').textContent = z.nr === n ? `Level ${n} von vorn` : vor;
     $('hin').innerHTML = post ? `<p>${post.t}</p>` : z ? '<p>Ein anderer Start beendet diesen Lauf.</p>' : alle ? '<p>Für drei Sterne darfst du nicht getroffen werden.</p>' : `${n > 1 && P.help(n) ? `<p><b>Rückenwind:</b> +${P.help(n)} Leben in diesem Level.</p>` : ''}${n > 5 ? hinweise(n).slice(0, 1).map(x => `<p>${x}</p>`).join('') : ''}`;
-    $('hin').classList.toggle('wichtig', !!(post || z)); $('menu').classList.toggle('neu', d.lv < 5); $('menu').classList.toggle('kennt', d.lv > 0); $('menu').classList.toggle('zweiknopf', !$('cont').hidden); $('mkeys').hidden = d.lv >= 5; $('mkeys').innerHTML = TASTEN; heuteZeile(); $('weg').hidden = !d.lv; $('weg').innerHTML = `<span>${d.lv} von ${LEVELS.length} Leveln</span><span class="stern">${P.stars()} von ${LEVELS.length * 3}</span>`;
+    $('hin').classList.toggle('wichtig', !!(post || z)); $('menu').classList.toggle('neu', d.lv < 5); $('menu').classList.toggle('kennt', d.lv > 0); $('menu').classList.toggle('zweiknopf', !$('cont').hidden); $('mkeys').hidden = d.lv >= 5 || !d.gz.flug; $('mkeys').innerHTML = TASTEN; heuteZeile(); $('weg').hidden = !d.lv; $('weg').innerHTML = `<span>${d.lv} von ${LEVELS.length} Leveln</span><span class="stern">${P.stars()} von ${LEVELS.length * 3}</span>`;
   }
 
   // Levelblatt: zehn Level am Rand, ein Kapitel ist eine Umdrehung. Die anderen Modi nutzen dasselbe Blatt.
@@ -2850,7 +3136,8 @@ if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
   $('shop').onpointermove = e => { if (!zug || !e.isPrimary) return; const w = e.clientX - zug.x; if (!zug.fest && Math.abs(w) > 12) { zug.fest = true; $('shop').setPointerCapture(e.pointerId); } if (Math.abs(w) > 46) { zug.x = e.clientX; teilWeiter(w < 0 ? 1 : -1); } };
   $('werk').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.fach === '') { if (art2 === 'items' && P.d.items[teil] && !P.d.eq.includes(teil)) setze(teil); return; } teil = b.dataset.teil || b.dataset.fach; snd.sfx('bounce'); shop(); };
   $('teil').onclick = e => {
-    const b = e.target.closest('button'); if (!b) return; if (b.id === 'setzen') return setze(teil); snd.start(); if (!P.buy(art2, teil)) return snd.sfx('no'); snd.sfx('buy'); zielGeld(); shop();
+    const b = e.target.closest('button'); if (!b) return; if (b.id === 'setzen') return setze(teil); snd.start(); const erstes = art2 === 'items' && !Object.keys(P.d.items).length; if (!P.buy(art2, teil)) return snd.sfx('no'); snd.sfx('buy'); zielGeld(); shop();
+    if (erstes) { finger.weg(); P.gezeigt('shop', 'shop2', 'shop3'); zs.n = 1; if (!P.d.gz.shop4) setTimeout(() => { if (screen.id === 'shop' && !finger.q) zeig(ZEIGER.find(z => z.id === 'shop4')); }, calm ? 0 : 1100); }
     welt.feier('w' + Object.keys(art2 === 'items' ? ITEMS : WEAPONS).indexOf(teil));
   };
 
@@ -2879,7 +3166,7 @@ if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
   const lichtwege = an => { const o = an && heuteLauf(), l = an ? P.rangliste(today().k).filter(q => !q.ich) : []; welt.bahnen = [[o, [1, .62, .12]], [l[0], [.35, .85, 1]]].filter(q => q[0]).map(([q, c]) => { const p = []; for (let t = 0; t < LOOP; t += 6) { const w = GEIST.ort(q, 0, t); if (w) p.push([w[0], w[1]]); } return { p, c }; }).filter(b => b.p.length > 4); };
   let vorFenster = null; const freundeAn = () => $('freunde').classList.contains('on');
   // Beide Fenster legen sich über die Seite, die Uhr rückt dafür zur Seite
-  function fenster(id, auf) { if (auf) { folgeEnde(); vorFenster = document.activeElement; } $(id).classList.toggle('on', auf); B.classList.toggle('zuzweit', auf); welt.setz(mass()); welt.geh(auf ? 'freunde' : ORTE[screen.id], 700); for (const e of document.querySelectorAll('.screen,#schicht')) e.inert = auf; if (auf) $(id).scrollTop = 0; else if (vorFenster && vorFenster.isConnected) vorFenster.focus(); }
+  function fenster(id, auf) { if (auf) { fingerWeg(); folgeEnde(); vorFenster = document.activeElement; } $(id).classList.toggle('on', auf); B.classList.toggle('zuzweit', auf); welt.setz(mass()); welt.geh(auf ? 'freunde' : ORTE[screen.id], 700); for (const e of document.querySelectorAll('.screen,#schicht')) e.inert = auf; if (auf) $(id).scrollTop = 0; else if (vorFenster && vorFenster.isConnected) vorFenster.focus(); }
   function freunde(auf = true) {
     if (auf) { $('fname').value = P.d.name; $('fcode').value = ''; $('fcode').closest('label').classList.remove('auf'); fmeld(''); $('froh').hidden = true; freundeText(); } lichtwege(auf); fenster('freunde', auf);
     if (auf) { if (!grob) $(P.d.name ? 'fkopie' : 'fname').focus(); if ($('fkopie').disabled && !grob) $('fcode').focus(); } else { if (demo && screen.id === 'levels' && mode === 'tag') { wahlAkt = Math.min(wahlAkt, Math.max(0, plaetze().length - 1)); levels(); } }
@@ -3014,9 +3301,9 @@ if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
 
   const ringMass = () => { const e = $('pause').firstElementChild, l = Math.max(...[...e.querySelectorAll('h2,li,button')].map(q => q.offsetWidth)); welt.ringG = Math.max(.42 * Math.min(innerWidth, innerHeight), Math.hypot(l / 2, e.offsetHeight / 2 / .9) + 14); if (touch && innerWidth > innerHeight && innerHeight < 560) welt.ringG = e.offsetWidth / 2 + 36; $('pause').style.setProperty('--ring', welt.ringG + 'px'); }; // der Goldring legt sich genau um das Menü der Pause
   const pause = v => { if (demo || phase === 'end' || phase === 'pick' || phase === 'act') return; paused = v; $('plist').innerHTML = [...S.mods].map(([m, l]) => `<li>${zahn(AICON[m])}<span><b>${ADDONS[m].n}${l > 1 ? ' Stufe 2' : ''}</b> ${modText(m, l, S.kind)}</span></li>`).join(''); $('mute').textContent = snd.on ? 'Ton aus' : 'Ton an'; if (touch) $('plist').insertAdjacentHTML('afterbegin', `<li>${zahn(WICON[S.weapon] + tri(8))}<span><b>${WEAPONS[S.weapon].n}</b> ${WEAPONS[S.weapon].d}</span></li>`); $('pwo').hidden = !touch; $('pwo').textContent = $('lives').textContent; $('ruettel').hidden = !touch || !kannRuetteln; ruettelText(); daumen.los(); wartet = !v && touch && phase === 'play' && !(navigator.getGamepads && Array.from(navigator.getGamepads()).some(Boolean)); if (v) { requestAnimationFrame(ringMass); sichere(); } for (const k in keys) keys[k] = 0; mouse.down = false; snd.muffle(v); if (snd.c) v ? snd.c.suspend() : snd.c.resume(); screen(v ? 'pause' : null); };
-  function raus(id) { bank(); LAUF.weg(); paused = false; folgeEnde(true); if (snd.c) snd.c.resume(); snd.stop(); const L = S.L, m = S.A.map; if (L) { mode = 'level'; nr = Math.min(LEVELS.length, S.mode === 'win' ? S.nr + 1 : S.nr); } demoRun(m); show(id); }
+  function raus(id) { if (!flug) { bank(); LAUF.weg(); } flugAus(); neuAus(); paused = false; folgeEnde(true); if (snd.c) snd.c.resume(); snd.stop(); const L = S.L, m = S.A.map; if (L) { mode = 'level'; nr = Math.min(LEVELS.length, S.mode === 'win' ? S.nr + 1 : S.nr); } demoRun(m); show(id); }
   const haupt = () => offen() ? weiter() : naechstes();
-  const home = () => raus(S.L ? 'levels' : 'menu');
+  const home = () => raus(S.L && !flug ? 'levels' : 'menu');
   const cont = () => start({ game: 'kampagne', from: P.d.saved }), fresh = g => start({ game: g, map: P.d.map, diff: P.d.diff }), naechstes = () => P.d.lv >= LEVELS.length ? geh('levels') : start({ game: 'level', nr: P.d.lv + 1 });
   $('modes').onclick = e => { const b = e.target.closest('button'); if (b) modus(b.dataset.g); }; $('reise').onclick = haupt; $('cont').onclick = naechstes; $('schicht').onclick = e => { const b = e.target.closest('button'); if (b) geh(b.dataset.lage); }; $('menu').onclick = e => { if (e.target.closest('button,.kopf,.tafel,#cl')) return; const m = medaille(e); if (m) return modus(welt.d.modi[+m[1]].id); const i = frei(welt.schichtBei(e.clientX, e.clientY)); if (i > 0) geh(LAGEN[i]); }; // auch die Scheiben selbst sind anklickbar
   $('lmap').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.nr) { nr = +b.dataset.nr; snd.sfx('bounce'); levels(); } else { wahlAkt = +b.dataset.sel; waehle(0); } }; $('kv').onclick = () => mode === 'level' ? kapitel(-1) : geh('menu'); $('kw').onclick = () => kapitel(1);
@@ -3031,29 +3318,34 @@ if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
   addEventListener('pointerdown', e => { wisch = demo && !fensterAn() && e.pointerType === 'touch' && !e.target.closest('.band') && (screen.id !== 'shop' || e.target.closest('.kopf,.tafel')) ? [e.clientX, e.clientY] : null; }, true); addEventListener('pointermove', e => { if (wisch) welt.maus = [(e.clientX - wisch[0]) / 90, (e.clientY - wisch[1]) / 160]; }); addEventListener('pointerup', e => { if (!wisch) return; welt.maus = [0, 0]; const x = e.clientX - wisch[0], y = e.clientY - wisch[1]; wisch = null; if (Math.abs(x) > 70 && Math.abs(x) > 1.8 * Math.abs(y)) schritt(x < 0 ? 1 : -1); }, true);
   addEventListener('keydown', e => {
     if (touch && /^(Key|Digit|Numpad|Arrow|Space|Enter|Escape|Shift|Tab)/.test(e.code) && !/^(INPUT|TEXTAREA)$/.test(e.target.tagName)) setTouch(false); // echte Tastatur: PC-Steuerung, bis wieder jemand tippt
-    if (fensterAn()) { if (e.code === 'Escape') { e.preventDefault(); freundeAn() ? freunde(false) : offline(false); } return; }
+    if ($('anleitung').classList.contains('on') && /^Arrow/.test(e.code)) { e.preventDefault(); anl.sel = (anl.sel + (/Right|Down/.test(e.code) ? 1 : 11)) % 12; snd.sfx('bounce'); anl.mal(P.d.lv, touch); $('ablatt').querySelector('[aria-pressed=true]').focus(); return; }
+    if (fensterAn()) { if (e.code === 'Escape') { e.preventDefault(); freundeAn() ? freunde(false) : $('offline').classList.contains('on') ? offline(false) : anleitung(false); } return; }
     if (e.code === 'KeyM') snd.mute(snd.on); if (e.code === 'Escape' || e.code === 'KeyP') { if (demo) goBack(); else pause(!paused); return; }
     if (phase === 'pick' && /^(Digit|Numpad)[123]$/.test(e.code)) { choose($('cards').children[+e.code.slice(-1) - 1]); return; }
     if (phase === 'end' && screen.id === 'end') { if (e.repeat || performance.now() - endeAb < 400) return; if (e.code !== 'Tab' && folgeEnde()) { e.preventDefault(); return; } if (e.code === 'Enter' && e.target === B) { e.preventDefault(); $('again').onclick(); } return; }
     if (demo && (e.code === 'Enter' || e.code === 'Space') && e.target === B) { e.preventDefault(); if (screen.id === 'menu') haupt(); else if (screen.id === 'levels') $('go').onclick(); return; }
     if (demo && LAGEN.includes(screen.id) && /^Arrow/.test(e.code)) { e.preventDefault(); if (e.repeat) return; const v = /Right|Down/.test(e.code) ? 1 : -1; if (screen.id === 'levels' && /Left|Right/.test(e.code)) waehle(v); else if (screen.id === 'schiff' && /Left|Right/.test(e.code)) looksWeiter(v); else if (screen.id === 'shop' && /Left|Right/.test(e.code)) teilWeiter(v); else schritt(v); return; }
-    if (B.classList.contains('play')) { if (/Arrow|Space/.test(e.code)) e.preventDefault(); if ((e.code === 'Space' || e.code.startsWith('Shift')) && !e.repeat) dashBuf = 9; keys[e.code] = 1; }
+    if (B.classList.contains('play')) { if (/Arrow|Space/.test(e.code)) e.preventDefault(); if ((e.code === 'Space' || e.code.startsWith('Shift')) && !e.repeat && !neues) dashBuf = 9; keys[e.code] = 1; if (neues && !e.repeat && /^(Key[WASD]|Arrow|Space|Enter)/.test(e.code)) neuLos(); }
   });
   addEventListener('keyup', e => { keys[e.code] = 0; }); addEventListener('blur', () => { if (!demo && phase === 'play') pause(true); });
   addEventListener('contextmenu', e => { if (!e.target.closest('input,textarea')) e.preventDefault(); });
   addEventListener('pointerdown', e => { if (e.pointerType === 'touch') { setTouch(true); if (snd.c && !paused && snd.c.state !== 'running' && snd.c.state !== 'closed') snd.c.resume().catch(() => {}); } else if (e.pointerType === 'mouse') setTouch(false); }, true);
   addEventListener('pointermove', e => { if (e.pointerType === 'touch') daumen.zug(e.pointerId, e.clientX, e.clientY); else { if (touch && e.pointerType === 'mouse' && (e.movementX || e.movementY)) setTouch(false); mouse.x = e.clientX / innerWidth * 2 - 1; mouse.y = 1 - e.clientY / innerHeight * 2; if (demo && welt) welt.maus = [mouse.x, mouse.y]; } });
-  cv.addEventListener('pointerdown', e => { if (e.pointerType === 'touch') { if (!demo && !paused && phase !== 'pick' && phase !== 'end') { daumen.ab(e.pointerId, e.clientX, e.clientY, performance.now()); wartet = false; } } else { setTouch(false); if (e.button === 2) dashBuf = 9; else mouse.down = true; try { cv.setPointerCapture(e.pointerId); } catch {} } }); // Maus bleibt auch außerhalb des Fensters am Spiel
-  for (const t of ['pointerup', 'pointercancel']) addEventListener(t, e => { if (e.pointerType === 'touch') { if (daumen.auf(e.pointerId, performance.now(), t === 'pointercancel') && !demo && phase === 'play') dashBuf = 9; } else mouse.down = false; });
+  cv.addEventListener('pointerdown', e => { if (e.pointerType === 'touch') { if (!demo && !paused && phase !== 'pick' && phase !== 'end') { daumen.ab(e.pointerId, e.clientX, e.clientY, performance.now()); wartet = false; neuLos(); } } else { setTouch(false); if (neues) neuLos(); if (e.button === 2) dashBuf = 9; else mouse.down = true; try { cv.setPointerCapture(e.pointerId); } catch {} } }); // Maus bleibt auch außerhalb des Fensters am Spiel
+  for (const t of ['pointerup', 'pointercancel']) addEventListener(t, e => { if (e.pointerType === 'touch') { if (daumen.auf(e.pointerId, performance.now(), t === 'pointercancel') && !demo && phase === 'play' && !neues && performance.now() - neuWeg > 300) dashBuf = 9; } else mouse.down = false; });
   cv.addEventListener('touchstart', e => e.preventDefault(), { passive: false }); // keine Lupe, kein Zoom beim schnellen Tippen
   // Anruf, andere App, Drehen oder verlassenes Vollbild: das Spiel hält von selbst an
   addEventListener('pagehide', () => sichere());
   document.addEventListener('visibilitychange', () => { const weg = document.visibilityState === 'hidden'; if (weg) sichere(); if (touch) { if (weg) { anhalten(); if (snd.c) snd.c.suspend(); } else if (!paused && snd.c) snd.c.resume(); } wach(); });
-  addEventListener('resize', () => { const h = feld && feld.h; feld = null; if (touch && !demo) { messe(); start.neu = true; if (h !== null && h !== feld.h) anhalten(); } if (paused && touch) ringMass(); });
+  addEventListener('resize', () => { const h = feld && feld.h; feld = null; if (touch && !demo) { messe(); start.neu = true; if (h !== null && h !== feld.h) { if (flug || neues) daumen.los(); else anhalten(); } } if (paused && touch) ringMass(); });
   document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && document.visibilityState === 'visible') { ohneVoll = true; if (touch) anhalten(); } });
+  $('hauf').onclick = () => { snd.start(); snd.sfx('pick'); halten = false; feld = null; B.classList.remove('haelt'); }; $('lweg').onclick = $('hweg').onclick = () => flugEnde(true);
+  for (const b of document.querySelectorAll('[data-hilfe]')) b.onclick = () => { snd.start(); anleitung(); }; $('azu').onclick = () => anleitung(false); $('anleitung').onclick = e => { if (e.target === $('anleitung')) anleitung(false); };
+  $('ablatt').onclick = e => { const b = e.target.closest('button'); if (b) { anl.sel = +b.dataset.t; snd.sfx('bounce'); anl.mal(P.d.lv, touch); } };
+  $('ageh').onclick = () => { const t = THEMEN[anl.sel], z = t.geh && t.geh[0]; anleitung(false); if (!z) start({ game: 'level', nr: 1, flug: true, nur: true }); else if (z === 'shop') geh('shop'); else if (z === 'heute') $('heute').onclick(); else modus(z); };
   if (document.fonts) document.fonts.load('900 190px "Sofia Sans Extra Condensed"').then(() => gfx && gfx.floorArt('zifferblatt', true)).catch(() => {});
   demoRun('zifferblatt'); if (gfx) { show('menu'); oeffne(); } else $('menu').classList.add('on'); requestAnimationFrame(frame);
-  Object.defineProperties(dev, { S: { get: () => S }, phase: { get: () => phase }, gfx: { get: () => gfx }, P: { get: () => P }, welt: { get: () => welt }, seite: { get: () => screen.id } }); window.__p = dev;
+  Object.defineProperties(dev, { S: { get: () => S }, phase: { get: () => phase }, gfx: { get: () => gfx }, P: { get: () => P }, welt: { get: () => welt }, seite: { get: () => screen.id }, flug: { get: () => flug }, neues: { get: () => neues }, zeigt: { get: () => finger.q && finger.q.id } }); window.__p = dev;
 }
 </script>
 </body>

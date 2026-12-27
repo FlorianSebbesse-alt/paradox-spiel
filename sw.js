@@ -1,6 +1,6 @@
 // Erzeugt von bau-offline.js. Legt das Spiel beim ersten Besuch ganz auf dem Gerät ab. Bei jedem Öffnen fragt es zuerst nach der neuesten Fassung;
 // antwortet das Netz nicht schnell genug oder kommt etwas Halbes an, startet sofort die gespeicherte.
-const FACH = 'paradox-3b0dae495b', TEILE = ['./', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
+const FACH = 'paradox-50d665142c', TEILE = ['./', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 const hol = async (u, ms) => { const a = new AbortController(), t = setTimeout(() => a.abort(), ms); try { const r = await fetch(u, { cache: 'no-store', signal: a.signal }); return r.ok ? await r.text() : ''; } finally { clearTimeout(t); } };
 const nummer = (t, m) => (m.exec(t) || [])[1];
 async function seite(q) {

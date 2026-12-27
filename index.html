@@ -212,7 +212,7 @@ h1{font:900 clamp(76px,11.4vw,176px)/.78 var(--big);margin:0 0 18px -.03em}h2{fo
 <body>
 <noscript><div style="position:fixed;inset:0;z-index:99;background:#02201f;color:#f3ead2;padding:32px 24px;font:20px/1.5 system-ui,sans-serif"><b style="font-size:34px">Fast geschafft</b><p>Paradox braucht JavaScript. Bitte schalte es im Browser ein.</p></div></noscript>
 <script type="application/json" id="stand"></script>
-<script>window.PARADOX_ART = 'app'; window.PARADOX_FASSUNG = '97b07e8dac';</script>
+<script>window.PARADOX_ART = 'app'; window.PARADOX_FASSUNG = 'a404cf6d63';</script>
 <canvas id="c"></canvas>
 <div class="hud">
   <div id="pfeile" aria-hidden="true"></div><div id="kreuz" aria-hidden="true"></div><div id="kreuz2" aria-hidden="true"></div>
@@ -2941,22 +2941,24 @@ if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
   };
   for (const b of document.querySelectorAll('[data-offline]')) b.onclick = () => offline(); $('ozu').onclick = () => offline(false); $('offline').onclick = e => { if (e.target === $('offline')) offline(false); };
   addEventListener('beforeunload', e => { if (ungesichert()) e.preventDefault(); });
-  // Die App sucht beim Öffnen und bei jeder Rückkehr nach einer neuen Fassung und legt sie selbst ab; der Browser täte das erst nach einer halben Minute.
-  // Ist noch nichts angetippt, startet sie gleich damit. Ein Lauf wird nie unterbrochen.
+  // Frisch gestartet holt schon sw.js die neueste Fassung. Hier geht es um die App, die im Hintergrund offen war: Sie sucht bei jeder Rückkehr und auf dem Weg zum Titel
+  // und wechselt sofort, solange nichts angetippt ist, sonst beim nächsten Titel. Ein Lauf wird nie unterbrochen.
+  let zumTitel = () => {};
   function neueste(sw) {
     let da = '', hand = false, zuletzt = 0; const frei = () => demo && !fensterAn() && !freundeAn();
     const neu = () => { try { if (sessionStorage.getItem('paradox-neu') === da) return; sessionStorage.setItem('paradox-neu', da); if (mitgebracht && post) history.replaceState(null, '', location.pathname + location.search + mitgebracht); } catch { return; } location.reload(); };
-    const such = async () => {
-      if (da || !navigator.onLine || Date.now() - zuletzt < 60000) return; zuletzt = Date.now();
+    const such = async pause => {
+      if (da || !sw.controller || !navigator.onLine || Date.now() - zuletzt < pause) return; zuletzt = Date.now();
       try {
         const v = (/paradox-(\w+)/.exec(await (await fetch('sw.js', { cache: 'no-store' })).text()) || [])[1]; if (!v || v === window.PARADOX_FASSUNG) return;
         const h = await (await fetch('index.html?fassung=' + v, { cache: 'no-store' })).text(); if (!h.includes(`PARADOX_FASSUNG = '${v}'`) || !h.trimEnd().endsWith('</html>')) return; // nur ganz und nur genau diese
         for (const k of (await caches.keys()).filter(k => k.startsWith('paradox-'))) await (await caches.open(k)).put(new URL('./', location.href).href, new Response(h, { headers: { 'content-type': 'text/html; charset=utf-8' } }));
-        da = v; if (!hand && frei()) neu(); else if (frei()) toast('Neue Fassung geladen', 'Sie läuft, sobald du Paradox das nächste Mal öffnest.');
+        da = v; if (!hand && frei()) neu(); else if (frei()) toast('Neue Fassung geladen', 'Sie startet, sobald du wieder zum Titel kommst.');
       } catch (e) { console.warn('Suche nach neuer Fassung', e); }
     };
-    for (const e of ['pointerdown', 'keydown']) addEventListener(e, () => { hand = true; }, { capture: true, once: true });
-    if (sw.controller) { such(); document.addEventListener('visibilitychange', () => { if (document.hidden) return; if (da && frei()) neu(); else such(); }); }
+    for (const e of ['pointerdown', 'keydown']) addEventListener(e, () => { hand = true; }, { capture: true });
+    such(0); zumTitel = () => { hand = false; if (da && frei()) neu(); else such(5000); }; document.addEventListener('visibilitychange', () => { if (!document.hidden) zumTitel(); });
+    try { const alt = localStorage.getItem('paradox-fassung'), f = window.PARADOX_FASSUNG; if (alt !== f) { localStorage.setItem('paradox-fassung', f); if (alt || P.d.lv) setTimeout(() => { if (frei()) toast('Frisch aktualisiert', 'Du spielst die neueste Fassung.'); }, 1300); } } catch {}
     sw.register('sw.js', { updateViaCache: 'none' }).catch(e => console.warn(e));
   }
   if (OF.ART === 'app') { addEventListener('beforeinstallprompt', e => { e.preventDefault(); anbieten = e; offlineText(); }); if (navigator.serviceWorker) { neueste(navigator.serviceWorker); navigator.serviceWorker.ready.then(() => { bereit = true; offlineText(); }); } if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); }
@@ -3004,7 +3006,7 @@ if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
   $('glist').onclick = e => { const b = e.target.closest('[data-ziel]'); if (b) { ziel = b.dataset.ziel; snd.sfx('bounce'); goals(); } };
 
   const male = { menu, levels, shop, schiff, goals };
-  const show = id => { if (id === 'menu') { mode = 'level'; if (screen.id !== 'menu') kap = -1; } if (id === 'shop' && !P.free('laden', '')) return; if (id !== 'schiff' || screen.id !== 'schiff') { probe = null; neuAb = null; } klinken(); if (male[id]) male[id](); screen(id); schicht(); $(id).scrollTop = 0; };
+  const show = id => { if (id === 'menu') { mode = 'level'; if (screen.id !== 'menu') kap = -1; } if (id === 'shop' && !P.free('laden', '')) return; if (id !== 'schiff' || screen.id !== 'schiff') { probe = null; neuAb = null; } klinken(); const vorher = screen.id; if (male[id]) male[id](); screen(id); schicht(); $(id).scrollTop = 0; if (id === 'menu' && vorher !== id) setTimeout(zumTitel); };
   const geh = id => { if (!demo) raus(id); else if (id === 'levels' && screen.id === 'levels' && mode !== 'level') modus('level'); else { if (id === 'levels' && mode === 'level' && screen.id === 'menu') nr = Math.min(LEVELS.length, P.d.lv + 1); show(id); } };
   const schritt = v => { let k = LAGEN.indexOf(screen.id) + v; if (LAGEN[k] === 'shop' && !P.free('laden', '')) k += v; if (LAGEN[k]) geh(LAGEN[k]); };
   const goBack = () => { if (screen.id && screen.id !== 'menu') geh('menu'); };

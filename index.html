@@ -181,7 +181,7 @@ h1{font:900 clamp(76px,11.4vw,176px)/.78 var(--big);margin:0 0 18px -.03em}h2{fo
 <body>
 <noscript><div style="position:fixed;inset:0;z-index:99;background:#02201f;color:#f3ead2;padding:32px 24px;font:20px/1.5 system-ui,sans-serif"><b style="font-size:34px">Fast geschafft</b><p>Paradox braucht JavaScript. Bitte schalte es im Browser ein.</p></div></noscript>
 <script type="application/json" id="stand"></script>
-<script>window.PARADOX_ART = 'app';</script>
+<script>window.PARADOX_ART = 'app'; window.PARADOX_FASSUNG = 'ad083ca4ac';</script>
 <canvas id="c"></canvas>
 <div class="hud">
   <div id="pfeile" aria-hidden="true"></div><div id="kreuz" aria-hidden="true"></div><div id="kreuz2" aria-hidden="true"></div>
@@ -2875,11 +2875,30 @@ if (typeof module !== 'undefined') module.exports = { Daumen, LEHRE };
   };
   for (const b of document.querySelectorAll('[data-offline]')) b.onclick = () => offline(); $('ozu').onclick = () => offline(false); $('offline').onclick = e => { if (e.target === $('offline')) offline(false); };
   addEventListener('beforeunload', e => { if (ungesichert()) e.preventDefault(); });
-  if (OF.ART === 'app') { addEventListener('beforeinstallprompt', e => { e.preventDefault(); anbieten = e; offlineText(); }); if (navigator.serviceWorker) { navigator.serviceWorker.register('sw.js').catch(e => console.warn(e)); navigator.serviceWorker.ready.then(() => { bereit = true; offlineText(); }); } if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); }
+  // Die App sucht beim Öffnen und bei jeder Rückkehr nach einer neuen Fassung und legt sie selbst ab; der Browser täte das erst nach einer halben Minute.
+  // Ist noch nichts angetippt, startet sie gleich damit. Ein Lauf wird nie unterbrochen.
+  function neueste(sw) {
+    let da = '', hand = false, zuletzt = 0; const frei = () => demo && !fensterAn() && !freundeAn();
+    const neu = () => { try { if (sessionStorage.getItem('paradox-neu') === da) return; sessionStorage.setItem('paradox-neu', da); if (mitgebracht && post) history.replaceState(null, '', location.pathname + location.search + mitgebracht); } catch { return; } location.reload(); };
+    const such = async () => {
+      if (da || !navigator.onLine || Date.now() - zuletzt < 60000) return; zuletzt = Date.now();
+      try {
+        const v = (/paradox-(\w+)/.exec(await (await fetch('sw.js', { cache: 'no-store' })).text()) || [])[1]; if (!v || v === window.PARADOX_FASSUNG) return;
+        const h = await (await fetch('index.html?fassung=' + v, { cache: 'no-store' })).text(); if (!h.includes(`PARADOX_FASSUNG = '${v}'`) || !h.trimEnd().endsWith('</html>')) return; // nur ganz und nur genau diese
+        for (const k of (await caches.keys()).filter(k => k.startsWith('paradox-'))) await (await caches.open(k)).put(new URL('./', location.href).href, new Response(h, { headers: { 'content-type': 'text/html; charset=utf-8' } }));
+        da = v; if (!hand && frei()) neu(); else if (frei()) toast('Neue Fassung geladen', 'Sie läuft, sobald du Paradox das nächste Mal öffnest.');
+      } catch (e) { console.warn('Suche nach neuer Fassung', e); }
+    };
+    for (const e of ['pointerdown', 'keydown']) addEventListener(e, () => { hand = true; }, { capture: true, once: true });
+    if (sw.controller) { such(); document.addEventListener('visibilitychange', () => { if (document.hidden) return; if (da && frei()) neu(); else such(); }); }
+    sw.register('sw.js', { updateViaCache: 'none' }).catch(e => console.warn(e));
+  }
+  if (OF.ART === 'app') { addEventListener('beforeinstallprompt', e => { e.preventDefault(); anbieten = e; offlineText(); }); if (navigator.serviceWorker) { neueste(navigator.serviceWorker); navigator.serviceWorker.ready.then(() => { bereit = true; offlineText(); }); } if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); }
 
   // Ein Link bringt einen Lauf oder einen Spielstand mit. Er wird einmal gelesen und verschwindet dann aus der Adresse.
+  let mitgebracht = '';
   function oeffne() {
-    const h = location.hash; if (!/^#(lauf|stand)=/.test(h)) return; try { history.replaceState(null, '', location.pathname + location.search); } catch {} const kaputt = '<b>Dieser Link ist nicht ganz angekommen.</b> Lass ihn dir noch einmal schicken.';
+    const h = location.hash; if (!/^#(lauf|stand)=/.test(h)) return; mitgebracht = h; try { history.replaceState(null, '', location.pathname + location.search); } catch {} const kaputt = '<b>Dieser Link ist nicht ganz angekommen.</b> Lass ihn dir noch einmal schicken.';
     if (h[1] === 's') { const o = OF.lies(h), q = o && P.clean(o); if (!q) post = { t: kaputt }; else if (!P.d.lv && !P.d.earned) { P.hol(o); toast('Stand übernommen', `${P.d.lv} Level und ${P.stars()} Sterne`); } else if (demo) { offline(); const d = $('oda'); d.hidden = false; d.firstElementChild.textContent = `In diesem Link steckt ein Spielstand mit ${q.lv} Leveln und ${sterneSumme(q)} Sternen.`; d.lastElementChild.onclick = () => { d.hidden = true; snd.start(); uebernimm(o); }; return; } if (demo) show('menu'); return; }
     const t = today().k, q = GEIST.lies(h), r = q ? P.dazu(h, t) : 'kein', name = q && q.n, frei = P.free('modus', 'tag'); post = null;
     if (r === 'kein') post = { t: kaputt }; else if (typeof r === 'string' && r.startsWith('alt')) post = { t: `<b>Der Lauf von ${name} ist vom ${q.d.split('-').reverse().map(Number).slice(0, 2).join('.')}.</b> Es zählen nur Läufe von heute.${frei ? ' Flieg den Tageslauf und fordere selbst jemanden heraus.' : ''}` };
